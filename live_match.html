@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    /* Live match page zoom: 50% */
+    body.live-zoom{
+      zoom:0.5;
+    }
+    @supports not (zoom:1){
+      body.live-zoom{
+        transform:scale(0.5);
+        transform-origin:top center;
+        width:200%;
+      }
+    }
+  </style>
+  <title>Live Match</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/formation_card.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/live_match.css" />
+  <link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/live_match.html" />
+</head>
+<body class="live-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="live-zoom-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+<nav class="nav">
+          <a href="index.html" data-i18n="Home">Home</a>
+          <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+          <a href="cup.html" data-i18n="Cup">Cup</a>
+          <a href="league.html" data-i18n="League">League</a>
+          <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+          <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container live-page">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <div class="live-engine">
+      <div class="live-header">
+        <div class="lh-team">
+          <img src="assets/logos/generic-blue.svg" class="lh-logo" id="homeLogo">
+          <h3 id="homeName">—</h3>
+          <p id="homeFormation">Default</p>
+        </div>
+
+        <div class="lh-score">
+          <div class="lh-minute" id="liveClock">01'</div>
+          <div class="lh-main-score"><span id="homeScore">0</span> - <span id="awayScore">0</span></div>
+        </div>
+
+        <div class="lh-team">
+          <img src="assets/logos/generic-black.svg" class="lh-logo" id="awayLogo">
+          <h3 id="awayName">—</h3>
+          <p id="awayFormation">Default</p>
+        </div>
+      </div>
+
+      <!-- Match Details Timeline (Goals + Substitutions only) -->
+      <div class="match-details" id="matchDetails">
+        <div class="md-header">
+          <h4 data-i18n="Match Details">Match Details</h4>
+        </div>
+        <div class="md-list" id="matchDetailsList"></div>
+      </div>
+
+      <div class="live-layout">
+        <div class="formation-card" id="liveHomeFormationCard" data-team="home">
+          <div class="card-header">
+            <span class="team-name" id="liveHomeCardTeamName" data-i18n="Home">Home</span>
+            <span class="formation-label" id="liveHomeCardFormation"></span>
+          </div>
+          <div class="pitch"></div>
+          <div class="bench">
+            <div class="bench-title" data-i18n="Bench">Bench</div>
+            <div class="bench-row"></div>
+          </div>
+        </div>
+
+        <div class="live-stats-scroll">
+          <div class="ls-card" data-stat="possession">
+            <h4 data-i18n="Ball Possession">Ball Possession</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homePossValue" data-side="home">50%</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayPossValue" data-side="away">50%</span>
+            </div>
+          </div>
+
+          <div class="ls-card" data-stat="xg">
+            <h4>xG</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homeXgValue" data-side="home">0.00</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayXgValue" data-side="away">0.00</span>
+            </div>
+          </div>
+
+          <div class="ls-card" data-stat="shots">
+            <h4 data-i18n="Shots">Shots</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homeShotsValue" data-side="home">0</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayShotsValue" data-side="away">0</span>
+            </div>
+          </div>
+
+          <div class="ls-card" data-stat="shotsOnTarget">
+            <h4 data-i18n="Shots on Target">Shots on Target</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homeShotsOnTargetValue" data-side="home">0</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayShotsOnTargetValue" data-side="away">0</span>
+            </div>
+          </div>
+
+          <div class="ls-card" data-stat="corners">
+            <h4 data-i18n="Corner Kicks">Corner Kicks</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homeCornersValue" data-side="home">0</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayCornersValue" data-side="away">0</span>
+            </div>
+          </div>
+
+          <div class="ls-card" data-stat="fouls">
+            <h4 data-i18n="Fouls">Fouls</h4>
+            <div class="ls-bar">
+              <span class="ls-value home" id="homeFoulsValue" data-side="home">0</span>
+              <div class="stat-bar">
+                <div class="stat-bar-fill home" style="width:50%;"></div>
+                <div class="stat-bar-fill away" style="width:50%;"></div>
+              </div>
+              <span class="ls-value away" id="awayFoulsValue" data-side="away">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="formation-card" id="liveAwayFormationCard" data-team="away">
+          <div class="card-header">
+            <span class="team-name" id="liveAwayCardTeamName" data-i18n="Away">Away</span>
+            <span class="formation-label" id="liveAwayCardFormation"></span>
+          </div>
+          <div class="pitch"></div>
+          <div class="bench">
+            <div class="bench-title" data-i18n="Bench">Bench</div>
+            <div class="bench-row"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="live-actions">
+        <button class="action-btn" id="pauseResumeBtn" data-i18n="Resume">Resume</button>
+        <button class="action-btn" id="fastForwardBtn" data-i18n="4x Speed">4x Speed</button>
+        <button class="action-btn" id="quickSimBtn" data-i18n="Quick Sim">Quick Sim</button>
+
+        <button class="action-btn" id="rematchBtn" data-i18n="Rematch" hidden>Rematch</button>
+        <button class="action-btn red" id="backToDashboard" data-i18n="Exit Match">Exit Match</button>
+      </div>
+    </div>
+
+    <!-- Hidden helpers to satisfy live_match.js -->
+    <div class="live-sim-helpers" style="display:none;">
+      <div id="liveFeed"></div>
+      <span id="feedStatus"></span>
+      <div id="statsTable"></div>
+      <img id="homeKit" alt="">
+      <img id="awayKit" alt="">
+      <span id="homeSummary"></span>
+      <span id="awaySummary"></span>
+    </div>
+    </main>
+  </div>
+
+  <div class="goal-highlight-overlay" id="goalHighlightOverlay" aria-hidden="true" hidden>
+    <div class="goal-highlight-backdrop"></div>
+    <div class="goal-highlight-dialog" role="dialog" aria-modal="true" aria-labelledby="goalHighlightTitle">
+      <div class="goal-highlight-header">
+        <div class="goal-highlight-copy">
+          <p class="eyebrow">Goal Highlight</p>
+          <h4 id="goalHighlightTitle">Goal</h4>
+          <p class="muted" id="goalHighlightMeta"></p>
+        </div>
+        <div class="goal-highlight-actions">
+          <button class="gh-replay" id="goalHighlightReplay" type="button">Replay</button>
+          <button class="gh-close" id="goalHighlightClose" type="button" aria-label="Close goal highlight">×</button>
+        </div>
+      </div>
+      <div class="goal-highlight-canvas-wrap">
+        <div class="goal-highlight-status" id="goalHighlightLoader">Loading highlight…</div>
+        <div class="goal-highlight-status error" id="goalHighlightError" hidden>Unable to load highlight.</div>
+        <canvas id="goalHighlightCanvas" width="1000" height="600"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="share-overlay" id="shareResultOverlay" aria-hidden="true">
+    <div class="share-modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+      <button class="share-close" id="shareResultClose" aria-label="Close share popup">×</button>
+      <div class="share-card" id="shareResultCard">
+        <p class="eyebrow" id="shareCardEyebrow">SoccerFootballSim - Match Simulator</p>
+        <h3 id="shareTitle" data-i18n="Match Result">Match Result</h3>
+        <p id="shareResultMeta" class="muted small"></p>
+        <div class="share-score">
+          <div class="share-team">
+            <span class="team-name" id="shareHomeName" data-i18n="Home">Home</span>
+            <div class="share-media">
+              <img id="shareHomeLogo" class="share-logo" alt="Home logo">
+              <img id="shareHomeKit" class="share-kit" alt="Home kit">
+            </div>
+          </div>
+          <div class="share-scoreline">
+            <div class="scoreline-core">
+              <span class="team-score" id="shareHomeScore">0</span>
+              <span class="dash">-</span>
+              <span class="team-score" id="shareAwayScore">0</span>
+            </div>
+            <p id="sharePenaltyNote" class="share-penalty-note" hidden></p>
+          </div>
+          <div class="share-team">
+            <span class="team-name" id="shareAwayName" data-i18n="Away">Away</span>
+            <div class="share-media">
+              <img id="shareAwayLogo" class="share-logo" alt="Away logo">
+              <img id="shareAwayKit" class="share-kit" alt="Away kit">
+            </div>
+          </div>
+        </div>
+        <div class="share-stats" id="shareStatsSummary"></div>
+        <p id="shareResultSummary" class="muted"></p>
+      </div>
+      <div class="share-actions">
+        <button class="btn btn-primary" id="shareNativeBtn" data-i18n="Share…">Share…</button>
+        <button class="btn btn-outline" id="shareCopyBtn" data-i18n="Copy Text">Copy Text</button>
+        <button class="btn btn-outline" id="shareDownloadBtn" data-i18n="Save Card">Save Card</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/usertype.js"></script>
+  <script src="js/live_sim.js"></script>
+  <script src="js/formation_card_component.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/live_match.js"></script>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

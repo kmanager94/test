@@ -1,0 +1,133 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="240"
+  height="240"
+  viewBox="0 0 80 80"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">SoccerFootballSim hex pitch icon – centered 18-yard boxes</title>
+  <desc id="desc">
+    Hexagon badge with a large football pitch, smaller central circle and
+    vertically centered 18-yard boxes, no green dot.
+  </desc>
+
+  <g transform="translate(0 12) translate(40 28) scale(2) translate(-40 -28)">
+    <!-- Outer hexagon -->
+    <path
+      d="M40 12
+         L26 20
+         L26 36
+         L40 44
+         L54 36
+         L54 20
+         Z"
+      fill="#050816"
+    />
+
+    <!-- Inner hexagon border -->
+    <path
+      d="M40 14
+         L28 21
+         L28 35
+         L40 42
+         L52 35
+         L52 21
+         Z"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="1.8"
+      stroke-linejoin="round"
+    />
+
+    <!-- Big pitch outline -->
+    <rect
+      x="32"
+      y="21.5"
+      width="16"
+      height="13"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="1"
+      stroke-linejoin="round"
+    />
+
+    <!-- Halfway line -->
+    <line
+      x1="40"
+      y1="21.5"
+      x2="40"
+      y2="34.5"
+      stroke="#E5E7EB"
+      stroke-width="1"
+    />
+
+    <!-- Smaller center circle -->
+    <circle
+      cx="40"
+      cy="28"
+      r="2.7"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.9"
+    />
+
+    <!-- Smaller center spot -->
+    <circle cx="40" cy="28" r="0.9" fill="#E5E7EB" />
+
+    <!-- 18-yard boxes: centered vertically on the field -->
+    <!-- Field vertical center = 28; box height = 7.6; y = 28 - 7.6/2 = 24.2 -->
+
+    <!-- Left box -->
+    <rect
+      x="32"
+      y="24.2"
+      width="3"
+      height="7.6"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.9"
+    />
+
+    <!-- Right box -->
+    <rect
+      x="45"
+      y="24.2"
+      width="3"
+      height="7.6"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.9"
+    />
+
+    <!-- Corner arcs -->
+    <path
+      d="M34 21.5
+         A2 2 0 0 0 32 23.5"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.8"
+    />
+    <path
+      d="M46 21.5
+         A2 2 0 0 1 48 23.5"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.8"
+    />
+    <path
+      d="M32 32.5
+         A2 2 0 0 0 34 34.5"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.8"
+    />
+    <path
+      d="M48 32.5
+         A2 2 0 0 1 46 34.5"
+      fill="none"
+      stroke="#E5E7EB"
+      stroke-width="0.8"
+    />
+  </g>
+</svg>

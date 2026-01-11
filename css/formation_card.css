@@ -1,0 +1,460 @@
+/* Formation Card UI (Quick Match + Live Match)
+   -------------------------------------------------- */
+
+.match-layout{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+@media (min-width: 900px){
+  .match-layout{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+.formation-card{
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:14px;
+  background:#fff;
+  overflow:hidden;
+}
+
+.formation-card .card-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:12px 12px;
+  flex-wrap:wrap;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+}
+
+.formation-card .team-name{
+  font-weight:800;
+  letter-spacing:-0.01em;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  justify-content:center;
+}
+
+.formation-card .team-name.team-name-link{
+  text-decoration:underline;
+  text-decoration-color:rgba(0,0,0,0.28);
+  text-underline-offset:4px;
+}
+
+.formation-card .team-name.team-name-link:focus-visible{
+  outline:2px solid #1d4ed8;
+  outline-offset:3px;
+}
+
+.formation-card .formationSelect,
+.formation-card select.formationSelect{
+  min-width:140px;
+  padding:8px 10px;
+  border:1px solid rgba(0,0,0,0.14);
+  border-radius:10px;
+  background:#fff;
+  color:inherit;
+}
+
+.formation-card .formation-label{
+  font-weight:700;
+  font-size:12px;
+  opacity:0.8;
+  text-align:center;
+}
+
+.formation-card .card-header .btn{
+  padding:8px 10px;
+  border-radius:10px;
+  font-size:12px;
+}
+
+.formation-card .pitch{
+  position:relative;
+  margin:12px;
+  border-radius:14px;
+  border:1px solid rgba(0,0,0,0.08);
+  overflow:hidden;
+  height:360px;
+  background:
+    linear-gradient(180deg, rgba(22,101,52,0.25), rgba(21,128,61,0.18)),
+    repeating-linear-gradient(
+      180deg,
+      rgba(16,95,52,0.18),
+      rgba(16,95,52,0.18) 38px,
+      rgba(45,182,125,0.14) 38px,
+      rgba(45,182,125,0.14) 76px
+    );
+}
+@media (max-width: 520px){
+  .formation-card .pitch{
+    height:320px;
+  }
+}
+
+/* Quick Match: give each card more breathing room to prevent chip overlap */
+.quick-match-layout .match-layout{
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.quick-match-layout .formation-card .pitch{
+  height: 420px;
+}
+
+.formation-card .pitch-slot{
+  position:absolute;
+  transform:translate(-50%, -50%);
+  min-width:72px;
+  max-width:120px;
+  text-align:center;
+}
+
+.formation-card .slot-pos{
+  font-size:10px;
+  font-weight:800;
+  opacity:0.75;
+  margin-bottom:4px;
+}
+
+.formation-card .player-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 8px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,0.18);
+  background:rgba(255,255,255,0.92);
+  box-shadow:0 1px 2px rgba(0,0,0,0.06);
+  font-size:12px;
+  font-weight:700;
+  user-select:none;
+  touch-action:manipulation;
+}
+
+.formation-card .player-chip .chip-rating{
+  font-size:10px;
+  font-weight:800;
+  opacity:0.75;
+}
+
+.formation-card .player-chip .chip-goals{
+  font-size:12px;
+}
+
+.formation-card .player-chip.out-of-pos{
+  border-color:rgba(220,38,38,0.7);
+}
+
+.formation-card .player-chip.is-selected{
+  outline:3px solid rgba(59,130,246,0.55);
+  outline-offset:2px;
+}
+
+.formation-card .player-chip.dragging{
+  opacity:0.6;
+}
+
+.formation-card .pitch-slot.drop-target .player-chip,
+.formation-card .bench-player.drop-target{
+  outline:3px dashed rgba(59,130,246,0.55);
+  outline-offset:2px;
+}
+
+.formation-card .bench{
+  padding:10px 12px 12px;
+  border-top:1px solid rgba(0,0,0,0.06);
+}
+
+.formation-card .bench-title{
+  font-weight:800;
+  font-size:12px;
+  opacity:0.75;
+  margin-bottom:8px;
+}
+
+.formation-card .bench-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.formation-card .bench-player{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 8px;
+  border-radius:999px;
+  border:1px dashed rgba(0,0,0,0.2);
+  background:rgba(0,0,0,0.02);
+  font-size:12px;
+  font-weight:700;
+  user-select:none;
+  touch-action:manipulation;
+}
+
+.formation-card .bench-player.is-selected{
+  outline:3px solid rgba(59,130,246,0.55);
+  outline-offset:2px;
+}
+
+/* Match Details Timeline (Goals + Subs only)
+   -------------------------------------------------- */
+
+.match-details{
+  margin-top:14px;
+  padding:12px;
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:14px;
+  background:#fff;
+}
+
+.match-details h4{
+  margin:0 0 10px;
+  font-size:14px;
+  text-align:center;
+}
+
+.md-list{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.md-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  align-items:center;
+  justify-items:center;
+}
+
+.md-cell{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-height:28px;
+  justify-content:center;
+  text-align:center;
+}
+
+.md-cell.empty{
+  opacity:0;
+}
+
+.md-cell.home{
+  justify-content:center;
+}
+
+.md-cell.away{
+  justify-content:center;
+  text-align:center;
+}
+
+.md-minute{
+  font-size:12px;
+  font-weight:800;
+  opacity:0.8;
+  min-width:40px;
+}
+
+.md-cell.away .md-minute{
+  order:3;
+  text-align:right;
+}
+
+.md-icon{
+  font-size:14px;
+  opacity:0.85;
+}
+
+.md-score-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 10px;
+  border-radius:999px;
+  background:rgba(0,0,0,0.06);
+  font-weight:900;
+  font-size:12px;
+}
+
+.md-names{
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+  flex-wrap:wrap;
+  font-size:13px;
+}
+
+.md-names .assist{
+  opacity:0.6;
+  font-weight:700;
+  font-size:12px;
+}
+
+.md-event{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.md-play-btn{
+  border:1px solid rgba(0,0,0,0.12);
+  background:#0f172a;
+  color:#fff;
+  padding:4px 9px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:800;
+  cursor:pointer;
+  transition:transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.md-play-btn:hover{
+  transform:translateY(-1px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.18);
+}
+
+.md-play-btn:active{
+  transform:translateY(0);
+  box-shadow:none;
+}
+
+.md-icons{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.md-sub-out{
+  color:#dc2626;
+}
+.md-sub-in{
+  color:#16a34a;
+}
+
+.md-sub-arrows{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.md-sub-arrows .out{
+  opacity:0.85;
+}
+
+.md-sub-arrows .in{
+  opacity:0.85;
+}
+
+@media (max-width: 520px){
+  .md-row{
+    gap:8px;
+  }
+  .md-minute{
+    min-width:34px;
+  }
+  .md-names{
+    font-size:12px;
+  }
+}
+
+/* Paste Squad Modal (shared)
+   -------------------------------------------------- */
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  z-index:9999;
+}
+.modal.hidden{
+  display:none;
+}
+.modal-card{
+  width:min(720px, 96vw);
+  max-height:86vh;
+  overflow:auto;
+  background:#fff;
+  border-radius:16px;
+  border:1px solid rgba(0,0,0,0.12);
+  box-shadow:0 20px 50px rgba(0,0,0,0.25);
+  padding:14px;
+}
+.modal-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:6px;
+}
+.modal-title{
+  font-weight:900;
+  font-size:16px;
+}
+.modal-close{
+  border:none;
+  background:transparent;
+  font-size:18px;
+  padding:6px 10px;
+  cursor:pointer;
+}
+.modal-subtitle{
+  font-size:12px;
+  opacity:0.75;
+  margin-bottom:10px;
+}
+.modal-textarea{
+  width:100%;
+  min-height:160px;
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid rgba(0,0,0,0.16);
+  resize:vertical;
+  font-family:inherit;
+}
+.modal-actions{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+.modal-preview{
+  margin-top:12px;
+  padding-top:12px;
+  border-top:1px solid rgba(0,0,0,0.08);
+}
+.preview-title{
+  font-weight:900;
+  font-size:12px;
+  opacity:0.8;
+  margin-bottom:8px;
+}
+.preview-list{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.preview-item{
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+}
+.preview-meta{
+  margin-top:8px;
+  font-size:12px;
+  opacity:0.7;
+}
+.modal-footnote{
+  margin-top:10px;
+  font-size:12px;
+  opacity:0.7;
+}

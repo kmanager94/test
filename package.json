@@ -1,0 +1,21 @@
+{
+  "name": "soccer-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {},
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "firebase-admin": "^12.5.0",
+    "node-fetch": "^2.7.0",
+    "stripe": "^19.3.1"
+  },
+  "description": "This is a VS Code–ready static starter kit that implements your blueprint: - Guest: unlimited quick matches (must re-select teams), randomized stadium, home advantage hidden. - Free Registered: home advantage visible; 1 Cup + 1 League per 7 days; Team Creator up to 10 teams. - Premium: unlimited cups/leagues/teams (demo upgrade button available).",
+  "main": "api-key.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,678 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "hosts": [
+    "Canada",
+    "Mexico",
+    "United States"
+  ],
+  "ratings": {
+    "Argentina": 2070,
+    "Brazil": 2085,
+    "France": 2075,
+    "England": 2060,
+    "Portugal": 2035,
+    "Spain": 2055,
+    "Netherlands": 2030,
+    "Belgium": 1915,
+    "Germany": 2045,
+    "Italy": 1925,
+    "Croatia": 1905,
+    "Uruguay": 1825,
+    "Switzerland": 1840,
+    "Denmark": 1845,
+    "Morocco": 1865,
+    "Senegal": 1835,
+    "Colombia": 1875,
+    "Ecuador": 1900,
+    "Algeria": 1775,
+    "Mexico": 1870,
+    "United States": 1855,
+    "Japan": 1860,
+    "Poland": 1820,
+    "Sweden": 1800,
+    "Scotland": 1765,
+    "Paraguay": 1635,
+    "Ukraine": 1785,
+    "Iran": 1590,
+    "Turkey": 1790,
+    "Wales": 1760,
+    "South Korea": 1850,
+    "Australia": 1655,
+    "Tunisia": 1600,
+    "Ghana": 1625,
+    "Slovakia": 1675,
+    "Northern Ireland": 1640,
+    "Ireland": 1670,
+    "Czech Republic": 1700,
+    "Bosnia and Herzegovina": 1690,
+    "Austria": 1805,
+    "Norway": 1850,
+    "Iraq": 1505,
+    "Bolivia": 1485,
+    "Suriname": 1480,
+    "Saudi Arabia": 1530,
+    "Qatar": 1515,
+    "Canada": 1650,
+    "Panama": 1565,
+    "Jamaica": 1575,
+    "Uzbekistan": 1425,
+    "Cura\u00e7ao": 1520,
+    "Cape Verde": 1580,
+    "Ivory Coast": 1615,
+    "South Africa": 1610,
+    "Egypt": 1770,
+    "DR Congo": 1600,
+    "North Macedonia": 1630,
+    "Kosovo": 1550,
+    "Romania": 1665,
+    "Albania": 1680,
+    "New Zealand": 1540,
+    "New Caledonia": 1350,
+    "Haiti": 1415,
+    "Jordan": 1475,
+    "Serbia": 1795,
+    "Nigeria": 1780,
+    "Greece": 1685,
+    "Hungary": 1680,
+    "Slovenia": 1670,
+    "Finland": 1660,
+    "Peru": 1645,
+    "Chile": 1640,
+    "Venezuela": 1630,
+    "Cameroon": 1620,
+    "Mali": 1605,
+    "Costa Rica": 1575,
+    "Honduras": 1545,
+    "El Salvador": 1535,
+    "Guatemala": 1525,
+    "Nicaragua": 1515,
+    "China": 1500,
+    "United Arab Emirates": 1495,
+    "Oman": 1485,
+    "Zambia": 1450,
+    "Uganda": 1445,
+    "Kenya": 1440,
+    "Zimbabwe": 1435,
+    "Angola": 1430,
+    "Mozambique": 1425,
+    "Armenia": 1420,
+    "Georgia": 1415,
+    "Azerbaijan": 1410,
+    "Kazakhstan": 1405,
+    "India": 1400,
+    "Thailand": 1390,
+    "Vietnam": 1385,
+    "Malaysia": 1375,
+    "Indonesia": 1370,
+    "Philippines": 1365,
+    "Malta": 1295,
+    "Cyprus": 1290,
+    "Luxembourg": 1285,
+    "Faroe Islands": 1280,
+    "Estonia": 1275,
+    "Kyrgyzstan": 1275,
+    "Latvia": 1270,
+    "Lithuania": 1265,
+    "Tajikistan": 1265,
+    "Trinidad and Tobago": 1230,
+    "Barbados": 1215,
+    "Grenada": 1205,
+    "Dominican Republic": 1200,
+    "Cuba": 1200,
+    "Andorra": 1190,
+    "Bangladesh": 1190,
+    "Antigua and Barbuda": 1185,
+    "Sri Lanka": 1180,
+    "Laos": 1000,
+    "Bahamas": 1000,
+    "Mongolia": 1000,
+    "Turks and Caicos Islands": 1000,
+    "Myanmar": 1000,
+    "Anguilla": 1000,
+    "Cambodia": 1000,
+    "British Virgin Islands": 1000,
+    "Nepal": 1000,
+    "Saint Kitts and Nevis": 1000,
+    "Solomon Islands": 1000,
+    "Vanuatu": 1000,
+    "Papua New Guinea": 1000,
+    "Fiji": 1000,
+    "Samoa": 1000,
+    "Tonga": 1000,
+    "Cook Islands": 1000,
+    "American Samoa": 1000,
+    "Micronesia": 1000,
+    "Kiribati": 1000,
+    "Nauru": 1000,
+    "Palau": 1000,
+    "Tuvalu": 1000
+  },
+  "groupStage": {
+    "Group A": {
+      "playoffPath": {
+        "name": "UEFA Path D",
+        "options": [
+          "Denmark",
+          "Czech Republic",
+          "Ireland",
+          "North Macedonia"
+        ]
+      },
+      "fixtures": [
+        [
+          "Mexico",
+          "South Africa"
+        ],
+        [
+          "South Korea",
+          "UEFA Path D winner"
+        ],
+        [
+          "UEFA Path D winner",
+          "South Africa"
+        ],
+        [
+          "Mexico",
+          "South Korea"
+        ],
+        [
+          "UEFA Path D winner",
+          "Mexico"
+        ],
+        [
+          "South Africa",
+          "South Korea"
+        ]
+      ]
+    },
+    "Group B": {
+      "playoffPath": {
+        "name": "UEFA Path A",
+        "options": [
+          "Italy",
+          "Wales",
+          "Bosnia and Herzegovina",
+          "Northern Ireland"
+        ]
+      },
+      "fixtures": [
+        [
+          "Canada",
+          "UEFA Path A winner"
+        ],
+        [
+          "Qatar",
+          "Switzerland"
+        ],
+        [
+          "Switzerland",
+          "UEFA Path A winner"
+        ],
+        [
+          "Canada",
+          "Qatar"
+        ],
+        [
+          "Switzerland",
+          "Canada"
+        ],
+        [
+          "UEFA Path A winner",
+          "Qatar"
+        ]
+      ]
+    },
+    "Group C": {
+      "fixtures": [
+        [
+          "Brazil",
+          "Morocco"
+        ],
+        [
+          "Haiti",
+          "Scotland"
+        ],
+        [
+          "Brazil",
+          "Haiti"
+        ],
+        [
+          "Scotland",
+          "Morocco"
+        ],
+        [
+          "Scotland",
+          "Brazil"
+        ],
+        [
+          "Morocco",
+          "Haiti"
+        ]
+      ]
+    },
+    "Group D": {
+      "playoffPath": {
+        "name": "UEFA Path C",
+        "options": [
+          "Turkey",
+          "Slovakia",
+          "Kosovo",
+          "Romania"
+        ]
+      },
+      "fixtures": [
+        [
+          "United States",
+          "Paraguay"
+        ],
+        [
+          "Australia",
+          "UEFA Path C winner"
+        ],
+        [
+          "UEFA Path C winner",
+          "Paraguay"
+        ],
+        [
+          "United States",
+          "Australia"
+        ],
+        [
+          "UEFA Path C winner",
+          "United States"
+        ],
+        [
+          "Paraguay",
+          "Australia"
+        ]
+      ]
+    },
+    "Group E": {
+      "fixtures": [
+        [
+          "Germany",
+          "Cura\u00e7ao"
+        ],
+        [
+          "Ivory Coast",
+          "Ecuador"
+        ],
+        [
+          "Germany",
+          "Ivory Coast"
+        ],
+        [
+          "Ecuador",
+          "Cura\u00e7ao"
+        ],
+        [
+          "Ecuador",
+          "Germany"
+        ],
+        [
+          "Cura\u00e7ao",
+          "Ivory Coast"
+        ]
+      ]
+    },
+    "Group F": {
+      "playoffPath": {
+        "name": "UEFA Path B",
+        "options": [
+          "Ukraine",
+          "Poland",
+          "Albania",
+          "Sweden"
+        ]
+      },
+      "fixtures": [
+        [
+          "Netherlands",
+          "Japan"
+        ],
+        [
+          "UEFA Path B winner",
+          "Tunisia"
+        ],
+        [
+          "Netherlands",
+          "UEFA Path B winner"
+        ],
+        [
+          "Tunisia",
+          "Japan"
+        ],
+        [
+          "Tunisia",
+          "Netherlands"
+        ],
+        [
+          "Japan",
+          "UEFA Path B winner"
+        ]
+      ]
+    },
+    "Group G": {
+      "fixtures": [
+        [
+          "Belgium",
+          "Egypt"
+        ],
+        [
+          "Iran",
+          "New Zealand"
+        ],
+        [
+          "Belgium",
+          "Iran"
+        ],
+        [
+          "New Zealand",
+          "Egypt"
+        ],
+        [
+          "New Zealand",
+          "Belgium"
+        ],
+        [
+          "Egypt",
+          "Iran"
+        ]
+      ]
+    },
+    "Group H": {
+      "fixtures": [
+        [
+          "Spain",
+          "Cape Verde"
+        ],
+        [
+          "Saudi Arabia",
+          "Uruguay"
+        ],
+        [
+          "Spain",
+          "Saudi Arabia"
+        ],
+        [
+          "Uruguay",
+          "Cape Verde"
+        ],
+        [
+          "Uruguay",
+          "Spain"
+        ],
+        [
+          "Cape Verde",
+          "Saudi Arabia"
+        ]
+      ]
+    },
+    "Group I": {
+      "playoffPath": {
+        "name": "Intercontinental Path 2",
+        "options": [
+          "Iraq",
+          "Bolivia",
+          "Suriname"
+        ]
+      },
+      "fixtures": [
+        [
+          "France",
+          "Senegal"
+        ],
+        [
+          "IC Path 2 winner",
+          "Norway"
+        ],
+        [
+          "France",
+          "IC Path 2 winner"
+        ],
+        [
+          "Norway",
+          "Senegal"
+        ],
+        [
+          "Norway",
+          "France"
+        ],
+        [
+          "Senegal",
+          "IC Path 2 winner"
+        ]
+      ]
+    },
+    "Group J": {
+      "fixtures": [
+        [
+          "Argentina",
+          "Algeria"
+        ],
+        [
+          "Austria",
+          "Jordan"
+        ],
+        [
+          "Argentina",
+          "Austria"
+        ],
+        [
+          "Jordan",
+          "Algeria"
+        ],
+        [
+          "Jordan",
+          "Argentina"
+        ],
+        [
+          "Algeria",
+          "Austria"
+        ]
+      ]
+    },
+    "Group K": {
+      "playoffPath": {
+        "name": "Intercontinental Path 1",
+        "options": [
+          "DR Congo",
+          "Jamaica",
+          "New Caledonia"
+        ]
+      },
+      "fixtures": [
+        [
+          "Portugal",
+          "IC Path 1 winner"
+        ],
+        [
+          "Uzbekistan",
+          "Colombia"
+        ],
+        [
+          "Portugal",
+          "Uzbekistan"
+        ],
+        [
+          "Colombia",
+          "IC Path 1 winner"
+        ],
+        [
+          "Colombia",
+          "Portugal"
+        ],
+        [
+          "IC Path 1 winner",
+          "Uzbekistan"
+        ]
+      ]
+    },
+    "Group L": {
+      "fixtures": [
+        [
+          "England",
+          "Croatia"
+        ],
+        [
+          "Ghana",
+          "Panama"
+        ],
+        [
+          "England",
+          "Ghana"
+        ],
+        [
+          "Panama",
+          "Croatia"
+        ],
+        [
+          "Panama",
+          "England"
+        ],
+        [
+          "Croatia",
+          "Ghana"
+        ]
+      ]
+    }
+  },
+  "knockoutStage": {
+    "roundOf32": [
+      {
+        "home": "Runner-up Group A",
+        "away": "Runner-up Group B"
+      },
+      {
+        "home": "Winner Group E",
+        "away": "3rd Group A/B/C/D/F"
+      },
+      {
+        "home": "Winner Group F",
+        "away": "Runner-up Group C"
+      },
+      {
+        "home": "Winner Group C",
+        "away": "Runner-up Group F"
+      },
+      {
+        "home": "Winner Group I",
+        "away": "3rd Group C/D/F/G/H"
+      },
+      {
+        "home": "Runner-up Group E",
+        "away": "Runner-up Group I"
+      },
+      {
+        "home": "Winner Group A",
+        "away": "3rd Group C/E/F/H/I"
+      },
+      {
+        "home": "Winner Group L",
+        "away": "3rd Group E/H/I/J/K"
+      },
+      {
+        "home": "Winner Group D",
+        "away": "3rd Group B/E/F/I/J"
+      },
+      {
+        "home": "Winner Group G",
+        "away": "3rd Group A/E/H/I/J"
+      },
+      {
+        "home": "Runner-up Group K",
+        "away": "Runner-up Group L"
+      },
+      {
+        "home": "Winner Group H",
+        "away": "Runner-up Group J"
+      },
+      {
+        "home": "Winner Group B",
+        "away": "3rd Group E/F/G/I/J"
+      },
+      {
+        "home": "Winner Group J",
+        "away": "Runner-up Group H"
+      },
+      {
+        "home": "Winner Group K",
+        "away": "3rd Group D/E/I/J/L"
+      },
+      {
+        "home": "Runner-up Group D",
+        "away": "Runner-up Group G"
+      }
+    ],
+    "roundOf16": [
+      {
+        "home": "Winner Match 74",
+        "away": "Winner Match 77"
+      },
+      {
+        "home": "Winner Match 73",
+        "away": "Winner Match 75"
+      },
+      {
+        "home": "Winner Match 76",
+        "away": "Winner Match 78"
+      },
+      {
+        "home": "Winner Match 79",
+        "away": "Winner Match 80"
+      },
+      {
+        "home": "Winner Match 83",
+        "away": "Winner Match 84"
+      },
+      {
+        "home": "Winner Match 81",
+        "away": "Winner Match 82"
+      },
+      {
+        "home": "Winner Match 86",
+        "away": "Winner Match 88"
+      },
+      {
+        "home": "Winner Match 85",
+        "away": "Winner Match 87"
+      }
+    ],
+    "quarterfinals": [
+      {
+        "home": "Winner Match 89",
+        "away": "Winner Match 90"
+      },
+      {
+        "home": "Winner Match 93",
+        "away": "Winner Match 94"
+      },
+      {
+        "home": "Winner Match 91",
+        "away": "Winner Match 92"
+      },
+      {
+        "home": "Winner Match 95",
+        "away": "Winner Match 96"
+      }
+    ],
+    "semifinals": [
+      {
+        "home": "Winner Match 97",
+        "away": "Winner Match 98"
+      },
+      {
+        "home": "Winner Match 99",
+        "away": "Winner Match 100"
+      }
+    ],
+    "thirdPlace": {
+      "home": "Loser Match 101",
+      "away": "Loser Match 102"
+    },
+    "final": {
+      "home": "Winner Match 101",
+      "away": "Winner Match 102"
+    }
+  }
+}

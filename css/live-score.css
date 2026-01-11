@@ -1,0 +1,400 @@
+body {
+  margin: 0;
+}
+
+.container-fluid,
+.content {
+  max-width: 1440px;
+  margin: auto;
+}
+
+#game-content {
+  position: sticky;
+  top: 70px;
+  overflow-y: auto;
+  border-color: #1bcfcf;
+}
+
+#game-content .card-header {
+  background-color: #1bcfcf;
+  color: #fff;
+}
+
+#game-content .card-header .fw-semibold {
+  color: #fff;
+}
+
+#game-content api-sports-widget {
+  max-height: calc(100vh - 100px);
+}
+
+#detail-content api-sports-widget {
+  max-height: calc(100vh - 140px);
+}
+
+.detail-close {
+  filter: invert(1);
+  opacity: 0.8;
+}
+
+.detail-close:hover {
+  opacity: 1;
+}
+
+#leagues-list {
+  position: sticky;
+  top: 70px;
+  overflow-y: auto;
+}
+
+.match-card {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.05);
+}
+
+.live-scores-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.live-sim-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.live-sim-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 220px;
+}
+
+.live-sim-form .form-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6c757d;
+}
+
+.live-sim-form-fields {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.live-sim-form-fields .form-control {
+  flex: 1;
+  min-width: 160px;
+}
+
+.live-score-app input[type="date"] {
+  font-size: 20px;
+}
+
+.live-filters {
+  margin-top: 0;
+}
+
+.live-filters .btn {
+  min-width: 110px;
+}
+
+.live-matches {
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.live-matches .match-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.live-matches .match-card .match-actions {
+  order: -1;
+  margin: 0;
+}
+
+.live-matches .match-card .match-actions .btn {
+  padding: 0.35rem 0.75rem;
+}
+
+.live-matches .match-card .teams {
+  flex: 1 1 220px;
+  margin: 0;
+}
+
+.live-matches .match-card .meta {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+.tiny-text {
+  font-size: 0.7rem;
+}
+
+.match-card .teams,
+.match-card .match-teams {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.match-card .meta,
+.match-card .match-time {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.match-card .match-league {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #adb5bd;
+  margin-bottom: 0.25rem;
+}
+
+.match-card .match-actions {
+  margin-top: 0.75rem;
+  text-align: right;
+}
+
+.motd-card {
+  border: 1px solid #ffd166;
+  background: linear-gradient(135deg, #fff8e1, #fff);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(255, 193, 7, 0.2);
+}
+
+.motd-card h3 {
+  margin: 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #c28a00;
+}
+
+.motd-card h2 {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 1.4rem;
+}
+
+.trending-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.live-filters .btn {
+  min-width: 120px;
+}
+
+.standings-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.standings-section th,
+.standings-section td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 0.9rem;
+}
+
+.standings-section th {
+  background: #f8f9fa;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.live-score-page {
+  background: linear-gradient(180deg, #101822 0%, #0b1024 260px, #f5f7fb 260px, #f5f7fb 100%);
+  color: #0f172a;
+}
+
+.live-score-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.live-score-main {
+  flex: 1;
+  padding-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.live-score-hero {
+  padding: 2rem 0 1.5rem;
+  text-align: center;
+  color: #fff;
+  min-height: 0;
+  margin-bottom: 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.live-score-hero-card {
+  width: min(100%, 960px);
+  background: rgba(7, 12, 22, 0.85);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 1.5rem 2rem 2rem;
+  box-shadow: 0 25px 60px rgba(3, 8, 20, 0.35);
+  position: relative;
+  z-index: 1;
+}
+
+.hero-copy {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.live-score-hero .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 0.5rem;
+}
+
+.live-score-hero h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.live-score-hero p {
+  max-width: 760px;
+  margin: 0.5rem auto 0;
+  color: rgba(255,255,255,0.9);
+}
+
+.live-score-hero .hero-sub {
+  margin-top: 0.25rem;
+}
+
+.hero-grid {
+  display: none;
+}
+
+.hero-grid-item {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.hero-grid-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 0.25rem;
+}
+
+.hero-grid-text {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.4;
+}
+
+.live-score-app {
+  margin-top: 0;
+  padding: 1.5rem 0 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.live-score-app .content {
+  background: #f5f5f7;
+  border-radius: 1rem;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.15);
+}
+
+.live-score-app nav.header {
+  border-bottom: 1px solid rgba(16, 24, 36, 0.08);
+}
+
+/* Hide custom live matches + standings blocks */
+.live-score-page .live-scores,
+.live-score-page .standings-section {
+  display: none !important;
+}
+
+@media (max-width: 991px) {
+  .live-score-app .content,
+  .live-score-page .live-scores,
+  .live-score-page .standings-section {
+    border-radius: 1rem;
+    margin-top: 1rem;
+  }
+
+  .live-score-app {
+    margin-top: 0;
+    padding-top: 1rem;
+  }
+
+  .live-score-main {
+    padding-bottom: 6rem;
+  }
+
+  #game-content {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -12px 35px rgba(12, 15, 28, 0.3);
+    transform: translateY(105%);
+    transition: transform 0.3s ease;
+    z-index: 30;
+    max-height: 65vh;
+    overflow: hidden;
+    opacity: 0;
+  }
+
+  #game-content .card-body {
+    max-height: calc(65vh - 48px);
+    overflow-y: auto;
+  }
+
+  #game-content.is-empty {
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(105%);
+  }
+
+}
+
+body.detail-panel-open #game-content {
+  transform: translateY(0);
+  opacity: 1;
+}
+  #game-content .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  body.detail-panel-open #game-content .card-header {
+    opacity: 1;
+  }

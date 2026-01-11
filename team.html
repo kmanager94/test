@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="View club squads, tactics, ratings, and simulate matches on SoccerFootballSim.">
+  <link rel="canonical" href="https://soccerfootballsim.com/team">
+  <meta property="og:title" content="Team | SoccerFootballSim">
+  <meta property="og:description" content="View club squads, tactics, ratings, and simulate matches on SoccerFootballSim.">
+  <meta property="og:url" content="https://soccerfootballsim.com/team">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/search.css" />
+  <link rel="stylesheet" href="css/formation_card.css" />
+  <link rel="stylesheet" href="css/i18n.css">
+  <link rel="stylesheet" href="css/team.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="world-cup-2026.html" data-i18n="World Cup 2026">World Cup 2026</a>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" id="loginLink" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container team-page-wrap">
+    <a class="team-back" href="javascript:history.back()" data-i18n="Go Back">← Go Back</a>
+
+    <div class="team-create-bar hidden" id="teamCreateBar">
+      <div class="create-grid">
+        <label>
+          <span data-i18n="Club name">Club name</span>
+          <input id="createTeamName" type="text" placeholder="New Club" data-i18n-attr="placeholder" data-i18n="New Club">
+        </label>
+        <label>
+          <span data-i18n="Country / region">Country / region</span>
+          <input id="createTeamCountry" type="text" placeholder="Country" list="countryList" data-i18n-attr="placeholder" data-i18n="Country">
+        </label>
+        <label>
+          <span data-i18n="Pick your club Rating">Pick your club Rating</span>
+          <div class="range-wrap">
+            <input id="createTeamRating" type="range" min="1000" max="2100" value="1500">
+            <output id="createTeamRatingOut">1500</output>
+          </div>
+          <span class="muted-small" data-i18n="(1000 = Amateur Club to 2100 = Elite Club)">(1000 = Amateur Club to 2100 = Elite Club)</span>
+        </label>
+        <div class="create-actions">
+          <button class="btn btn-primary" type="button" id="createTeamSave" data-i18n="Save & open club">Save & open club</button>
+        </div>
+      </div>
+    </div>
+    <datalist id="countryList"></datalist>
+
+    <div class="team-header-card" id="teamHeaderCard">
+      <img id="teamBadge" class="team-badge" src="assets/logos/generic/default.svg" alt="Club badge">
+      <input id="teamBadgeInput" type="file" accept="image/png,image/svg+xml,image/jpeg" hidden>
+      <div class="team-header-main">
+        <div class="team-title">
+          <h1 id="teamName" data-i18n="Team">Team</h1>
+          <button class="btn btn-outline btn-sm" id="teamEditBtn" type="button" style="margin-left:10px;" data-i18n="Edit club">Edit club</button>
+        </div>
+        <div class="team-subline" id="teamSubline">
+          <span class="team-flag hidden" id="teamFlag" aria-hidden="true"></span>
+          <span id="teamSublineText">—</span>
+        </div>
+        <div class="team-rating-row">
+          <div class="team-stars" id="teamStars">★★★★★</div>
+          <div class="badge-pill" id="teamRatingNumber">—</div>
+          <div class="badge-pill" id="teamSeasonKpi" data-i18n="Season: All">Season: All</div>
+          <div class="badge-pill" id="teamTypeKpi" data-i18n="Squad: First Team">Squad: First Team</div>
+        </div>
+        <div class="muted-small" id="teamMotto"></div>
+      </div>
+
+      <div class="team-header-controls">
+        <div class="team-field">
+          <label for="teamSeasonSelect" data-i18n="Season">Season</label>
+          <select id="teamSeasonSelect"></select>
+        </div>
+        <div class="team-field">
+          <label for="teamTypeSelect" data-i18n="Team">Team</label>
+          <select id="teamTypeSelect">
+            <option value="First Team" data-i18n="First Team">First Team</option>
+            <option value="U20" data-i18n="U20">U20</option>
+            <option value="U17" data-i18n="U17">U17</option>
+          </select>
+        </div>
+        <button class="btn btn-outline" id="clubInfoBtn" type="button" data-i18n="Edit club info">Edit club info</button>
+      </div>
+    </div>
+
+    <div class="team-grid">
+      <section class="team-card collapsible" id="squadSection" data-collapsible="squadBody">
+        <div class="section-head">
+          <h2 data-i18n="Squad Overview">Squad Overview</h2>
+          <div class="section-actions squad-actions">
+            <div class="squad-actions-main">
+              <input type="search" id="squadSearch" placeholder="Search players…" data-i18n-attr="placeholder" data-i18n="Search players…" />
+              <div class="squad-actions-row">
+                <div class="squad-actions-left">
+                  <button class="btn btn-outline btn-sm" id="addPlayerBtn" type="button" data-i18n="+ Add">+ Add</button>
+                  <button class="btn btn-outline btn-sm" id="batchAddBtn" type="button" data-i18n="Batch Add">Batch Add</button>
+                  <button class="btn btn-outline btn-sm" id="importSquadBtn" type="button" data-i18n="Paste JSON">Paste JSON</button>
+                  <a class="btn btn-outline btn-sm" href="https://www.transfermarkt.us/" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-icon icon-tm">TM</span>Transfermarkt
+                  </a>
+                  <a class="btn btn-outline btn-sm" href="https://www.sofascore.com/en-us/" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-icon icon-sofa">S</span>Sofascore
+                  </a>
+                  <a class="btn btn-outline btn-sm" href="https://en.wikipedia.org/wiki/Main_Page" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-icon icon-wiki">W</span>Wikipedia
+                  </a>
+                  <button class="btn btn-outline btn-sm" id="resetSquadBtn" type="button" data-i18n="Reset">Reset</button>
+                </div>
+              </div>
+            </div>
+            <button class="section-toggle squad-toggle" type="button" aria-expanded="true" aria-controls="squadBody">
+              <span class="toggle-label" data-i18n="Hide">Hide</span>
+              <span class="toggle-icon">&#9662;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="section-body" id="squadBody">
+          <div class="team-tabs" id="squadTabs">
+            <button class="tab active" data-tab="all" type="button" data-i18n="All players">All players</button>
+            <button class="tab" data-tab="position" type="button" data-i18n="By position">By position</button>
+            <button class="tab" data-tab="role" type="button" data-i18n="By role">By role</button>
+          </div>
+
+          <div id="squadList"></div>
+          <div class="muted-small" id="squadHint"></div>
+        </div>
+      </section>
+
+      <section class="team-card collapsible" id="tacticsSection" data-collapsible="tacticsBody">
+        <div class="section-head">
+          <h2 data-i18n="Tactics & Formation">Tactics & Formation</h2>
+          <div class="section-actions">
+            <button class="btn btn-outline btn-sm" id="saveLineupBtn" type="button" data-i18n="Save lineup">Save lineup</button>
+            <button class="btn btn-outline btn-sm" id="loadLineupBtn" type="button" data-i18n="Load">Load</button>
+            <button class="btn btn-outline btn-sm" id="deleteLineupBtn" type="button" data-i18n="Delete">Delete</button>
+            <select id="loadLineupSelect"></select>
+            <button class="section-toggle" type="button" aria-expanded="true" aria-controls="tacticsBody">
+              <span class="toggle-label" data-i18n="Hide">Hide</span>
+              <span class="toggle-icon">&#9662;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="section-body" id="tacticsBody">
+          <div class="two-col">
+            <div>
+              <div class="muted-small" style="margin-bottom:8px;font-weight:800;" data-i18n="Presets">Presets</div>
+              <div class="team-tabs" id="tacticPresets">
+                <button class="tab active" data-preset="balanced" type="button" data-i18n="Balanced">Balanced</button>
+                <button class="tab" data-preset="attacking" type="button" data-i18n="Attacking">Attacking</button>
+                <button class="tab" data-preset="defensive" type="button" data-i18n="Defensive">Defensive</button>
+              </div>
+
+              <div class="muted-small" style="margin-top:10px;font-weight:800;" data-i18n="Team instructions">Team instructions</div>
+              <div class="two-col" style="margin-top:8px;">
+                <div class="team-field" style="min-width:auto;">
+                  <label for="mentalitySelect" data-i18n="Mentality">Mentality</label>
+                  <select id="mentalitySelect">
+                    <option value="Balanced" data-i18n="Balanced">Balanced</option>
+                    <option value="Attacking" data-i18n="Attacking">Attacking</option>
+                    <option value="Defensive" data-i18n="Defensive">Defensive</option>
+                  </select>
+                </div>
+                <div class="team-field" style="min-width:auto;">
+                  <label for="widthRange" data-i18n="Width">Width</label>
+                  <input id="widthRange" type="range" min="0" max="100" value="50" />
+                </div>
+                <div class="team-field" style="min-width:auto;">
+                  <label for="pressRange" data-i18n="Pressing">Pressing</label>
+                  <input id="pressRange" type="range" min="0" max="100" value="50" />
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="muted-small" style="margin-bottom:8px;font-weight:800;" data-i18n="Match readiness">Match readiness</div>
+              <div class="readiness-row" id="readinessRow">
+                <div class="badge-pill ok" id="chemistryPill" data-i18n="Chemistry: —">Chemistry: —</div>
+                <div class="badge-pill" id="fitnessPill" data-i18n="Fitness: —">Fitness: —</div>
+                <div class="badge-pill" id="benchPill" data-i18n="Bench: —">Bench: —</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px;">
+              <div class="formation-card" id="teamFormationCard" data-team="home">
+                <div class="formation-card-header">
+                  <div class="formation-team">
+                    <div class="team-name" id="formationTeamName">
+                      <span id="formationTeamNameText">Team</span>
+                    </div>
+                  </div>
+                  <div class="formation-actions">
+                    <select class="formationSelect" id="teamFormationSelect"></select>
+                  </div>
+                </div>
+              <div class="pitch"></div>
+              <div class="bench">
+                <div class="bench-title" data-i18n="Bench">Bench</div>
+                <div class="bench-row"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="muted-small" style="margin-top:10px;" data-i18n="Tip: Drag & drop on desktop. On mobile, tap one player then tap another to swap.">
+            Tip: Drag & drop on desktop. On mobile, tap one player then tap another to swap.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="team-card collapsible" id="matchesSection" style="margin-top:16px;" data-collapsible="matchesBody">
+      <div class="section-head">
+        <h2 data-i18n="Match History & Performance">Match History & Performance</h2>
+        <div class="section-actions">
+          <button class="btn btn-outline btn-sm" id="refreshMatchesBtn" type="button" data-i18n="Refresh">Refresh</button>
+          <button class="section-toggle" type="button" aria-expanded="true" aria-controls="matchesBody">
+            <span class="toggle-label" data-i18n="Hide">Hide</span>
+            <span class="toggle-icon">&#9662;</span>
+          </button>
+        </div>
+      </div>
+      <div class="section-body" id="matchesBody">
+        <div id="matchHistoryList" class="match-list"></div>
+        <div class="muted-small" id="matchHistoryHint"></div>
+      </div>
+    </section>
+
+    <section class="team-card collapsible" id="seasonSection" style="margin-top:16px;" data-collapsible="seasonBody">
+      <div class="section-head">
+        <h2 data-i18n="Season Overview">Season Overview</h2>
+        <div class="section-actions">
+          <button class="section-toggle" type="button" aria-expanded="true" aria-controls="seasonBody">
+            <span class="toggle-label" data-i18n="Hide">Hide</span>
+            <span class="toggle-icon">&#9662;</span>
+          </button>
+        </div>
+      </div>
+      <div class="section-body" id="seasonBody">
+        <div class="team-mini-grid" id="seasonKpis"></div>
+        <div class="muted-small" id="seasonHint" style="margin-top:10px;"></div>
+      </div>
+    </section>
+
+    <section class="team-card collapsible" id="statsSection" style="margin-top:16px;" data-collapsible="statsBody">
+      <div class="section-head">
+        <h2 data-i18n="Statistics Hub">Statistics Hub</h2>
+        <div class="section-actions">
+          <button class="section-toggle" type="button" aria-expanded="true" aria-controls="statsBody">
+            <span class="toggle-label" data-i18n="Hide">Hide</span>
+            <span class="toggle-icon">&#9662;</span>
+          </button>
+        </div>
+      </div>
+      <div class="section-body" id="statsBody">
+        <div class="team-mini-grid" id="teamStatsKpis"></div>
+
+        <div style="margin-top:14px;">
+          <h3 style="margin:0 0 8px;font-size:16px;" data-i18n="Player stats">Player stats</h3>
+          <div class="two-col">
+            <div>
+              <div class="muted-small" style="font-weight:800;margin-bottom:6px;" data-i18n="Top scorers">Top scorers</div>
+              <div id="topScorers"></div>
+            </div>
+            <div>
+              <div class="muted-small" style="font-weight:800;margin-bottom:6px;" data-i18n="Top assisters">Top assisters</div>
+              <div id="topAssisters"></div>
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <div class="muted-small" style="font-weight:800;margin-bottom:6px;" data-i18n="Most minutes">Most minutes</div>
+            <div id="topMinutes"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-card collapsible" id="historySection" style="margin-top:16px;" data-collapsible="historyBody">
+      <div class="section-head">
+        <h2 data-i18n="Club History">Club History</h2>
+        <div class="section-actions">
+          <button class="section-toggle" type="button" aria-expanded="true" aria-controls="historyBody">
+            <span class="toggle-label" data-i18n="Hide">Hide</span>
+            <span class="toggle-icon">&#9662;</span>
+          </button>
+        </div>
+      </div>
+      <div class="section-body" id="historyBody">
+        <div class="two-col">
+          <div>
+            <div class="muted-small" style="font-weight:800;margin-bottom:6px;" data-i18n="Trophies & titles">Trophies & titles</div>
+            <div id="trophyList"></div>
+          </div>
+          <div>
+            <div class="muted-small" style="font-weight:800;margin-bottom:6px;" data-i18n="Past seasons (from your sims)">Past seasons (from your sims)</div>
+            <div id="pastSeasons"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Player Profile Modal -->
+  <div class="modal hidden" id="playerModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Player profile">
+      <div class="modal-header">
+        <div class="modal-title" id="playerModalTitle">Player</div>
+        <button class="modal-close" type="button" data-action="close">✕</button>
+      </div>
+
+      <div class="muted-small" id="playerModalSubtitle"></div>
+
+      <div class="form-grid" style="margin-top:10px;">
+        <label>Full name
+          <input id="pfName" type="text" maxlength="40" />
+        </label>
+        <label>Age
+          <input id="pfAge" type="number" min="14" max="45" />
+        </label>
+        <label>Nationality
+          <input id="pfNationality" type="text" maxlength="40" />
+        </label>
+        <label>Preferred foot
+          <select id="pfFoot">
+            <option value="R">Right</option>
+            <option value="L">Left</option>
+            <option value="B">Both</option>
+          </select>
+        </label>
+        <label>Primary position
+          <select id="pfPrimary"></select>
+        </label>
+        <label>Secondary positions (comma)
+          <input id="pfSecondary" type="text" placeholder="e.g., RM, LM" />
+        </label>
+        <label>Overall rating
+          <input id="pfRating" type="number" min="1" max="99" />
+        </label>
+        <label>Shirt number
+          <input id="pfNumber" type="number" min="1" max="99" />
+        </label>
+        <label>Fitness (0-100)
+          <input id="pfFitness" type="number" min="0" max="100" />
+        </label>
+        <label>Roles (comma)
+          <input id="pfRoles" type="text" placeholder="e.g., Poacher, B2B" />
+        </label>
+      </div>
+
+      <div class="attr-bars">
+        <div class="attr-row">
+          <div class="attr-label">Technical</div>
+          <input id="pfTech" type="range" min="1" max="20" value="10">
+          <div class="attr-val" id="pfTechVal">10</div>
+        </div>
+        <div class="attr-row">
+          <div class="attr-label">Mental</div>
+          <input id="pfMental" type="range" min="1" max="20" value="10">
+          <div class="attr-val" id="pfMentalVal">10</div>
+        </div>
+        <div class="attr-row">
+          <div class="attr-label">Physical</div>
+          <input id="pfPhysical" type="range" min="1" max="20" value="10">
+          <div class="attr-val" id="pfPhysicalVal">10</div>
+        </div>
+      </div>
+
+      <label style="display:flex;flex-direction:column;gap:6px;margin-top:10px;font-weight:900;color:#475569;font-size:12px;">
+        Bio / Notes
+        <textarea id="pfBio" maxlength="240" placeholder="Short description…"></textarea>
+      </label>
+
+      <div style="margin-top:10px;">
+        <div class="muted-small" style="font-weight:800;">Match stats (from your sims)</div>
+        <div class="readiness-row" id="playerStatsPills"></div>
+      </div>
+
+      <div class="modal-actions" style="margin-top:12px;">
+        <button class="btn btn-outline" type="button" id="deletePlayerBtn">Delete</button>
+        <button class="btn btn-outline" type="button" id="promotePlayerBtn">Promote to First Team</button>
+        <button class="btn btn-primary" type="button" id="savePlayerBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Club Info Modal -->
+  <div class="modal hidden" id="clubModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Club info">
+      <div class="modal-header">
+        <div class="modal-title" data-i18n="Club info">Club info</div>
+        <button class="modal-close" type="button" data-action="close">✕</button>
+      </div>
+
+      <div class="form-grid" style="margin-top:10px;">
+        <label><span data-i18n="Motto / description">Motto / description</span>
+          <input id="clubMottoInput" type="text" maxlength="90" placeholder="e.g., Pride of the city" data-i18n-attr="placeholder" data-i18n="e.g., Pride of the city" />
+        </label>
+        <label><span data-i18n="Country / region">Country / region</span>
+          <input id="clubCountryInput" type="text" maxlength="60" placeholder="e.g., Brazil" data-i18n-attr="placeholder" data-i18n="e.g., Brazil" />
+        </label>
+        <label data-i18n="Founded year">Founded year
+          <input id="clubFoundedInput" type="number" min="1800" max="2100" placeholder="—" />
+        </label>
+        <label><span data-i18n="Stadium name">Stadium name</span>
+          <input id="clubStadiumInput" type="text" maxlength="60" placeholder="—" />
+        </label>
+        <label data-i18n="Capacity">Capacity
+          <input id="clubCapacityInput" type="number" min="0" max="300000" placeholder="—" />
+        </label>
+      </div>
+
+      <label style="display:flex;flex-direction:column;gap:6px;margin-top:10px;font-weight:900;color:#475569;font-size:12px;">
+        <span data-i18n="Short club bio">Short club bio</span>
+        <textarea id="clubBioInput" maxlength="240" placeholder="Optional…" data-i18n-attr="placeholder" data-i18n="Optional…"></textarea>
+      </label>
+
+      <div class="modal-actions" style="margin-top:12px;">
+        <button class="btn btn-primary" type="button" id="saveClubInfoBtn" data-i18n="Save">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/usertype.js"></script>
+  <script src="js/search_teams.js"></script>
+  <script src="js/formation_card_component.js"></script>
+  <script src="js/squad_paste.js"></script>
+  <script src="js/team_page.js"></script>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

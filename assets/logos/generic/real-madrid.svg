@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Real Madrid crest">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="s" cx="32%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#fce57e"/>
+      <stop offset="50%" stop-color="#f6d03f"/>
+      <stop offset="100%" stop-color="#d6a500"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#e7e9ed"/>
+      <stop offset="100%" stop-color="#cfd6df"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="11" fill="url(#gold)" stroke="#b07a00" stroke-width="0.6"/>
+  <circle cx="12" cy="12" r="11" fill="url(#g)"/>
+  <circle cx="12" cy="12" r="8" fill="url(#silver)" stroke="rgba(0,0,0,0.22)" stroke-width="0.7"/>
+  <circle cx="12" cy="12" r="8" fill="url(#s)"/>
+</svg>

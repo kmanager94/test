@@ -1,0 +1,434 @@
+{
+  "regions": {
+    "Global": {
+      "base": 1700,
+      "decay": 15,
+      "floor": 1250
+    },
+    "Europe": {
+      "base": 1550,
+      "decay": 12,
+      "floor": 1150
+    },
+    "Americas": {
+      "base": 1725,
+      "decay": 15,
+      "floor": 1320
+    },
+    "Asia": {
+      "base": 1650,
+      "decay": 15,
+      "floor": 1280
+    },
+    "Africa": {
+      "base": 1620,
+      "decay": 16,
+      "floor": 1250
+    },
+    "Oceania": {
+      "base": 1580,
+      "decay": 16,
+      "floor": 1220
+    }
+  },
+  "countries": {
+    "England": {
+      "base": 1965,
+      "decay": 18,
+      "floor": 1500,
+      "leagues": {
+        "Premier League": {
+          "base": 1965,
+          "decay": 18,
+          "floor": 1550
+        },
+        "EFL Championship 2025": {
+          "base": 1760,
+          "decay": 12,
+          "floor": 1450
+        },
+        "EFL League One 2025": {
+          "base": 1625,
+          "decay": 10,
+          "floor": 1400
+        },
+        "EFL League Two 2025": {
+          "base": 1500,
+          "decay": 8,
+          "floor": 1325
+        }
+      }
+    },
+    "Spain": {
+      "base": 1935,
+      "decay": 17,
+      "floor": 1500,
+      "leagues": {
+        "La Liga": {
+          "base": 1935,
+          "decay": 17,
+          "floor": 1500
+        },
+        "Segunda División": {
+          "base": 1730,
+          "decay": 12,
+          "floor": 1400
+        },
+        "Primera Federación": {
+          "base": 1600,
+          "decay": 10,
+          "floor": 1350
+        },
+        "Segunda Federación": {
+          "base": 1500,
+          "decay": 8,
+          "floor": 1250
+        }
+      }
+    },
+    "Germany": {
+      "base": 1910,
+      "decay": 17,
+      "floor": 1480,
+      "leagues": {
+        "Bundesliga": {
+          "base": 1910,
+          "decay": 17,
+          "floor": 1500
+        },
+        "2. Bundesliga": {
+          "base": 1730,
+          "decay": 12,
+          "floor": 1420
+        },
+        "3. Liga": {
+          "base": 1590,
+          "decay": 10,
+          "floor": 1350
+        }
+      }
+    },
+    "Italy": {
+      "base": 1900,
+      "decay": 17,
+      "floor": 1480,
+      "leagues": {
+        "Serie A": {
+          "base": 1900,
+          "decay": 17,
+          "floor": 1480
+        },
+        "Serie B 2025": {
+          "base": 1700,
+          "decay": 12,
+          "floor": 1400
+        }
+      }
+    },
+    "France": {
+      "base": 1860,
+      "decay": 16,
+      "floor": 1460,
+      "leagues": {
+        "Ligue 1": {
+          "base": 1860,
+          "decay": 16,
+          "floor": 1460
+        },
+        "Ligue 2": {
+          "base": 1680,
+          "decay": 12,
+          "floor": 1400
+        },
+        "Championnat National": {
+          "base": 1580,
+          "decay": 10,
+          "floor": 1300
+        }
+      }
+    },
+    "Portugal": {
+      "base": 1810,
+      "decay": 15,
+      "floor": 1420
+    },
+    "Netherlands": {
+      "base": 1820,
+      "decay": 15,
+      "floor": 1420
+    },
+    "Belgium": {
+      "base": 1780,
+      "decay": 14,
+      "floor": 1400
+    },
+    "Turkey": {
+      "base": 1760,
+      "decay": 14,
+      "floor": 1380
+    },
+    "Scotland": {
+      "base": 1740,
+      "decay": 14,
+      "floor": 1360,
+      "leagues": {
+        "Scottish Premiership": {
+          "base": 1740,
+          "decay": 14,
+          "floor": 1380
+        }
+      }
+    },
+    "USA": {
+      "base": 1770,
+      "decay": 13,
+      "floor": 1400,
+      "leagues": {
+        "Major League Soccer": {
+          "base": 1770,
+          "decay": 13,
+          "floor": 1420
+        }
+      }
+    },
+    "Mexico": {
+      "base": 1760,
+      "decay": 14,
+      "floor": 1400
+    },
+    "Brazil": {
+      "base": 1840,
+      "decay": 15,
+      "floor": 1350,
+      "leagues": {
+        "Série A": {
+          "base": 1840,
+          "decay": 15,
+          "floor": 1400
+        },
+        "Série B 2025": {
+          "base": 1700,
+          "decay": 11,
+          "floor": 1350
+        },
+        "Série C 2025": {
+          "base": 1560,
+          "decay": 9,
+          "floor": 1300
+        },
+        "Série D 2025": {
+          "base": 1460,
+          "decay": 7,
+          "floor": 1260
+        }
+      }
+    },
+    "Argentina": {
+      "base": 1820,
+      "decay": 15,
+      "floor": 1380
+    },
+    "Colombia": {
+      "base": 1750,
+      "decay": 14,
+      "floor": 1360
+    },
+    "Uruguay": {
+      "base": 1750,
+      "decay": 14,
+      "floor": 1340
+    },
+    "Chile": {
+      "base": 1730,
+      "decay": 14,
+      "floor": 1340
+    },
+    "Japan": {
+      "base": 1720,
+      "decay": 13,
+      "floor": 1350
+    },
+    "South Korea": {
+      "base": 1710,
+      "decay": 13,
+      "floor": 1350
+    },
+    "China": {
+      "base": 1680,
+      "decay": 13,
+      "floor": 1320
+    },
+    "Saudi Arabia": {
+      "base": 1740,
+      "decay": 14,
+      "floor": 1360
+    },
+    "Qatar": {
+      "base": 1680,
+      "decay": 13,
+      "floor": 1320
+    },
+    "Australia": {
+      "base": 1700,
+      "decay": 13,
+      "floor": 1340
+    },
+    "Morocco": {
+      "base": 1690,
+      "decay": 13,
+      "floor": 1320
+    },
+    "Egypt": {
+      "base": 1700,
+      "decay": 13,
+      "floor": 1330
+    },
+    "South Africa": {
+      "base": 1680,
+      "decay": 13,
+      "floor": 1300
+    },
+    "Nigeria": {
+      "base": 1640,
+      "decay": 13,
+      "floor": 1280
+    }
+  },
+  "clubOverrides": {
+    "england::manchester-city": {
+      "elo": 2050
+    },
+    "england::liverpool": {
+      "elo": 1988
+    },
+    "england::arsenal": {
+      "elo": 1975
+    },
+    "england::tottenham-hotspur": {
+      "elo": 1865
+    },
+    "england::chelsea": {
+      "elo": 1870
+    },
+    "england::manchester-united": {
+      "elo": 1860
+    },
+    "spain::real-madrid": {
+      "elo": 2045
+    },
+    "spain::barcelona": {
+      "elo": 1995
+    },
+    "spain::atletico-madrid": {
+      "elo": 1910
+    },
+    "germany::bayern-munich": {
+      "elo": 2020
+    },
+    "germany::borussia-dortmund": {
+      "elo": 1915
+    },
+    "germany::rb-leipzig": {
+      "elo": 1885
+    },
+    "italy::inter-milan": {
+      "elo": 1960
+    },
+    "italy::ac-milan": {
+      "elo": 1885
+    },
+    "italy::juventus": {
+      "elo": 1905
+    },
+    "italy::napoli": {
+      "elo": 1895
+    },
+    "france::paris-saint-germain": {
+      "elo": 1955
+    },
+    "france::lyon": {
+      "elo": 1810
+    },
+    "france::marseille": {
+      "elo": 1850
+    },
+    "portugal::sporting-cp": {
+      "elo": 1855
+    },
+    "portugal::porto": {
+      "elo": 1865
+    },
+    "portugal::benfica": {
+      "elo": 1870
+    },
+    "netherlands::ajax": {
+      "elo": 1840
+    },
+    "netherlands::psv-eindhoven": {
+      "elo": 1860
+    },
+    "netherlands::feyenoord": {
+      "elo": 1845
+    },
+    "brazil::palmeiras": {
+      "elo": 1870
+    },
+    "brazil::flamengo": {
+      "elo": 1865
+    },
+    "brazil::atletico-mineiro": {
+      "elo": 1840
+    },
+    "brazil::fluminense": {
+      "elo": 1835
+    },
+    "argentina::river-plate": {
+      "elo": 1860
+    },
+    "argentina::boca-juniors": {
+      "elo": 1825
+    },
+    "uruguay::nacional": {
+      "elo": 1765
+    },
+    "uruguay::penarol": {
+      "elo": 1780
+    },
+    "usa::lafc": {
+      "elo": 1820
+    },
+    "usa::philadelphia-union": {
+      "elo": 1800
+    },
+    "mexico::club-america": {
+      "elo": 1850
+    },
+    "mexico::tigres-uanl": {
+      "elo": 1840
+    },
+    "japan::vissel-kobe": {
+      "elo": 1770
+    },
+    "south-korea::ulsan-hd-fc": {
+      "elo": 1760
+    },
+    "saudi-arabia::al-hilal": {
+      "elo": 1860
+    },
+    "qatar::al-sadd": {
+      "elo": 1740
+    },
+    "morocco::wydad-casablanca": {
+      "elo": 1780
+    },
+    "egypt::al-ahly": {
+      "elo": 1820
+    },
+    "egypt::zamalek-sc": {
+      "elo": 1750
+    },
+    "south-africa::mamelodi-sundowns": {
+      "elo": 1760
+    }
+  }
+}

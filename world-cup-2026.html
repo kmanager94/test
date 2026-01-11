@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>World Cup 2026 Simulator | SoccerFootballSim</title>
+<meta name="description" content="Simulate the FIFA World Cup 2026 with real groups, match predictions, standings, knockout stages and final winner. Interactive World Cup simulator updated in real time." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://soccerfootballsim.com/world-cup-2026.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="World Cup 2026 Simulator" />
+<meta property="og:description" content="Simulate the FIFA World Cup 2026 with real groups, match predictions, standings, knockout stages and final winner. Interactive World Cup simulator updated in real time." />
+<meta property="og:image" content="https://soccerfootballsim.com/assets/seo/og-image-soccerfootballsim.jpg" />
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebPage",
+  "name":"World Cup 2026 Simulator",
+  "description":"Simulate the FIFA World Cup 2026 with real groups, match predictions, standings, knockout stages and final winner. Interactive World Cup simulator updated in real time.",
+  "url":"https://soccerfootballsim.com/world-cup-2026.html",
+  "inLanguage":"en",
+  "image":"https://soccerfootballsim.com/assets/seo/og-image-soccerfootballsim.jpg",
+  "publisher":{
+    "@type":"Organization",
+    "name":"SoccerFootballSim",
+    "url":"https://soccerfootballsim.com"
+  }
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/i18n.css">
+<style>
+.wc-shell{padding:32px 0 48px;}
+.wc-app{color:#0f172a;}
+.wc-hero{display:flex;flex-direction:column;gap:8px;margin-bottom:20px;text-align:center;}
+.wc-hero h1{font-size:28px;letter-spacing:0.04em;}
+.wc-hero .sub{color:#6b7280;font-size:14px;}
+.wc-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:16px;align-items:start;}
+.wc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.wc-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px 14px;box-shadow:0 8px 20px rgba(15,23,42,0.06);}
+.wc-card h3{margin:0 0 8px;font-size:16px;letter-spacing:0.02em;}
+.wc-team-chip{display:inline-flex;align-items:center;gap:6px;}
+.wc-team-chip-link{color:inherit;text-decoration:none;}
+.wc-team-chip-link:hover{text-decoration:underline;}
+.wc-flag{position:relative;display:inline-block;width:18px;height:18px;border-radius:50%;background-size:cover;background-position:center;background-repeat:no-repeat;flex-shrink:0;box-shadow:0 2px 6px rgba(15,23,42,0.18);overflow:hidden;}
+.wc-flag::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0));pointer-events:none;}
+.wc-pill{display:inline-flex;align-items:center;gap:6px;}
+.wc-playoff{display:flex;flex-direction:column;gap:6px;margin-top:8px;padding-top:8px;border-top:1px dashed #e5e7eb;}
+.wc-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px;}
+.wc-actions button{background:var(--primary);color:#fff;border:none;border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer;box-shadow:0 6px 14px rgba(37,99,235,0.28);}
+.wc-actions button.secondary{background:#f9fafb;color:#0f172a;border:1px solid #d1d5db;box-shadow:none;}
+.muted{color:#6b7280;font-size:12px;}
+.wc-fixture-row{display:grid;grid-template-columns:1fr auto 1fr auto;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid #e5e7eb;}
+.wc-fixture-team{text-align:left;display:flex;justify-content:flex-start;}
+.wc-fixture-team.away{text-align:right;justify-content:flex-end;}
+.wc-fixture-team .wc-team-chip{font-size:13px;}
+.wc-fixture-score{font-weight:700;color:#0f172a;min-width:46px;text-align:center;}
+.wc-fixture-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+.wc-fixture-actions .wc-sim-btn{padding:4px 8px;}
+.wc-sim-btn{background:#0a74ff;color:#fff;border:none;border-radius:8px;padding:4px 8px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(10,116,255,0.22);}
+.wc-sim-btn.secondary{background:#f9fafb;color:#0f172a;border:1px solid #d1d5db;box-shadow:none;}
+.wc-sim-btn.ghost{background:#ffffff;color:#0f172a;border:1px dashed #d1d5db;box-shadow:none;}
+.wc-fixture-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+.wc-score{font-weight:700;}
+.wc-standings-pane{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px;box-shadow:0 8px 20px rgba(15,23,42,0.06);}
+.wc-standings-pane h2{margin:0 0 10px;font-size:16px;}
+.wc-leaders{margin:12px 0;padding:12px;border:1px solid #e5e7eb;border-radius:12px;background:linear-gradient(135deg,#f8fafc,#e0ecff);box-shadow:0 10px 24px rgba(15,23,42,0.06);}
+.wc-leaders .eyebrow{margin:0;font-size:11px;letter-spacing:0.08em;color:#475569;text-transform:uppercase;}
+.wc-leaders h3{margin:2px 0 4px;font-size:15px;}
+.wc-leaders .muted{margin:4px 0 0;}
+.wc-leaders .leaderboard-grid{margin-top:10px;}
+.wc-leaders .leaderboard-card{background:#fff;}
+.wc-standings-group{margin-bottom:12px;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;}
+.wc-standings-group h4{margin:0;padding:8px 10px;background:#f9fafb;border-bottom:1px solid #e5e7eb;font-size:14px;display:flex;justify-content:space-between;align-items:center;}
+.wc-standings-table{width:100%;border-collapse:collapse;font-size:12px;}
+.wc-standings-table th,.wc-standings-table td{padding:6px 8px;text-align:left;border-bottom:1px solid #f1f5f9;}
+.wc-standings-table th{color:#6b7280;font-size:11px;letter-spacing:0.04em;}
+.wc-standings-row.qualify{background:rgba(34,197,94,0.08);}
+.wc-standings-row.qualify .pos-dot{background:#22c55e;}
+.pos-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#cbd5e1;margin-right:6px;}
+.wc-qualify-note{font-size:11px;color:#6b7280;margin:4px 0 8px;}
+.wc-third{margin-top:12px;padding-top:10px;border-top:1px solid #e5e7eb;}
+.wc-third h3{margin:0 0 6px;font-size:14px;}
+.wc-third p{margin:0 0 6px;font-size:11px;color:#6b7280;}
+.wc-third table{width:100%;border-collapse:collapse;font-size:12px;}
+.wc-third th,.wc-third td{padding:6px 8px;text-align:left;border-bottom:1px solid #f1f5f9;}
+.wc-third th{color:#6b7280;font-size:11px;letter-spacing:0.04em;}
+.wc-third .advance{background:rgba(59,130,246,0.08);}
+.wc-third .advance .pos-dot{background:#3b82f6;}
+.wc-ko{margin:18px auto 0;max-width:720px;width:100%;}
+.wc-ko h3{margin:0 0 8px;font-size:15px;}
+.wc-ko-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0;}
+.wc-ko-actions{display:flex;gap:8px;align-items:center;}
+.wc-ko-list{display:flex;flex-direction:column;gap:10px;}
+.wc-ko-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;align-items:center;gap:10px;justify-items:center;padding:10px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;box-shadow:0 6px 16px rgba(15,23,42,0.06);}
+.wc-ko-team{display:flex;flex-direction:column;gap:4px;}
+.wc-ko-team.left{align-items:flex-end;text-align:right;width:100%;}
+.wc-ko-team.right{align-items:flex-start;text-align:left;width:100%;}
+.wc-ko-score{font-weight:700;color:#0f172a;min-width:64px;text-align:center;justify-self:center;}
+.wc-ko-action{text-align:right;justify-self:end;}
+.wc-ko-row .wc-sim-btn{padding:6px 10px;}
+.wc-ko-row .muted.small{font-size:11px;color:#6b7280;}
+.wc-ko-mobile-slot{margin:12px 0;}
+@media(max-width:960px){.wc-layout{grid-template-columns:1fr;}}
+@media(max-width:960px){.wc-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="la_liga.html" data-i18n="La Liga">La Liga</a>
+        <a href="serie_a.html" data-i18n="Serie A">Serie A</a>
+        <a href="world-cup-2026.html" class="active" data-i18n="World Cup 2026">World Cup 2026</a>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+<main class="container wc-shell">
+  <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+  <section class="wc-app">
+    <div class="wc-hero">
+      <p class="eyebrow" data-i18n="FIFA World Cup 2026">FIFA World Cup 2026</p>
+      <h1 data-i18n="Simulate the FIFA World Cup 2026">Simulate the FIFA World Cup 2026</h1>
+      <p class="sub" data-i18n="Simulate the FIFA World Cup 2026 with real groups, match predictions, standings, knockout stages and final winner.">Simulate the FIFA World Cup 2026 with real groups, match predictions, standings, knockout stages and final winner.</p>
+    </div>
+
+    <div class="wc-actions">
+      <button
+        id="wcSubscribeBtn"
+        class="btn btn-primary subscribe-btn"
+        type="button"
+        onclick="subscribeUser()"
+        data-i18n="Subscribe Premium ($4.99/mo)"
+      >
+        Subscribe Premium ($4.99/mo)
+      </button>
+      <button id="wcMatchdayBtn" class="secondary" data-i18n="Simulate Matchday">Simulate Matchday 1</button>
+      <button id="wcResetBtn" class="secondary" data-i18n="Reset Playoff Picks">Reset Playoff Picks</button>
+    </div>
+
+    <div id="wcMessage" class="muted" style="text-align:center;margin-top:8px;"></div>
+
+    <div id="wcKoMobileSlot" class="wc-ko-mobile-slot"></div>
+
+    <div class="wc-layout">
+      <div class="wc-grid" id="wcGroups"></div>
+      <div class="wc-standings-pane">
+        <div id="wcStandings"></div>
+        <div class="wc-leaders" id="wcLeaders">
+          <p class="eyebrow" data-i18n="Stats leaderboard">Stats leaderboard</p>
+          <h3 data-i18n="World Cup leaders">World Cup leaders</h3>
+          <p class="muted small" id="wcStatsSub" data-i18n="Live sim goals &amp; assists from your World Cup runs.">Live sim goals &amp; assists from your World Cup runs.</p>
+          <div class="leaderboard-grid">
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top scorers">Top scorers</h4>
+              <div id="wcTopScorers"></div>
+            </div>
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top assisters">Top assisters</h4>
+              <div id="wcTopAssisters"></div>
+            </div>
+          </div>
+          <p class="muted small" id="wcStatsHint">Run live simulations to populate scorers and assisters.</p>
+        </div>
+        <div class="wc-third">
+          <h3 data-i18n="Third-Place Ranking">Third-Place Ranking</h3>
+          <div id="wcThird"></div>
+        </div>
+        <div class="wc-ko" id="wcKnockout"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <nav class="footer-seo-links">
+      <p class="footer-seo-links-title">Football simulator guides</p>
+      <ul>
+        <li><a href="simulate-football-matches.html">Simulate Football Matches</a></li>
+        <li><a href="premier_league.html">Premier League Simulator</a></li>
+        <li><a href="la_liga.html">La Liga Simulator</a></li>
+        <li><a href="champions-league-simulator.html">Champions League Simulator</a></li>
+        <li><a href="libertadores-simulator.html">Libertadores Simulator</a></li>
+        <li><a href="world-club-cup-simulator.html">Club World Cup Simulator</a></li>
+        <li><a href="best-football-simulators-2025.html">Best Football Simulators 2025</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/firebase.js"></script>
+<script type="module" src="assets/js/analytics.js"></script>
+<script type="module" src="js/subscribe.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/live_sim.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/navtoggle.js"></script>
+<script src="js/usertype.js"></script>
+<script>
+const DATA_URL="data/world_cup_2026.json";
+let baseData=null;
+let workingData=null;
+const STORAGE_KEY="wc2026_state";
+const ROUND_SIM_QUEUE_KEY="MS_ROUND_SIM_QUEUE";
+const NEXT_MD_STORAGE_KEY="wc2026_next_matchday";
+let nextMatchday=1;
+let koHomeParent=null;
+let koHomeNext=null;
+function resolvePageLang(){
+ const htmlLang=(typeof document!=="undefined"&&document.documentElement&&document.documentElement.lang)||"";
+ return htmlLang.toLowerCase();
+}
+function premiumMatchdayCopy(){
+ const lang=resolvePageLang();
+ if(lang.startsWith("pt")){
+  return "Simular rodadas completas da Copa do Mundo é um recurso Premium. Assine para desbloquear as simulações de rodadas.";
+ }
+ if(lang.startsWith("es")){
+  return "Simular jornadas completas de la Copa del Mundo es una función Premium. Suscríbete para desbloquear las simulaciones de jornadas.";
+ }
+ const en="Simulating full World Cup matchdays is a Premium feature. Subscribe to unlock matchday simulations.";
+ return wcTranslate(en,en);
+}
+function wcTranslate(key,fallback){
+ if(window.MSI18N&&typeof MSI18N.translate==="function"){
+  return MSI18N.translate(key,fallback||key);
+ }
+ return fallback||key;
+}
+function currentMsUser(){
+ if(!window.MS||typeof MS.getCurrentUser!=="function")return null;
+ return MS.getCurrentUser();
+}
+function isPremiumUser(){
+ const user=currentMsUser();
+ return !!(user&&user.userType==="premium");
+}
+function isGuestUser(){
+ const user=currentMsUser();
+ if(user&&user.userType)return user.userType==="guest";
+ if(window.MS&&typeof MS.isGuest==="function")return MS.isGuest();
+ return !user;
+}
+function isRegisteredUser(){
+ return !isGuestUser();
+}
+function requireWorldCupRegistration(action){
+ if(isRegisteredUser())return true;
+ const message=wcTranslate("Create a free account to simulate World Cup matches.","Create a free account to simulate World Cup matches.");
+ const msgEl=document.getElementById("wcMessage");
+ if(msgEl)msgEl.textContent=message;
+ if(typeof window!=="undefined"){
+  try{alert(message);}catch(err){}
+ }
+ return false;
+}
+function requirePremiumMatchday(){
+ if(isPremiumUser())return true;
+ const message=premiumMatchdayCopy();
+ const msgEl=document.getElementById("wcMessage");
+ if(msgEl)msgEl.textContent=message;
+ if(typeof window!=="undefined"){
+  try{alert(message);}catch(err){}
+ }
+ return false;
+}
+const KO_RULES={
+ roundOf32:[
+  {id:73,home:"Runner-up Group A",away:"Runner-up Group B"},
+  {id:74,home:"Winner Group E",away:"3rd Group A/B/C/D/F"},
+  {id:75,home:"Winner Group F",away:"Runner-up Group C"},
+  {id:76,home:"Winner Group C",away:"Runner-up Group F"},
+  {id:77,home:"Winner Group I",away:"3rd Group C/D/F/G/H"},
+  {id:78,home:"Runner-up Group E",away:"Runner-up Group I"},
+  {id:79,home:"Winner Group A",away:"3rd Group C/E/F/H/I"},
+  {id:80,home:"Winner Group L",away:"3rd Group E/H/I/J/K"},
+  {id:81,home:"Winner Group D",away:"3rd Group B/E/F/I/J"},
+  {id:82,home:"Winner Group G",away:"3rd Group A/E/H/I/J"},
+  {id:83,home:"Runner-up Group K",away:"Runner-up Group L"},
+  {id:84,home:"Winner Group H",away:"Runner-up Group J"},
+  {id:85,home:"Winner Group B",away:"3rd Group E/F/G/I/J"},
+  {id:86,home:"Winner Group J",away:"Runner-up Group H"},
+  {id:87,home:"Winner Group K",away:"3rd Group D/E/I/J/L"},
+  {id:88,home:"Runner-up Group D",away:"Runner-up Group G"}
+ ],
+ roundOf16:[
+  {id:90,home:"Winner Match 73",away:"Winner Match 75"},
+  {id:89,home:"Winner Match 74",away:"Winner Match 77"},
+  {id:91,home:"Winner Match 76",away:"Winner Match 78"},
+  {id:92,home:"Winner Match 79",away:"Winner Match 80"},
+  {id:93,home:"Winner Match 83",away:"Winner Match 84"},
+  {id:94,home:"Winner Match 81",away:"Winner Match 82"},
+  {id:95,home:"Winner Match 86",away:"Winner Match 88"},
+  {id:96,home:"Winner Match 85",away:"Winner Match 87"}
+ ],
+ quarterfinals:[
+  {id:97,home:"Winner Match 89",away:"Winner Match 90"},
+  {id:98,home:"Winner Match 93",away:"Winner Match 94"},
+  {id:99,home:"Winner Match 91",away:"Winner Match 92"},
+  {id:100,home:"Winner Match 95",away:"Winner Match 96"}
+ ],
+ semifinals:[
+  {id:101,home:"Winner Match 97",away:"Winner Match 98"},
+  {id:102,home:"Winner Match 99",away:"Winner Match 100"}
+ ],
+ thirdPlace:{id:103,home:"Loser Match 101",away:"Loser Match 102"},
+ final:{id:104,home:"Winner Match 101",away:"Winner Match 102"}
+};
+const FLAG_MAP={
+ "mexico":"mx","south korea":"kr","south africa":"za","denmark":"dk","north macedonia":"mk","czechia":"cz","czech republic":"cz","ireland":"ie",
+ "canada":"ca","switzerland":"ch","qatar":"qa","italy":"it","northern ireland":"gb-nir","wales":"gb-wls","bosnia and herzegovina":"ba",
+ "brazil":"br","morocco":"ma","scotland":"gb-sct","haiti":"ht",
+ "united states":"us","australia":"au","paraguay":"py","slovakia":"sk","kosovo":"xk","turkey":"tr","romania":"ro",
+ "germany":"de","ecuador":"ec","ivory coast":"ci","curaçao":"cw",
+ "netherlands":"nl","japan":"jp","tunisia":"tn","ukraine":"ua","sweden":"se","poland":"pl","albania":"al",
+ "belgium":"be","iran":"ir","egypt":"eg","new zealand":"nz",
+ "spain":"es","uruguay":"uy","saudi arabia":"sa","cape verde":"cv",
+ "france":"fr","senegal":"sn","norway":"no","iraq":"iq","bolivia":"bo","suriname":"sr",
+ "argentina":"ar","austria":"at","algeria":"dz","jordan":"jo",
+ "portugal":"pt","colombia":"co","uzbekistan":"uz","dr congo":"cd","jamaica":"jm","new caledonia":"nc",
+ "england":"gb-eng","croatia":"hr","panama":"pa","ghana":"gh"
+};
+const WC_CONTINENT_MAP={
+ "argentina":"Americas","bolivia":"Americas","brazil":"Americas","canada":"Americas","colombia":"Americas","curacao":"Americas","ecuador":"Americas","haiti":"Americas","jamaica":"Americas","mexico":"Americas","panama":"Americas","paraguay":"Americas","suriname":"Americas","united states":"Americas","uruguay":"Americas",
+ "albania":"Europe","austria":"Europe","belgium":"Europe","bosnia and herzegovina":"Europe","croatia":"Europe","czech republic":"Europe","czechia":"Europe","denmark":"Europe","england":"Europe","france":"Europe","germany":"Europe","ireland":"Europe","italy":"Europe","kosovo":"Europe","netherlands":"Europe","north macedonia":"Europe","northern ireland":"Europe","norway":"Europe","poland":"Europe","portugal":"Europe","romania":"Europe","scotland":"Europe","slovakia":"Europe","spain":"Europe","sweden":"Europe","switzerland":"Europe","turkey":"Europe","ukraine":"Europe","wales":"Europe",
+ "algeria":"Africa","cape verde":"Africa","dr congo":"Africa","egypt":"Africa","ghana":"Africa","ivory coast":"Africa","morocco":"Africa","senegal":"Africa","south africa":"Africa","tunisia":"Africa",
+ "iran":"Asia","iraq":"Asia","japan":"Asia","jordan":"Asia","qatar":"Asia","saudi arabia":"Asia","south korea":"Asia","uzbekistan":"Asia","australia":"Asia",
+ "new caledonia":"Oceania","new zealand":"Oceania"
+};
+
+async function loadWorldCup2026(){
+ try{
+  const res=await fetch(DATA_URL);
+  if(!res.ok) throw new Error("Failed to load World Cup data");
+  return await res.json();
+ }catch(err){
+  console.error(err);
+  const msg=document.getElementById("wcMessage");
+  if(msg)msg.textContent=wcTranslate("Unable to load World Cup data. Please reload.","Unable to load World Cup data. Please reload.");
+  return null;
+ }
+}
+function cloneData(data){
+ return JSON.parse(JSON.stringify(data||{}));
+}
+function ratingFor(team){
+ if(!team||!workingData||!workingData.ratings)return 1600;
+ const key=team.toLowerCase();
+ const direct=workingData.ratings[team]??workingData.ratings[key]??workingData.ratings[key.replace("â","a")];
+ return Number.isFinite(direct)?Number(direct):1600;
+}
+function placeKnockoutContainer(){
+ const ko=document.getElementById("wcKnockout");
+ const slot=document.getElementById("wcKoMobileSlot");
+ if(!ko||!slot)return;
+ if(!koHomeParent){
+  koHomeParent=ko.parentElement;
+  koHomeNext=ko.nextElementSibling;
+ }
+ if(ko.parentElement!==slot){
+  slot.innerHTML="";
+  slot.appendChild(ko);
+ }
+}
+function loadState(){
+ try{
+  const raw=localStorage.getItem(STORAGE_KEY);
+  if(!raw)return null;
+  return JSON.parse(raw);
+ }catch(err){console.warn("Could not load WC state",err);return null;}
+}
+function applyLatestRatingsFromBase(){
+ if(!baseData||!baseData.ratings)return;
+ if(!workingData)workingData={};
+ workingData.ratings=cloneData(baseData.ratings);
+}
+function saveState(){
+ try{
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(workingData));
+ }catch(err){console.warn("Could not save WC state",err);}
+}
+function ensurePlayoffSlot(group){
+ if(!group||!Array.isArray(group.teams))return -1;
+ if(Number.isInteger(group.playoffSlotIdx))return group.playoffSlotIdx;
+  const idx=group.teams?group.teams.findIndex(t=>typeof t==="string"&&t.toLowerCase().includes("playoff")):-1;
+ group.playoffSlotIdx=idx;
+ return idx;
+}
+function hashHue(str){
+ let h=0;
+ for(let i=0;i<str.length;i++){h=(h*31+str.charCodeAt(i))&0xffffffff;}
+ return Math.abs(h)%360;
+}
+function sphereBadge(name){
+ const hue=hashHue(name||"");
+ const inner=`hsl(${hue},65%,55%)`;
+ const outer=`hsl(${(hue+40)%360},65%,70%)`;
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><defs><linearGradient id="gloss" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/><stop offset="40%" stop-color="#ffffff" stop-opacity="0.08"/><stop offset="100%" stop-color="#000000" stop-opacity="0.2"/></linearGradient><radialGradient id="shine" cx="32%" cy="28%" r="80%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/><stop offset="60%" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs><circle cx="10" cy="10" r="10" fill="${outer}" stroke="rgba(0,0,0,0.22)" stroke-width="0.6"/><circle cx="10" cy="10" r="10" fill="url(#gloss)"/><circle cx="10" cy="10" r="7" fill="${inner}" stroke="rgba(0,0,0,0.18)" stroke-width="0.7"/><circle cx="10" cy="10" r="7" fill="url(#shine)"/></svg>`;
+ return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+}
+function flagEmoji(team){
+ const msFlag=(window.MS&&typeof MS.flagUrlForTeam==="function")?MS.flagUrlForTeam(team):"";
+ if(msFlag)return msFlag;
+ const key=(team||"").toLowerCase().trim();
+ const code=FLAG_MAP[key];
+ if(!code)return null;
+ return `https://flagcdn.com/w80/${code}.png`;
+}
+function isPlaceholderTeam(name){
+ const key=(name||"").toLowerCase();
+ return key.includes("winner")||key.includes("playoff")||key.includes("path");
+}
+function continentForTeam(team){
+ const key=(team||"").toLowerCase().trim();
+ return WC_CONTINENT_MAP[key]||"Global";
+}
+function logoForTeam(team){
+ return flagEmoji(team)||sphereBadge(team);
+}
+function buildTeamChipHTML(name,{flagAfter=false}={}){
+ const logo=sphereBadge(name);
+ const flagUrl=flagEmoji(name);
+ const safe=document.createElement("div");safe.textContent=name||"";
+ const label=safe.textContent;
+ const aria=(label||"").replace(/"/g,"&quot;");
+ if(isPlaceholderTeam(name)){
+  return `<span class="wc-team-chip"><span>${label}</span></span>`;
+ }
+ const href=`team.html?team=${encodeURIComponent(label)}`;
+ const flagSpan=`<span class="wc-flag" role="img" aria-label="${aria} flag" style="background-image:url('${flagUrl||logo}')"></span>`;
+ const nameSpan=`<span>${label}</span>`;
+ const content=flagAfter ? `${nameSpan}${flagSpan}` : `${flagSpan}${nameSpan}`;
+ return `<a class="wc-team-chip wc-team-chip-link" href="${href}" aria-label="${aria}" rel="noopener">${content}</a>`;
+}
+function flagAfterName(name){
+ return buildTeamChipHTML(name,{flagAfter:true});
+}
+function resolveFixtureTeam(name,group){
+ if(!name)return "";
+ const lower=name.toLowerCase();
+ if(lower.includes("winner")||lower.includes("path")){
+  if(group&&group.selectedPlayoff){return group.selectedPlayoff;}
+ }
+ return name;
+}
+function ensureResults(groupKey){
+ if(!workingData.results)workingData.results={};
+ if(!workingData.results[groupKey])workingData.results[groupKey]=[];
+ return workingData.results[groupKey];
+}
+function ensureKoResults(){
+ if(!workingData)workingData={};
+ if(!workingData.koResults)workingData.koResults={};
+ return workingData.koResults;
+}
+function setResult(groupKey,index,homeScore,awayScore){
+ const bucket=ensureResults(groupKey);
+ bucket[index]={homeScore,awayScore};
+ saveState();
+}
+function ensureDefaultPlayoffSelections(){
+ if(!workingData||!workingData.groupStage)return;
+ Object.entries(workingData.groupStage).forEach(([key,g])=>{
+  if(g.playoffPath&&Array.isArray(g.playoffPath.options)&&g.playoffPath.options.length){
+   if(!g.selectedPlayoff){
+    g.selectedPlayoff=g.playoffPath.options[0];
+   }
+  }
+ });
+ saveState();
+}
+function getResult(groupKey,index){
+ const bucket=workingData&&workingData.results?workingData.results[groupKey]:null;
+ return bucket&&bucket[index]?bucket[index]:null;
+}
+function poisson(mean){
+ const L=Math.exp(-mean);
+ let k=0,p=1;
+ do{ k++; p*=Math.random(); }while(p>L);
+ return k-1;
+}
+function localSim(homeName,awayName){
+ const rh=ratingFor(homeName);
+ const ra=ratingFor(awayName);
+ const diff=Math.max(-400,Math.min(400,rh-ra));
+ const expHome=1.15 + diff*0.0032; // stronger gap, slightly lower base for big favorites
+ const expAway=0.95 - diff*0.0024; // underdogs score less as gap widens
+ const clamp=(v)=>Math.max(0.2,Math.min(4,v));
+ const gh=poisson(clamp(expHome));
+ const ga=poisson(clamp(expAway));
+ return {home:gh,away:ga};
+}
+function livePayload(groupKey,homeName,awayName,groupObj){
+ const groupMeta=groupObj||((workingData&&workingData.groupStage)?workingData.groupStage[groupKey]:null);
+ const resolvedHome=resolveFixtureTeam(homeName,groupMeta);
+ const resolvedAway=resolveFixtureTeam(awayName,groupMeta);
+ const roundLabel=`${groupKey} - Group Stage`;
+ const homeLogo=logoForTeam(resolvedHome);
+ const awayLogo=logoForTeam(resolvedAway);
+ const returnUrl=(window.location&&window.location.pathname)?window.location.pathname:"/world-cup-2026.html";
+ return{
+  mode:"world_cup_2026",
+  competitionName:"World Cup 2026",
+  round:roundLabel,
+  homeTeam:resolvedHome,
+  awayTeam:resolvedAway,
+  homeAdvantage:false,
+  homeRating:ratingFor(resolvedHome),
+  awayRating:ratingFor(resolvedAway),
+  homeLogo,
+  awayLogo,
+  homeLogoIsGeneric:false,
+  awayLogoIsGeneric:false,
+  homeBadge:homeLogo,
+  awayBadge:awayLogo,
+  homeAssetName:resolvedHome,
+  awayAssetName:resolvedAway,
+  homeRegion:continentForTeam(resolvedHome),
+  awayRegion:continentForTeam(resolvedAway),
+  homeCountry:resolvedHome,
+  awayCountry:resolvedAway,
+  returnUrl:returnUrl
+ };
+}
+function fixturesForMatchday(groupObj,md){
+ const fixtures=(groupObj&&groupObj.fixtures)||[];
+ const start=(md-1)*2;
+ const out=[];
+ for(let i=start;i<Math.min(start+2,fixtures.length);i++){
+  const pair=fixtures[i];
+  if(!pair)continue;
+  out.push({pair,index:i});
+ }
+ return out;
+}
+function simulateFixture(groupKey,fixtureIdx,homeName,awayName,forceLocal=false){
+ const existing=getResult(groupKey,fixtureIdx);
+ if(existing&&!isPremiumUser()){
+  alert(wcTranslate("Premium users only.","Premium users only."));
+  return;
+ }
+ if(!requireWorldCupRegistration("simulate World Cup matches"))return;
+ if(window.MS&&!forceLocal&&typeof MS.goToLiveMatch==="function"){
+  const groupRef=workingData&&workingData.groupStage?workingData.groupStage[groupKey]:null;
+  MS.goToLiveMatch(livePayload(groupKey,homeName,awayName,groupRef));
+  return;
+ }
+ const res=localSim(homeName,awayName);
+ setResult(groupKey,fixtureIdx,res.home,res.away);
+ renderAll();
+}
+function simulateAllFixtures(){
+ if(!workingData||!workingData.groupStage)return;
+ Object.entries(workingData.groupStage).forEach(([gKey,g])=>{
+  (g.fixtures||[]).forEach((fx,idx)=>{
+   const res=getResult(gKey,idx);
+   if(res&&res.homeScore!==undefined&&res.awayScore!==undefined)return;
+   const home=resolveFixtureTeam(fx[0],g);
+   const away=resolveFixtureTeam(fx[1],g);
+   const sim=localSim(home,away);
+   setResult(gKey,idx,sim.home,sim.away);
+  });
+ });
+  renderAll();
+}
+function matchdayComplete(md){
+ if(!workingData||!workingData.groupStage)return false;
+ return Object.entries(workingData.groupStage).every(([gKey,g])=>{
+  const pairs=fixturesForMatchday(g,md);
+  if(!pairs.length) return true;
+  return pairs.every(({index})=>{
+    const res=getResult(gKey,index);
+    return res&&res.homeScore!==undefined&&res.awayScore!==undefined;
+  });
+ });
+}
+function computeNextMatchday(){
+ for(let md=1; md<=3; md++){
+  if(!matchdayComplete(md)) return md;
+ }
+ return 1;
+}
+function loadNextMatchday(){
+ try{
+  const raw=localStorage.getItem(NEXT_MD_STORAGE_KEY);
+  const val=parseInt(raw,10);
+  if(Number.isFinite(val)&&val>=1&&val<=3) return val;
+ }catch(err){}
+ return 1;
+}
+function saveNextMatchday(val){
+ try{localStorage.setItem(NEXT_MD_STORAGE_KEY,String(val));}catch(err){}
+ try{sessionStorage.setItem(NEXT_MD_STORAGE_KEY,String(val));}catch(err){}
+}
+function clearStoredWorldCupResults(){
+ const genericKey="MS_GENERIC_RESULTS";
+ try{
+  const raw=localStorage.getItem(genericKey)||sessionStorage.getItem(genericKey);
+  if(raw){
+   const parsed=JSON.parse(raw);
+   const filtered=Array.isArray(parsed)?parsed.filter(entry=>!(entry&&entry.payload&&entry.payload.mode==="world_cup_2026")):[];
+   const serialized=JSON.stringify(filtered);
+   localStorage.setItem(genericKey,serialized);
+   try{sessionStorage.setItem(genericKey,serialized);}catch(err){}
+  }
+ }catch(err){console.warn("Could not clear stored WC results",err);}
+ try{localStorage.removeItem(ROUND_SIM_QUEUE_KEY);}catch(err){}
+ try{sessionStorage.removeItem(ROUND_SIM_QUEUE_KEY);}catch(err){}
+}
+function clearWorldCupLeaderboards(){
+ const saver=(window.MS&&typeof MS.saveUser==="function")?MS.saveUser:null;
+ const user=currentMsUser();
+ if(!user||!Array.isArray(user.matchHistory))return;
+ const targetMode=normalizeNameKey("world_cup_2026");
+ const targetComp=normalizeNameKey("World Cup 2026");
+ const nextHistory=user.matchHistory.filter(entry=>{
+  if(!entry)return false;
+  const entryMode=normalizeNameKey(entry.type||entry.mode||"");
+  const entryComp=normalizeNameKey(entry.competition||"");
+  return entryMode!==targetMode&&entryComp!==targetComp;
+ });
+ if(nextHistory.length!==user.matchHistory.length){
+  user.matchHistory=nextHistory;
+  if(saver){
+   saver(user);
+  }else{
+   try{
+    localStorage.setItem("ms_user",JSON.stringify(user));
+    localStorage.setItem("MS_USER_VERSION",String(Date.now()));
+   }catch(err){}
+  }
+ }
+}
+function setNextMatchday(val){
+ nextMatchday = val;
+ saveNextMatchday(val);
+ updateMatchdayButton();
+}
+function simulateMatchday(day){
+ if(!requireWorldCupRegistration("simulate World Cup matchdays"))return;
+ if(!requirePremiumMatchday())return;
+ if(!workingData||!workingData.groupStage)return;
+ const requested=Number(day);
+ const safeMd=Math.max(1,Math.min(3,Number.isFinite(requested)?requested:computeNextMatchday()));
+ const allowed=computeNextMatchday();
+ if(safeMd>allowed){
+  setNextMatchday(allowed);
+  const msg=document.getElementById("wcMessage");
+  if(msg)msg.textContent=wcTranslate("Finish previous matchdays before simulating this round.","Finish previous matchdays before simulating this round.");
+  return;
+ }
+ if(matchdayComplete(safeMd)){
+  setNextMatchday(computeNextMatchday());
+  const msg=document.getElementById("wcMessage");
+  if(msg)msg.textContent=wcTranslate("Matchday {md} is already complete.","Matchday {md} is already complete.").replace("{md}",safeMd);
+  return;
+ }
+ const md=safeMd;
+ let simCount=0;
+ const payloads=[];
+ Object.entries(workingData.groupStage).sort((a,b)=>a[0].localeCompare(b[0])).forEach(([gKey,g])=>{
+  const pairs=fixturesForMatchday(g,md).filter(({index})=>{
+    const res=getResult(gKey,index);
+    return !(res&&res.homeScore!==undefined&&res.awayScore!==undefined);
+  });
+  pairs.forEach(({pair,index})=>{
+    if(!pair)return;
+    const home=resolveFixtureTeam(pair[0],g);
+    const away=resolveFixtureTeam(pair[1],g);
+    if(window.MS&&typeof MS.goToLiveMatch==="function"){
+      const payload=livePayload(gKey,home,away,g);
+      if(payload){
+        payloads.push(Object.assign({},payload,{matchday:md}));
+      }
+    }else{
+      const res=localSim(home,away);
+      setResult(gKey,index,res.home,res.away);
+      simCount++;
+    }
+  });
+ });
+ if(payloads.length){
+  const batch={
+   id:`wc_md_${md}_${Date.now().toString(36)}`,
+   items:payloads,
+   nextIndex:0,
+   returnUrl:(window.location&&window.location.pathname)?window.location.pathname:"/world-cup-2026.html",
+   mode:"world_cup_2026",
+   competitionId:"world_cup_2026",
+   roundLabel:`Matchday ${md}`,
+   competitionName:"World Cup 2026"
+  };
+  try{
+   const serialized=JSON.stringify(batch);
+   localStorage.setItem(ROUND_SIM_QUEUE_KEY,serialized);
+   sessionStorage.setItem(ROUND_SIM_QUEUE_KEY,serialized);
+  }catch(err){console.warn("Unable to persist World Cup matchday queue",err);}
+  const first=batch.items[0];
+  if(first&&window.MS&&typeof MS.goToLiveMatch==="function"){
+   MS.goToLiveMatch(Object.assign({},first,{batchId:batch.id,autoQuickSim:true}));
+  }
+  return;
+ }
+ renderAll();
+ setNextMatchday(computeNextMatchday());
+ const msg=document.getElementById("wcMessage");
+ if(msg){
+  msg.textContent=simCount
+    ? wcTranslate("Simulated {count} fixtures for Matchday {md}.","Simulated {count} fixtures for Matchday {md}.").replace("{count}",simCount).replace("{md}",md)
+    : wcTranslate("No fixtures found for matchday {md}.","No fixtures found for matchday {md}.").replace("{md}",md);
+ }
+}
+function openQuickMatch(homeName,awayName,groupLabel){
+ if(!requireWorldCupRegistration("simulate World Cup matches"))return;
+ const params=new URLSearchParams();
+ params.set("home",homeName);
+ params.set("away",awayName);
+ params.set("mode","world_cup_2026");
+ params.set("competition","World Cup 2026");
+ if(groupLabel){params.set("round",`${groupLabel} - Group Stage`);}
+ const returnPath=(window.location&&window.location.pathname)?window.location.pathname:"/world-cup-2026.html";
+ params.set("return",returnPath);
+ params.set("neutral","1");
+ window.location.href=`quick_match.html?${params.toString()}`;
+}
+function setPlayoffPick(key,teamName){
+ if(!workingData||!workingData.groupStage||!workingData.groupStage[key])return;
+ const group=workingData.groupStage[key];
+ const idx=ensurePlayoffSlot(group);
+ group.selectedPlayoff=teamName;
+ if(idx>=0){
+  group.teams[idx]=teamName;
+ }else{
+  replacePlayoffTeam(group,teamName);
+ }
+ // clear existing results for this group so names/stats stay in sync
+ if(workingData.results&&workingData.results[key]){
+  delete workingData.results[key];
+ }
+ saveState();
+ renderAll();
+}
+function groupsWithPlayoffs(data){
+ if(!data||!data.groupStage)return [];
+ return Object.values(data.groupStage).filter(g=>g.playoffPath&&Array.isArray(g.playoffPath.options)&&g.playoffPath.options.length>0);
+}
+function replacePlayoffTeam(group,teamName){
+  if(!group.teams){
+    group.teams=[];
+    const derived=deriveTeamsFromFixtures(group);
+    group.teams.push(...derived);
+  }
+  const idx=group.teams.findIndex(t=>typeof t==="string"&&t.toLowerCase().includes("playoff"));
+  if(idx!==-1){group.teams[idx]=teamName;}
+}
+function deriveTeamsFromFixtures(group){
+ const set=new Set();
+ (group.fixtures||[]).forEach(pair=>{
+  (pair||[]).forEach(team=>{
+   const resolved=resolveFixtureTeam(team,group);
+   set.add(resolved);
+  });
+ });
+ return Array.from(set);
+}
+function computeStandings(){
+ const standings={};
+ if(!workingData||!workingData.groupStage)return standings;
+ Object.entries(workingData.groupStage).forEach(([gKey,g])=>{
+  const teams=deriveTeamsFromFixtures(g);
+  const table={};
+  teams.forEach(t=>table[t]={team:t,mp:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+  (g.fixtures||[]).forEach((pair,idx)=>{
+    const res=getResult(gKey,idx);
+    if(!res||res.homeScore===undefined||res.awayScore===undefined)return;
+    const home=resolveFixtureTeam(pair[0],g);
+    const away=resolveFixtureTeam(pair[1],g);
+    if(!table[home]||!table[away])return;
+    const h=table[home],a=table[away];
+    h.mp++;a.mp++;
+    h.gf+=res.homeScore;h.ga+=res.awayScore;
+    a.gf+=res.awayScore;a.ga+=res.homeScore;
+    if(res.homeScore>res.awayScore){h.w++;a.l++;h.pts+=3;}
+    else if(res.homeScore<res.awayScore){a.w++;h.l++;a.pts+=3;}
+    else{h.d++;a.d++;h.pts++;a.pts++;}
+ });
+ const rows=Object.values(table).map(r=>({...r,gd:r.gf-r.ga}));
+ rows.sort((a,b)=>b.pts-a.pts||b.gd-a.gd||b.gf-a.gf||a.team.localeCompare(b.team));
+ standings[gKey]=rows;
+ });
+ return standings;
+}
+function computeThirdPlaceRanking(standings){
+ const rows=[];
+ Object.entries(standings).forEach(([gKey,list])=>{
+  if(list&&list[2]){
+    rows.push({...list[2],group:gKey});
+  }
+ });
+ rows.sort((a,b)=>b.pts-a.pts||b.gd-a.gd||b.gf-a.gf||a.team.localeCompare(b.team));
+ return rows;
+}
+function renderLeaderRows(list,container){
+ if(!container)return;
+ container.innerHTML="";
+ if(!list||!list.length){
+ const empty=document.createElement("div");
+ empty.className="muted small";
+  empty.textContent=wcTranslate("No goal data yet.","No goal data yet.");
+ container.appendChild(empty);
+ return;
+}
+ list.forEach(row=>{
+  const line=document.createElement("div");
+  line.className="leaderboard-row";
+  const left=document.createElement("div");
+  const name=document.createElement("span");
+  name.className="leaderboard-name";
+  name.textContent=row&&row.name?row.name:wcTranslate("Player","Player");
+  left.appendChild(name);
+  if(row&&row.team){
+   const team=document.createElement("span");
+   team.className="leaderboard-team";
+   team.textContent=row.team;
+   left.appendChild(team);
+  }
+  const val=document.createElement("span");
+  val.textContent=String(row&&row.value!==undefined?row.value:0);
+  line.appendChild(left);
+  line.appendChild(val);
+  container.appendChild(line);
+ });
+}
+function renderWorldCupLeaderboards(){
+ const wrap=document.getElementById("wcLeaders");
+ const scorers=document.getElementById("wcTopScorers");
+ const assisters=document.getElementById("wcTopAssisters");
+ const hint=document.getElementById("wcStatsHint");
+ if(!wrap||!scorers||!assisters)return;
+const getter=window.MS&&typeof MS.getCompetitionLeaderboards==="function"?MS.getCompetitionLeaderboards:null;
+const data=getter?getter({mode:"world_cup_2026",competitionName:"World Cup 2026",limit:8}):{goals:[],assists:[]};
+renderLeaderRows(data.goals,scorers);
+renderLeaderRows(data.assists,assisters);
+if(hint){
+ const hasData=(data.goals&&data.goals.length)||(data.assists&&data.assists.length);
+ hint.textContent=hasData
+  ? wcTranslate("Updated from your saved live simulations.","Updated from your saved live simulations.")
+  : wcTranslate("Run live simulations to populate scorers and assisters.","Run live simulations to populate scorers and assisters.");
+}
+}
+function renderStandings(){
+ const container=document.getElementById("wcStandings");
+ if(!container)return;
+ const standings=computeStandings();
+ container.innerHTML="";
+ // Per-group standings are shown on each card; only show third-place + knockout here.
+ // third-place ranking
+ const thirdBox=document.getElementById("wcThird");
+ if(thirdBox){
+ const ranking=computeThirdPlaceRanking(standings);
+ thirdBox.innerHTML="";
+ const note=document.createElement("p");
+  note.textContent=wcTranslate("Top 8 third-placed teams advance to Round of 32.","Top 8 third-placed teams advance to Round of 32.");
+  thirdBox.appendChild(note);
+  const table=document.createElement("table");
+  table.innerHTML=`<thead><tr><th>#</th><th>Team</th><th>Group</th><th>Pts</th><th>GD</th></tr></thead>`;
+  const tbody=document.createElement("tbody");
+  ranking.forEach((r,idx)=>{
+    const tr=document.createElement("tr");
+    const advance=idx<8;
+    tr.className=advance?"advance":"";
+    tr.innerHTML=`
+      <td><span class="pos-dot"></span>${idx+1}</td>
+      <td>${buildTeamChipHTML(r.team)}</td>
+      <td>${r.group}</td>
+      <td>${r.pts}</td>
+      <td>${r.gd}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  thirdBox.appendChild(table);
+ }
+}
+function normalizeGroupKey(name){
+ if(!name)return"";
+ const match=String(name).match(/group\s*([a-z])/i);
+ if(match)return`Group ${match[1].toUpperCase()}`;
+ const letter=String(name).trim().toUpperCase();
+ if(letter.length===1)return`Group ${letter}`;
+ return String(name);
+}
+function buildThirdPicker(standings){
+ const ranking=computeThirdPlaceRanking(standings);
+ const used=new Set();
+ return function(descriptor){
+  const part=descriptor.split("3rd Group")[1]||"";
+  const allowed=part.split("/").map(x=>normalizeGroupKey(x.replace(/group/i,"").trim())).filter(Boolean);
+  const pick=ranking.find(r=>allowed.includes(normalizeGroupKey(r.group))&&!used.has(normalizeGroupKey(r.group)));
+  if(pick){
+   used.add(normalizeGroupKey(pick.group));
+   return pick.team;
+  }
+  return descriptor;
+ };
+}
+function resolveSeed(label,standings,thirdPicker){
+ const lower=label.toLowerCase();
+ const winnerMatch=label.match(/winner\s+match\s+(\d+)/i);
+ if(winnerMatch){
+  const res=workingData&&workingData.koResults?workingData.koResults[winnerMatch[1]]:null;
+  if(res&&res.winner)return res.winner;
+ }
+ const loserMatch=label.match(/loser\s+match\s+(\d+)/i);
+ if(loserMatch){
+  const res=workingData&&workingData.koResults?workingData.koResults[loserMatch[1]]:null;
+  if(res){
+    if(res.loser)return res.loser;
+    if(res.winner===res.homeTeam)return res.awayTeam;
+    return res.homeTeam;
+  }
+ }
+ const groupMatch=label.match(/(winner|runner-up)\s+group\s+([a-l])/i);
+ if(groupMatch){
+  const pos=groupMatch[1].toLowerCase()==="winner"?0:1;
+  const gKey=`Group ${groupMatch[2].toUpperCase()}`;
+  const rows=standings[gKey]||[];
+  return rows[pos]?rows[pos].team:label;
+ }
+ if(lower.startsWith("3rd group")){
+  return thirdPicker(label);
+ }
+ return label;
+}
+function koResultFor(matchId){
+ const bucket=workingData&&workingData.koResults;
+ return bucket?bucket[matchId]:null;
+}
+function setKoResult(matchId,homeTeam,awayTeam,homeScore,awayScore){
+ const ko=ensureKoResults();
+ let hs=homeScore;
+ let as=awayScore;
+ let winner=null;
+ if(hs>as){winner=homeTeam;}
+ else if(as>hs){winner=awayTeam;}
+ else{
+  winner=Math.random()<0.5?homeTeam:awayTeam;
+  if(winner===homeTeam){hs++;}else{as++;}
+ }
+ const loser=winner===homeTeam?awayTeam:homeTeam;
+ ko[matchId]={matchId,homeTeam,awayTeam,homeScore:hs,awayScore:as,winner,loser};
+ saveState();
+}
+function renderKnockout(){
+ const box=document.getElementById("wcKnockout");
+ if(!box)return;
+ box.innerHTML="";
+ const standings=computeStandings();
+ const allComplete=Object.entries(workingData.groupStage||{}).every(([gKey,g])=>{
+  return (g.fixtures||[]).every((pair,idx)=>{
+    const res=getResult(gKey,idx);
+    return res&&res.homeScore!==undefined&&res.awayScore!==undefined;
+  });
+ });
+ if(!allComplete){
+  box.innerHTML='<p class="muted">Finish all group matches to unlock the knockout bracket.</p>';
+  return;
+ }
+ const thirdPicker=buildThirdPicker(standings);
+ function renderRound(list,title){
+  if(!list||!list.length)return'';
+  const readyMatches=[];
+  const rows=list.map(match=>{
+    const home=resolveSeed(match.home,standings,thirdPicker);
+    const away=resolveSeed(match.away,standings,thirdPicker);
+    const homeChip=flagAfterName(home); // home logo after name
+    const awayChip=buildTeamChipHTML(away); // away logo before name
+    const result=match.id?koResultFor(match.id):null;
+    const ready=!/winner|runner-up|3rd/i.test(home)&&!/winner|runner-up|3rd/i.test(away);
+    if(ready&&match.id&&!result)readyMatches.push({match,home,away});
+    const scoreLabel=result?`${result.homeScore} - ${result.awayScore}`:ready?"vs":"Pending";
+    const action=ready
+      ? (result?'<span class="muted small">Played</span>':`<button class="wc-sim-btn" data-home="${home}" data-away="${away}" data-round="${title}" data-match-id="${match.id||''}">Sim</button>`)
+      : '<span class="muted small">Pending</span>';
+    return `<div class="wc-ko-row"><div class="wc-ko-team left">${homeChip}</div><div class="wc-ko-score">${scoreLabel}</div><div class="wc-ko-team right">${awayChip}</div><div class="wc-ko-action">${action}</div></div>`;
+  }).join('');
+  const roundAction=readyMatches.length?`<button class="wc-sim-btn secondary" data-sim-round="${title}">Simulate round</button>`:'';
+  return `<div class="wc-ko-head"><h3>${title}</h3>${roundAction?`<div class="wc-ko-actions">${roundAction}</div>`:''}</div><div class="wc-ko-list">${rows}</div>`;
+ }
+ const roundDefs=[
+  {title:"Round of 32",list:KO_RULES.roundOf32},
+  {title:"Round of 16",list:KO_RULES.roundOf16},
+  {title:"Quarterfinals",list:KO_RULES.quarterfinals},
+  {title:"Semifinals",list:KO_RULES.semifinals},
+  {title:"Third Place",list:[KO_RULES.thirdPlace]},
+  {title:"Final",list:[KO_RULES.final]}
+ ];
+ const html=roundDefs.map(r=>renderRound(r.list,r.title)).join("");
+ box.innerHTML=html;
+ box.querySelectorAll('.wc-sim-btn[data-home]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const home=btn.getAttribute('data-home');
+    const away=btn.getAttribute('data-away');
+    const round=btn.getAttribute('data-round')||'Knockout';
+    openQuickMatch(home,away,round);
+  });
+ });
+ roundDefs.forEach(def=>{
+  const btn=box.querySelector(`button[data-sim-round="${def.title}"]`);
+  if(btn){
+    btn.addEventListener("click",()=>simulateKnockoutRound(def.title,def.list));
+  }
+ });
+ placeKnockoutContainer();
+}
+function simulateKnockoutRound(title,list){
+ if(!requireWorldCupRegistration("simulate knockout rounds"))return;
+ if(!workingData)return;
+ const standings=computeStandings();
+ const thirdPicker=buildThirdPicker(standings);
+ const fixtures=(list||[]).map(match=>{
+  const home=resolveSeed(match.home,standings,thirdPicker);
+  const away=resolveSeed(match.away,standings,thirdPicker);
+  const ready=!/winner|runner-up|3rd/i.test(home)&&!/winner|runner-up|3rd/i.test(away);
+  return {...match,home,away,ready};
+ }).filter(fx=>fx.ready&&!koResultFor(fx.id));
+ if(!fixtures.length){
+  const msg=document.getElementById("wcMessage");
+  if(msg)msg.textContent=wcTranslate("No playable fixtures in {title}.","No playable fixtures in {title}.").replace("{title}",title);
+  return;
+ }
+ fixtures.forEach(fx=>{
+  const res=localSim(fx.home,fx.away);
+  let hs=res.home,as=res.away;
+  if(hs===as){
+    if(Math.random()<0.5){hs++;}else{as++;}
+  }
+  setKoResult(fx.id,fx.home,fx.away,hs,as);
+ });
+ renderKnockout();
+ const msg=document.getElementById("wcMessage");
+ if(msg)msg.textContent=wcTranslate("Simulated {count} fixtures in {title}.","Simulated {count} fixtures in {title}.").replace("{count}",fixtures.length).replace("{title}",title);
+}
+function renderGroups(){
+ const container=document.getElementById("wcGroups");
+ if(!container||!workingData||!workingData.groupStage)return;
+ container.innerHTML="";
+ const standings=computeStandings();
+  const entries=Object.entries(workingData.groupStage).sort((a,b)=>a[0].localeCompare(b[0]));
+  entries.forEach(([key,group])=>{
+   const card=document.createElement("div");
+   card.className="wc-card";
+   const title=document.createElement("h3");
+   title.textContent=`${group.name||key}`;
+   card.appendChild(title);
+
+  // Standings table for this group
+  const groupRows=standings[key]||deriveTeamsFromFixtures(group).map(t=>({team:t,mp:0,w:0,d:0,l:0,gf:0,ga:0,gd:0,pts:0}));
+  const table=document.createElement("table");
+  table.className="wc-standings-table";
+  table.innerHTML=`<thead><tr><th>#</th><th>Team</th><th>MP</th><th>Pts</th><th>GD</th></tr></thead>`;
+  const tbody=document.createElement("tbody");
+  groupRows.forEach((r,idx)=>{
+    const tr=document.createElement("tr");
+    tr.className="wc-standings-row"+(idx<2?" qualify":"");
+    tr.innerHTML=`
+      <td><span class="pos-dot"></span>${idx+1}</td>
+      <td>${buildTeamChipHTML(r.team)}</td>
+      <td>${r.mp}</td>
+      <td>${r.pts}</td>
+      <td>${r.gd}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  card.appendChild(table);
+
+  if(group.playoffPath&&group.playoffPath.options&&group.playoffPath.options.length){
+    const wrap=document.createElement("div");
+    wrap.className="wc-playoff";
+    ensurePlayoffSlot(group);
+    const label=document.createElement("label");
+    label.textContent=wcTranslate("Select playoff winner","Select playoff winner");
+    const select=document.createElement("select");
+    group.playoffPath.options.forEach(opt=>{
+      const o=document.createElement("option");
+      o.value=opt;o.textContent=opt;
+      select.appendChild(o);
+    });
+    if(group.selectedPlayoff){
+      select.value=group.selectedPlayoff;
+    }
+    select.addEventListener("change",e=>{
+      setPlayoffPick(key,e.target.value);
+      renderGroups();
+    });
+    wrap.appendChild(label);
+    wrap.appendChild(select);
+    card.appendChild(wrap);
+  }
+  const fixturesForGroup=group.fixtures||null;
+  if(fixturesForGroup&&fixturesForGroup.length){
+    const fixWrap=document.createElement("div");
+    fixWrap.className="wc-playoff";
+    const label=document.createElement("label");
+    label.textContent=wcTranslate("Group fixtures","Group fixtures");
+    fixWrap.appendChild(label);
+    const ul=document.createElement("ul");
+    ul.className="wc-teams";
+     fixturesForGroup.forEach((pair,idx)=>{
+      const home=resolveFixtureTeam(pair[0],group);
+      const away=resolveFixtureTeam(pair[1],group);
+    const res=getResult(key,idx);
+    const li=document.createElement("li");
+    const scoreText=res?`${res.homeScore} - ${res.awayScore}`:'-';
+    const row=document.createElement("div");
+    row.className="wc-fixture-row";
+    const homeCol=document.createElement("div");
+    homeCol.className="wc-fixture-team";
+    homeCol.innerHTML=buildTeamChipHTML(home);
+    const scoreCol=document.createElement("div");
+    scoreCol.className="wc-fixture-score";
+    scoreCol.textContent=scoreText;
+    const awayCol=document.createElement("div");
+    awayCol.className="wc-fixture-team away";
+    const awayChip=buildTeamChipHTML(away);
+    // Move logo after name for away side
+    awayCol.innerHTML=awayChip.replace(/^(<span class="wc-team-chip">)(<span class="wc-flag"[^>]*><\/span>)(<span>.*?<\/span>)(<\/span>)$/,'$1$3$2$4');
+    const actionsCol=document.createElement("div");
+    actionsCol.className="wc-fixture-actions";
+    const quickBtn=document.createElement("button");
+    quickBtn.className="wc-sim-btn";
+    quickBtn.textContent=wcTranslate("Sim","Sim");
+    quickBtn.addEventListener("click",()=>openQuickMatch(home,away,group.name||key));
+    actionsCol.appendChild(quickBtn);
+    if(res){
+      const resimBtn=document.createElement("button");
+      resimBtn.className="wc-sim-btn";
+      resimBtn.textContent=wcTranslate("Re-sim","Re-sim");
+      resimBtn.addEventListener("click",()=>{
+        if(!isPremiumUser()){
+          alert(wcTranslate("Premium users only.","Premium users only."));
+          return;
+        }
+        openQuickMatch(home,away,group.name||key);
+      });
+      actionsCol.appendChild(resimBtn);
+    }
+    row.appendChild(homeCol);
+    row.appendChild(scoreCol);
+    row.appendChild(awayCol);
+    row.appendChild(actionsCol);
+    li.appendChild(row);
+    ul.appendChild(li);
+  });
+    fixWrap.appendChild(ul);
+    card.appendChild(fixWrap);
+  }
+  container.appendChild(card);
+ });
+}
+function renderAllFixtures(){
+ const container=document.getElementById("wcAllFixtures");
+ if(!container||!workingData||!workingData.groupStage)return;
+ container.innerHTML="";
+ const entries=Object.entries(workingData.groupStage).sort((a,b)=>a[0].localeCompare(b[0]));
+ entries.forEach(([gKey,g])=>{
+  const card=document.createElement("div");
+  card.className="wc-fixture-card";
+  card.innerHTML=`<h4>${g.name||gKey}</h4>`;
+  const list=document.createElement("div");
+  list.className="wc-fixture-list";
+  (g.fixtures||[]).forEach((pair,idx)=>{
+    const home=resolveFixtureTeam(pair[0],g);
+    const away=resolveFixtureTeam(pair[1],g);
+    const res=getResult(gKey,idx);
+    const row=document.createElement("div");
+    row.className="wc-fixture-row";
+    const scoreText=res?`${res.homeScore} - ${res.awayScore}`:'-';
+    const homeCol=document.createElement("div");
+    homeCol.className="wc-fixture-team";
+    homeCol.innerHTML=buildTeamChipHTML(home);
+    const scoreCol=document.createElement("div");
+    scoreCol.className="wc-fixture-score";
+    scoreCol.textContent=scoreText;
+    const awayCol=document.createElement("div");
+    awayCol.className="wc-fixture-team away";
+    awayCol.innerHTML=buildTeamChipHTML(away);
+    const actions=document.createElement("div");
+    actions.className="wc-fixture-actions";
+    const quickBtn=document.createElement("button");
+    quickBtn.className="wc-sim-btn";
+    quickBtn.textContent=wcTranslate("Sim","Sim");
+    quickBtn.addEventListener("click",()=>openQuickMatch(home,away,g.name||gKey));
+    actions.appendChild(quickBtn);
+    if(res){
+      const resimBtn=document.createElement("button");
+      resimBtn.className="wc-sim-btn";
+      resimBtn.textContent=wcTranslate("Re-sim","Re-sim");
+      resimBtn.addEventListener("click",()=>{
+        if(!isPremiumUser()){
+          alert(wcTranslate("Premium users only.","Premium users only."));
+          return;
+        }
+        openQuickMatch(home,away,g.name||gKey);
+      });
+      actions.appendChild(resimBtn);
+    }
+    row.appendChild(homeCol);
+    row.appendChild(scoreCol);
+    row.appendChild(awayCol);
+    row.appendChild(actions);
+    list.appendChild(row);
+  });
+  card.appendChild(list);
+  container.appendChild(card);
+ });
+}
+function normalizeNameKey(name){
+ return (name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+}
+function ingestWorldCupResults(){
+ if(!workingData||!workingData.groupStage)return false;
+ let updated=false;
+ let list=[];
+ try{
+  const raw=localStorage.getItem("MS_GENERIC_RESULTS")||sessionStorage.getItem("MS_GENERIC_RESULTS");
+  list=raw?JSON.parse(raw):[];
+ }catch(err){
+  return false;
+ }
+ (list||[]).forEach(entry=>{
+  if(!entry||!entry.payload||entry.payload.mode!=="world_cup_2026")return;
+  const home=entry.payload.homeTeam;
+  const away=entry.payload.awayTeam;
+  if(home===undefined||away===undefined)return;
+  const nh=normalizeNameKey(home);
+  const na=normalizeNameKey(away);
+  Object.entries(workingData.groupStage||{}).forEach(([gKey,g])=>{
+   (g.fixtures||[]).forEach((pair,idx)=>{
+    const rh=resolveFixtureTeam(pair[0],g);
+    const ra=resolveFixtureTeam(pair[1],g);
+    const entryHome=resolveFixtureTeam(home,g);
+    const entryAway=resolveFixtureTeam(away,g);
+    if(normalizeNameKey(rh)===normalizeNameKey(entryHome)&&normalizeNameKey(ra)===normalizeNameKey(entryAway)){
+     const existing=getResult(gKey,idx);
+     if(entry.homeScore===undefined||entry.awayScore===undefined)return;
+     if(!existing||existing.homeScore!==entry.homeScore||existing.awayScore!==entry.awayScore){
+      setResult(gKey,idx,entry.homeScore,entry.awayScore);
+      updated=true;
+     }
+    }
+   });
+});
+ });
+ const standings=computeStandings();
+ const thirdPicker=buildThirdPicker(standings);
+ const knockoutMatches=[...KO_RULES.roundOf32,...KO_RULES.roundOf16,...KO_RULES.quarterfinals,...KO_RULES.semifinals,KO_RULES.thirdPlace,KO_RULES.final].filter(Boolean);
+ knockoutMatches.forEach(match=>{
+  const home=resolveSeed(match.home,standings,thirdPicker);
+  const away=resolveSeed(match.away,standings,thirdPicker);
+  if(!home||!away)return;
+  list.forEach(entry=>{
+   if(!entry||!entry.payload||entry.payload.mode!=="world_cup_2026")return;
+   const entryHome=resolveFixtureTeam(entry.payload.homeTeam);
+   const entryAway=resolveFixtureTeam(entry.payload.awayTeam);
+   if(normalizeNameKey(home)===normalizeNameKey(entryHome)&&normalizeNameKey(away)===normalizeNameKey(entryAway)){
+    if(entry.homeScore===undefined||entry.awayScore===undefined)return;
+    const existing=koResultFor(match.id);
+    if(!existing||existing.homeScore!==entry.homeScore||existing.awayScore!==entry.awayScore){
+     setKoResult(match.id,home,away,entry.homeScore,entry.awayScore);
+     updated=true;
+    }
+   }
+  });
+ });
+ if(updated){
+  renderAll();
+  setNextMatchday(computeNextMatchday());
+ }
+ return updated;
+}
+function renderAll(){
+ renderGroups();
+ renderStandings();
+ renderKnockout();
+ renderWorldCupLeaderboards();
+}
+function updateMatchdayButton(){
+ const btn=document.getElementById("wcMatchdayBtn");
+ if(!btn)return;
+ const registered=isRegisteredUser();
+ const premium=isPremiumUser();
+ const mdLabel=String(nextMatchday||'');
+ if(!registered){
+  const txt=wcTranslate("Sign up free to simulate Matchday {md}","Sign up free to simulate Matchday {md}").replace("{md}",mdLabel);
+  btn.textContent=txt;
+  btn.setAttribute("aria-label",wcTranslate("Free signup required to simulate World Cup matchdays","Free signup required to simulate World Cup matchdays"));
+ }else if(premium){
+  const txt=wcTranslate("Simulate Matchday","Simulate Matchday")+" "+mdLabel;
+  btn.textContent=txt;
+  btn.setAttribute("aria-label",txt);
+ }else{
+  const txt=wcTranslate("Subscribe to simulate Matchday {md}","Subscribe to simulate Matchday {md}").replace("{md}",mdLabel);
+  btn.textContent=txt;
+  btn.setAttribute("aria-label",wcTranslate("Subscription required to simulate full World Cup matchdays","Subscription required to simulate full World Cup matchdays"));
+ }
+}
+function resetPlayoffs(){
+ if(!baseData)return;
+ const promptMsg=wcTranslate("Reset World Cup picks and stats? This clears results, knockout selections, and leaderboards.","Reset World Cup picks and stats? This clears results, knockout selections, and leaderboards.");
+ if(typeof window!=="undefined"&&typeof window.confirm==="function"){
+  const ok=window.confirm(promptMsg);
+  if(!ok)return;
+ }
+ workingData=cloneData(baseData);
+ workingData.results={};
+ workingData.koResults={};
+ clearStoredWorldCupResults();
+ clearWorldCupLeaderboards();
+ renderAll();
+ saveState();
+ setNextMatchday(1);
+}
+document.addEventListener("DOMContentLoaded",async()=>{
+ baseData=await loadWorldCup2026();
+ const saved=loadState();
+ workingData=saved?cloneData(saved):cloneData(baseData);
+ applyLatestRatingsFromBase();
+ ensureKoResults();
+ ensureDefaultPlayoffSelections();
+ const hydrated=ingestWorldCupResults();
+ if(!hydrated){
+  renderAll();
+ }
+ setNextMatchday(computeNextMatchday());
+ placeKnockoutContainer();
+ window.addEventListener("resize",placeKnockoutContainer);
+ document.getElementById("wcResetBtn").addEventListener("click",resetPlayoffs);
+ const msg=document.getElementById("wcMessage");
+ if(msg&&!isRegisteredUser()){
+  msg.textContent=wcTranslate("Create a free account to simulate World Cup matches.","Create a free account to simulate World Cup matches.");
+ }
+ document.getElementById("wcMatchdayBtn").addEventListener("click",()=>simulateMatchday(nextMatchday||computeNextMatchday()));
+ if(window.MSI18N&&typeof MSI18N.subscribe==="function"){
+  MSI18N.subscribe(()=>{
+   if(workingData){renderAll();updateMatchdayButton();}
+  });
+ }
+});
+</script>
+</body>
+</html>

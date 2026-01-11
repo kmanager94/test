@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smoke Simulation Harness</title>
+    <style>
+      body{font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:24px;}
+      .row{display:flex; gap:12px; align-items:center; flex-wrap:wrap;}
+      button{padding:10px 14px; cursor:pointer;}
+      .muted{color:#666; font-size:14px;}
+      pre{background:#0b1020; color:#d7e3ff; padding:14px; border-radius:8px; overflow:auto; max-height:65vh;}
+      .pill{display:inline-block; padding:2px 8px; border:1px solid #ddd; border-radius:999px; font-size:12px;}
+    </style>
+  </head>
+  <body>
+    <h1>Smoke Simulation Harness</h1>
+    <div class="row">
+      <button id="runBtn" type="button">Run smoke suite</button>
+      <button id="clearBtn" type="button">Clear output</button>
+      <span class="pill" id="status">Idle</span>
+    </div>
+    <p class="muted">
+      This page runs a lightweight suite (50–200 simulated matches) against the in-repo fixture generators.
+      Open DevTools Console for additional diagnostics.
+    </p>
+    <pre id="output"></pre>
+
+    <!-- Core project scripts (browser globals) -->
+    <script src="../js/analytics.js"></script>
+    <script src="../js/live_sim.js"></script>
+    <script src="../js/fixtures.js"></script>
+
+    <!-- Test logic -->
+    <script src="./smokeSim.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Quick Match</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/formation_card.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+  <link rel="stylesheet" href="css/team_picker_ios.css" />
+<link rel="stylesheet" href="css/search.css" />
+  <link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/quick_match.html" />
+<style>
+.qm-ios-toggle{display:flex;gap:6px;padding:4px;background:#f3f4f6;border-radius:12px;box-shadow:inset 0 1px 2px rgba(15,23,42,0.08);}
+.qm-ios-toggle .qm-toggle-btn{border:none;background:transparent;border-radius:10px;padding:8px 10px;font-weight:700;font-size:14px;color:#475569;flex:1;cursor:pointer;transition:all 0.15s ease;}
+.qm-ios-toggle .qm-toggle-btn.active{background:var(--primary, #2563eb);color:#fff;box-shadow:0 4px 12px rgba(37,99,235,0.25);}
+.qm-ios-toggle .qm-toggle-btn:focus-visible{outline:2px solid var(--primary, #2563eb);outline-offset:2px;}
+</style>
+</head>
+<body class="quickmatch-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="quickmatch-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger">Play ▾</button>
+          <div class="nav-dropdown-menu">
+            <a href="quick_match.html" class="active" data-i18n="Quick Match">Quick Match</a>
+            <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+            <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+            <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+            <a href="bundesliga.html" data-i18n="Bundesliga">Bundesliga</a>
+            <a href="ligue_1.html" data-i18n="Ligue 1">Ligue 1</a>
+            <a href="la_liga.html" data-i18n="La Liga">La Liga</a>
+            <a href="serie_a.html" data-i18n="Serie A">Serie A</a>
+            <a href="campeonato-brasileiro-2026.html" data-i18n="Campeonato Brasileiro 2026">Campeonato Brasileiro 2026</a>
+            <a href="world-cup-2026.html" data-i18n="World Cup 2026">World Cup 2026</a>
+          </div>
+        </div>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" id="loginLink" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container quick-match-layout">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <div class="qm-container">
+      <h2 class="section-title" data-i18n="Quick Match">Quick Match</h2>
+
+      <div class="qm-card">
+        <div class="qm-team-row">
+          <div class="qm-team">
+            <button class="qm-team-button" type="button" id="qmTeamAButton">
+              <img class="qm-logo" id="qmTeamALogo" alt="Home team logo" hidden>
+              <h3 class="qm-team-name" id="qmTeamAName" data-i18n="Team A">Team A</h3>
+            </button>
+            <!-- Formation dropdown moved into the Formation Card UI -->
+          </div>
+
+          <div class="qm-center-stack">
+            <div class="qm-vs" data-i18n="VS">VS</div>
+            <button class="qm-swap-btn" type="button" id="qmSwapTeams" aria-label="Swap home and away teams" data-i18n="Swap Sides">🔄 Swap</button>
+          </div>
+
+          <div class="qm-team">
+            <button class="qm-team-button" type="button" id="qmTeamBButton">
+              <img class="qm-logo" id="qmTeamBLogo" alt="Away team logo" hidden>
+              <h3 class="qm-team-name" id="qmTeamBName" data-i18n="Team B">Team B</h3>
+            </button>
+            <!-- Formation dropdown moved into the Formation Card UI -->
+          </div>
+        </div>
+
+        <!-- Formation cards (Starting XI + Bench) -->
+        <div class="qm-lineups" id="qmLineupSection" hidden>
+          <div class="match-layout" id="qmFormationLayout">
+            <div class="formation-card" id="qmHomeFormationCard" data-team="home">
+              <div class="card-header">
+                <span class="team-name" id="qmHomeCardTeamName" data-i18n="Home">Home</span>
+                <select class="formationSelect" id="qmTeamAFormation"></select>
+              </div>
+              <div class="pitch"></div>
+              <div class="bench">
+                <div class="bench-title" data-i18n="Bench">Bench</div>
+                <div class="bench-row"></div>
+              </div>
+            </div>
+
+            <div class="formation-card" id="qmAwayFormationCard" data-team="away">
+              <div class="card-header">
+                <span class="team-name" id="qmAwayCardTeamName" data-i18n="Away">Away</span>
+                <select class="formationSelect" id="qmTeamBFormation"></select>
+              </div>
+              <div class="pitch"></div>
+              <div class="bench">
+                <div class="bench-title" data-i18n="Bench">Bench</div>
+                <div class="bench-row"></div>
+              </div>
+            </div>
+          </div>
+          <p class="muted small qm-lineup-note" id="qmLineupNote"></p>
+        </div>
+
+        <div class="qm-options">
+          <div class="qm-adv">
+            <label for="qmHomeEdge" class="qm-label" data-i18n="Home Advantage">Home Advantage</label>
+            <div class="qm-ios-toggle" role="group" aria-label="Venue / Advantage">
+              <button type="button" class="qm-toggle-btn active" data-home-edge="full" data-i18n="On">On</button>
+              <button type="button" class="qm-toggle-btn" data-home-edge="neutral" data-i18n="Off">Off</button>
+            </div>
+            <input type="hidden" id="qmHomeEdge" value="full">
+          </div>
+
+        </div>
+
+        <button class="qm-btn-blue" id="qmSimulateBtn" data-i18n="Simulate Match">Simulate Match</button>
+        <button class="qm-btn-outline" id="qmSurpriseBtn" data-i18n="Surprise Me">Surprise Me</button>
+
+      </div>
+    </div>
+  </main>
+</div>
+<!-- iOS Team Picker Modal -->
+<div class="ios-picker-overlay" id="iosPicker" aria-hidden="true">
+  <div class="ios-picker-sheet">
+    <header class="ios-picker-header">
+      <button id="iosPickerCancel" class="ios-picker-btn-cancel" type="button" data-i18n="Cancel">Cancel</button>
+      <h3 class="ios-picker-title" data-i18n="Select Team">Select Team</h3>
+      <div class="ios-picker-actions">
+        <button id="iosPickerAdd" class="ios-picker-btn-add" type="button" data-i18n="Add Team">Add Team</button>
+        <button id="iosPickerDone" class="ios-picker-btn-done" type="button" data-i18n="Done">Done</button>
+      </div>
+    </header>
+    <div class="ios-picker-meta">
+      <p class="ios-picker-subtitle" data-i18n="Clubs and National Teams">Clubs and National Teams</p>
+      <div class="ios-picker-type-toggle" role="group" aria-label="Team type">
+        <button class="ios-picker-toggle active" data-type="clubs" type="button" aria-pressed="true" data-i18n="Clubs">Clubs</button>
+        <button class="ios-picker-toggle" data-type="nations" type="button" aria-pressed="false" data-i18n="Nations">Nations</button>
+      </div>
+    </div>
+    <div class="ios-picker-search">
+      <input type="search" id="iosPickerSearch" placeholder="Type team name…" aria-label="Search team">
+    </div>
+    <div class="ios-picker-columns">
+      <div class="ios-picker-column" id="pickerContinent"></div>
+      <div class="ios-picker-column" id="pickerNation"></div>
+      <div class="ios-picker-column" id="pickerClub"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Team Modal (Club Card) -->
+<div class="team-modal-overlay" id="teamModalOverlay">
+  <div class="team-modal" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+    <header>
+      <div>
+        <h3 id="teamModalTitle">Club Insights</h3>
+        <p class="muted small" id="teamModalSubtitle"></p>
+      </div>
+      <div class="team-modal-actions">
+        <button class="btn btn-outline favorite-btn" id="teamModalFavoriteBtn" type="button">⭐ Favorite</button>
+        <button class="team-modal-close" id="teamModalClose" aria-label="Close">&times;</button>
+      </div>
+    </header>
+    <div class="team-modal-body">
+      <div class="team-modal-media">
+        <img id="teamModalLogo" class="team-modal-logo" alt="Club logo">
+        <button class="btn btn-outline" id="teamModalLogoBtn" type="button">Update Logo</button>
+        <div class="team-modal-kits">
+          <img id="teamModalKitPreview" class="team-modal-jersey" alt="Kit preview">
+          <button class="btn btn-outline" id="teamModalKitBtn" type="button">Upload Jersey</button>
+          <input type="file" id="teamModalKitInput" accept="image/png,image/jpeg,image/svg+xml" hidden>
+        </div>
+      </div>
+      <div>
+        <div class="team-modal-section">
+          <h4>Recent Matches</h4>
+          <ul class="team-modal-list" id="teamModalRecent"></ul>
+        </div>
+        <div class="team-modal-section">
+          <h4>Competitions</h4>
+          <div class="team-modal-stats" id="teamModalStats"></div>
+        </div>
+        <div class="team-modal-section team-modal-squad" id="teamModalSquadSection">
+          <div class="team-modal-section-head">
+            <h4>Squad</h4>
+            <div class="team-modal-section-actions">
+              <button class="btn btn-outline btn-sm" id="teamModalAddPlayerBtn" type="button">+ Add</button>
+              <button class="btn btn-outline btn-sm" id="teamModalAutoSquadBtn" type="button">Auto</button>
+              <button class="btn btn-outline btn-sm btn-danger" id="teamModalClearSquadBtn" type="button">Clear</button>
+            </div>
+          </div>
+          <ul class="team-modal-roster" id="teamModalRosterList"></ul>
+          <p class="muted small team-modal-roster-hint" id="teamModalRosterHint"></p>
+          <form class="team-modal-roster-form" id="teamModalRosterForm" hidden>
+            <input type="hidden" id="teamModalPlayerId" value="">
+            <div class="team-modal-form-grid">
+              <label class="team-modal-field">
+                <span class="muted small">Name</span>
+                <input type="text" id="teamModalPlayerName" maxlength="40" required>
+              </label>
+              <label class="team-modal-field">
+                <span class="muted small">Primary Position</span>
+                <select id="teamModalPlayerPos"></select>
+              </label>
+              <label class="team-modal-field">
+                <span class="muted small">Secondary (comma)</span>
+                <input type="text" id="teamModalPlayerSecondary" maxlength="40" placeholder="e.g. LW, AM">
+              </label>
+              <label class="team-modal-field">
+                <span class="muted small">Rating</span>
+                <input type="number" id="teamModalPlayerRating" min="1" max="99" value="70">
+              </label>
+              <label class="team-modal-field">
+                <span class="muted small">Number</span>
+                <input type="number" id="teamModalPlayerNumber" min="1" max="99" placeholder="">
+              </label>
+            </div>
+            <div class="team-modal-form-actions">
+              <button class="btn btn-primary" type="submit">Save Player</button>
+              <button class="btn btn-outline" id="teamModalCancelPlayer" type="button">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/usertype.js"></script>
+  <script src="js/search_teams.js"></script>
+  <script src="js/team_modal.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/live_sim.js"></script>
+  <script src="js/formation_card_component.js"></script>
+  <script src="js/team_picker_ios.js"></script>
+  <script>
+    (function(){
+      const teamAButton = document.getElementById('qmTeamAButton');
+      const teamBButton = document.getElementById('qmTeamBButton');
+      const teamALogo = document.getElementById('qmTeamALogo');
+      const teamBLogo = document.getElementById('qmTeamBLogo');
+      const teamAName = document.getElementById('qmTeamAName');
+      const teamBName = document.getElementById('qmTeamBName');
+      const teamAFormation = document.getElementById('qmTeamAFormation');
+      const teamBFormation = document.getElementById('qmTeamBFormation');
+      const homeEdgeSelect = document.getElementById('qmHomeEdge');
+      const simulateBtn = document.getElementById('qmSimulateBtn');
+      const surpriseBtn = document.getElementById('qmSurpriseBtn');
+      const swapBtn = document.getElementById('qmSwapTeams');
+
+      // Formation Cards (Starting XI + Bench)
+      const lineupSection = document.getElementById('qmLineupSection');
+      const homeCard = document.getElementById('qmHomeFormationCard');
+      const awayCard = document.getElementById('qmAwayFormationCard');
+      const homeCardTeamName = document.getElementById('qmHomeCardTeamName');
+      const awayCardTeamName = document.getElementById('qmAwayCardTeamName');
+      const lineupNoteEl = document.getElementById('qmLineupNote');
+      const defaultLogos = {
+        home: 'assets/logos/generic-blue.svg',
+        away: 'assets/logos/generic-black.svg'
+      };
+      const MIXED_TYPE_ALERT = 'Clubs cannot play national teams in Quick Match. Please pick both clubs or both national teams.';
+      let displayTeams = [];
+      let nationalTeams = [];
+      const urlParams = new URLSearchParams(window.location.search || '');
+      const presetMode = urlParams.get('mode') || '';
+      const presetRound = urlParams.get('round') || '';
+      const presetCompetition = urlParams.get('competition') || '';
+      const presetReturnUrl = urlParams.get('return') || '';
+      const presetHomeEdgeRaw = (urlParams.get('home_edge') || urlParams.get('homeEdge') || '').toLowerCase();
+      const presetHomeEdge = (presetHomeEdgeRaw === 'neutral' || presetHomeEdgeRaw === 'full') ? presetHomeEdgeRaw : '';
+      const lockedHomeEdge = (urlParams.get('home_edge_lock') || urlParams.get('homeEdgeLock') || '').toLowerCase();
+      const homeEdgeLocked = lockedHomeEdge === 'full' || lockedHomeEdge === 'neutral';
+      const forceNeutralSite = urlParams.has('neutral') || lockedHomeEdge === 'neutral';
+      const presetHome = urlParams.get('home');
+      const presetAway = urlParams.get('away');
+      const simMode = presetMode || 'quick';
+      const simCompetition = presetCompetition || (simMode === 'world_cup_2026' ? 'World Cup 2026' : '');
+      const simRound = presetRound || '';
+      const simReturnUrl = presetReturnUrl || (simMode === 'world_cup_2026' ? '/world-cup-2026.html' : '');
+      let allTeams = [];
+      let teamsByName = new Map();
+      let teamsReady = false;
+      const norm = (s)=>{
+        if (!s) return '';
+        if (window.MS && typeof MS.normalizeTeamKey === 'function'){
+          return MS.normalizeTeamKey(s);
+        }
+        let k = s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+        k = k.replace(/\butd\b/g,'united')
+             .replace(/\bfc\b/g,'')
+             .replace(/\bafc\b/g,'')
+             .replace(/\bathletic club\b/g,'athletic bilbao')
+             .replace(/\bunion sg\b/g,'union saint gilloise')
+             .replace(/\busg\b/g,'union saint gilloise')
+             .replace(/saint-gilloise/g,'saint gilloise')
+             .replace(/\bst[.\\s-]/g,'saint ');
+        return k.replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim();
+      };
+      let activeSide = 'home';
+      const qmState = { homeEdge: 'slight', teamA: null, teamB: null };
+
+      function consumeLocalPendingRematch(){
+        const KEY = 'ms_pending_rematch';
+        const read = (store)=>{
+          try{
+            const raw = store ? store.getItem(KEY) : null;
+            return raw ? JSON.parse(raw) : null;
+          }catch(err){
+            return null;
+          }
+        };
+        const data = read(window.localStorage) || read(window.sessionStorage);
+        try{ if (window.localStorage) window.localStorage.removeItem(KEY); }catch(err){}
+        try{ if (window.sessionStorage) window.sessionStorage.removeItem(KEY); }catch(err){}
+        return data;
+      }
+      let pendingRematch = null;
+      if (window.MS && typeof MS.consumePendingRematch === 'function'){
+        pendingRematch = MS.consumePendingRematch();
+      }
+      if (!pendingRematch){
+        pendingRematch = consumeLocalPendingRematch();
+      }
+
+      const lineupState = {
+        home: { teamName: '', formation: 'Default', slots: {} },
+        away: { teamName: '', formation: 'Default', slots: {} }
+      };
+
+      function getTeamKey(team){
+        if (!team) return '';
+        return team.name || team.assetName || team.assetSource || team.displayName || '';
+      }
+
+      function canBuildLineups(){
+        return !!(window.MS && typeof MS.buildLineup === 'function' && typeof MS.getFormationSlots === 'function');
+      }
+
+      function ensureFormationValue(selectEl){
+        if (!selectEl) return 'Default';
+        if (!selectEl.value){
+          selectEl.value = 'Default';
+        }
+        return selectEl.value || 'Default';
+      }
+
+      function currentFormation(side){
+        if (side === 'home') return ensureFormationValue(teamAFormation);
+        return ensureFormationValue(teamBFormation);
+      }
+
+      function ensureLineupState(side){
+        const state = lineupState[side];
+        const team = side === 'home' ? qmState.teamA : qmState.teamB;
+        const nextTeam = getTeamKey(team);
+        const nextFormation = currentFormation(side) || 'Default';
+        const teamChanged = state.teamName && nextTeam && norm(state.teamName) !== norm(nextTeam);
+        const formationChanged = state.formation && state.formation !== nextFormation;
+        if (teamChanged || formationChanged){
+          state.slots = {};
+        }
+        state.teamName = nextTeam;
+        state.formation = nextFormation;
+      }
+
+      function updateLineupNote(){
+        if (!lineupNoteEl) return;
+        if (!window.MS || typeof MS.getClubRoster !== 'function'){
+          lineupNoteEl.hidden = true;
+          return;
+        }
+        const homeName = qmState.teamA ? getTeamKey(qmState.teamA) : '';
+        const awayName = qmState.teamB ? getTeamKey(qmState.teamB) : '';
+        const homeCount = homeName ? MS.getClubRoster(homeName).length : 0;
+        const awayCount = awayName ? MS.getClubRoster(awayName).length : 0;
+        if (!homeName || !awayName){
+          lineupNoteEl.hidden = true;
+          return;
+        }
+        if (!homeCount || !awayCount){
+          lineupNoteEl.textContent = 'No saved squad for one or both clubs — using placeholder players until you add a roster in the club modal.';
+          lineupNoteEl.hidden = false;
+        } else {
+          lineupNoteEl.textContent = '';
+          lineupNoteEl.hidden = true;
+        }
+      }
+
+      function enforceUniqueAssignments(slots, priorityKeys){
+        const next = Object.assign({}, slots || {});
+        const seen = new Set();
+        const pri = Array.isArray(priorityKeys) ? priorityKeys.filter(Boolean) : [];
+        const keys = Object.keys(next);
+        const ordered = pri.concat(keys.filter(k=>!pri.includes(k)));
+        ordered.forEach(k=>{
+          const pid = next[k];
+          if (!pid) return;
+          if (seen.has(pid)){
+            delete next[k];
+          } else {
+            seen.add(pid);
+          }
+        });
+        return next;
+      }
+
+      function renderFormationCard(side){
+        const card = side === 'home' ? homeCard : awayCard;
+        if (!card) return;
+        if (!canBuildLineups() || !window.MSFormationCard){
+          const pitch = card.querySelector('.pitch');
+          if (pitch) pitch.innerHTML = '<p class="muted small">Lineups unavailable.</p>';
+          return;
+        }
+
+        ensureLineupState(side);
+        const state = lineupState[side];
+        const team = side === 'home' ? qmState.teamA : qmState.teamB;
+        const displayName = team ? (team.displayName || team.name) : '';
+        const nameEl = side === 'home' ? homeCardTeamName : awayCardTeamName;
+        if (nameEl) nameEl.textContent = displayName || (side === 'home' ? 'Home' : 'Away');
+
+        if (!state.teamName){
+          window.MSFormationCard.render(card, { xi: [], bench: [] }, {
+            side,
+            teamName: displayName || (side === 'home' ? 'Home' : 'Away'),
+            formation: state.formation || 'Default',
+            interactive: true,
+            emptyBenchLabel: 'No bench players.'
+          });
+          const pitch = card.querySelector('.pitch');
+          if (pitch) pitch.innerHTML = `<p class="muted small">${side === 'home' ? 'Select a home team' : 'Select an away team'}</p>`;
+          return;
+        }
+
+        const lineup = MS.buildLineup(state.teamName, state.formation, state.slots || {});
+        state.slots = lineup && lineup.slots ? lineup.slots : (state.slots || {});
+        window.MSFormationCard.render(card, lineup, {
+          side,
+          teamName: displayName || state.teamName,
+          formation: state.formation,
+          interactive: true,
+          canPlay: (window.MS && typeof MS.canPlayerPlayPosition === 'function')
+            ? MS.canPlayerPlayPosition
+            : null,
+          emptyBenchLabel: 'No bench players.'
+        });
+      }
+
+      function renderLineups(){
+        if (!lineupSection) return;
+        const ready = !!(qmState.teamA || qmState.teamB);
+        lineupSection.hidden = !ready;
+        if (!ready) return;
+        renderFormationCard('home');
+        renderFormationCard('away');
+        updateLineupNote();
+      }
+
+      function openTeamModalForSide(side){
+        const team = side === 'home' ? qmState.teamA : qmState.teamB;
+        if (!team) return;
+        if (window.MS && typeof MS.showTeamModal === 'function'){
+          MS.showTeamModal(getTeamKey(team));
+        }
+      }
+
+      function handleSwap({ side, source, target }){
+        if (!side || !source || !target) return;
+        if (!canBuildLineups()) return;
+        ensureLineupState(side);
+        const state = lineupState[side];
+        if (!state || !state.teamName) return;
+        state.slots = state.slots || {};
+
+        const priority = [];
+
+        // slot <-> slot swap
+        if (source.kind === 'slot' && target.kind === 'slot'){
+          const a = source.slotKey;
+          const b = target.slotKey;
+          if (!a || !b) return;
+          const pidA = state.slots[a] || source.playerId;
+          const pidB = state.slots[b] || target.playerId;
+          state.slots[a] = pidB;
+          state.slots[b] = pidA;
+          priority.push(a, b);
+        }
+
+        // bench -> slot (bring into XI)
+        if (source.kind === 'bench' && target.kind === 'slot'){
+          const b = target.slotKey;
+          if (!b) return;
+          state.slots[b] = source.playerId;
+          priority.push(b);
+        }
+
+        // slot -> bench (swap with that bench player)
+        if (source.kind === 'slot' && target.kind === 'bench'){
+          const a = source.slotKey;
+          if (!a) return;
+          state.slots[a] = target.playerId;
+          priority.push(a);
+        }
+
+        state.slots = enforceUniqueAssignments(state.slots, priority);
+
+        // Refill any empty slots without overwriting chosen ones.
+        const filled = MS.buildLineup(state.teamName, state.formation, state.slots);
+        state.slots = filled && filled.slots ? filled.slots : state.slots;
+        renderLineups();
+      }
+
+      // Card bindings
+      if (homeCardTeamName){
+        homeCardTeamName.addEventListener('click', ()=>openTeamModalForSide('home'));
+      }
+      if (awayCardTeamName){
+        awayCardTeamName.addEventListener('click', ()=>openTeamModalForSide('away'));
+      }
+      if (homeCard && window.MSFormationCard){
+        window.MSFormationCard.bindInteractions(homeCard, { interactive: true, onSwap: handleSwap });
+      }
+      if (awayCard && window.MSFormationCard){
+        window.MSFormationCard.bindInteractions(awayCard, { interactive: true, onSwap: handleSwap });
+      }
+
+      // React to roster edits made in the club modal.
+      window.addEventListener('ms:club-roster-updated', (evt)=>{
+        if (!evt || !evt.detail) return;
+        const updated = evt.detail.teamName;
+        if (!updated) return;
+        const homeName = qmState.teamA ? getTeamKey(qmState.teamA) : '';
+        const awayName = qmState.teamB ? getTeamKey(qmState.teamB) : '';
+        if (homeName && norm(homeName) === norm(updated)) renderLineups();
+        if (awayName && norm(awayName) === norm(updated)) renderLineups();
+      });
+      function cleanNationLabel(label){
+        if (!label) return 'Club';
+        const parts = String(label).split('•');
+        return (parts[0] || label).trim();
+      }
+      function buildPickerTree(list){
+        const tree = {};
+        (list || []).forEach(team=>{
+          if (!team || !team.name) return;
+          const cont = (team.continent || 'Clubs').trim() || 'Clubs';
+          const nation = cleanNationLabel(team.country || team.nation || 'Club');
+          if (!tree[cont]) tree[cont] = {};
+          if (!tree[cont][nation]) tree[cont][nation] = [];
+          tree[cont][nation].push(team.name);
+        });
+        Object.keys(tree).forEach(cont=>{
+          Object.keys(tree[cont]).forEach(nation=>{
+            tree[cont][nation].sort((a,b)=>a.localeCompare(b));
+          });
+        });
+        return tree;
+      }
+
+      function isNationalTeam(team){
+        if (!team) return false;
+        return !!(team.isNationalTeam || team.nationalTeam || team.teamType === 'national' || team.category === 'national');
+      }
+
+      function teamCategory(team){
+        if (!team) return 'unknown';
+        return isNationalTeam(team) ? 'national' : 'club';
+      }
+
+      function isMixedMatch(teamA, teamB){
+        if (!teamA || !teamB) return false;
+        return teamCategory(teamA) !== teamCategory(teamB);
+      }
+
+      function buildNationPickerTree(list){
+        const tree = {};
+        (list || []).forEach(team=>{
+          if (!team || !team.name || !isNationalTeam(team)) return;
+          const cont = (team.continent || 'Clubs').trim() || 'Clubs';
+          const nation = cleanNationLabel(team.country || team.nation || team.name);
+          if (!tree[cont]) tree[cont] = {};
+          if (!tree[cont][nation]) tree[cont][nation] = nation;
+        });
+        return tree;
+      }
+
+      function setLogo(el, src, label, isGeneric, isNation){
+        if (!el) return;
+        if (label){
+          el.alt = `${label} logo`;
+        }
+        el.classList.toggle('is-generic', !!isGeneric);
+        el.classList.toggle('is-nation', !!isNation);
+        if (src){
+          el.src = src;
+          el.hidden = false;
+        } else {
+          el.removeAttribute('src');
+          el.hidden = true;
+          el.classList.add('is-generic');
+        }
+      }
+
+      function updateTeamDisplay(team, side){
+        const isHome = side === 'home';
+        if (isHome){
+          qmState.teamA = team || null;
+        } else {
+          qmState.teamB = team || null;
+        }
+        const nameEl = isHome ? teamAName : teamBName;
+        const logoEl = isHome ? teamALogo : teamBLogo;
+        if (!nameEl || !logoEl) return;
+        if (!team){
+          nameEl.textContent = isHome ? 'Team A' : 'Team B';
+          logoEl.alt = isHome ? 'Home team logo' : 'Away team logo';
+          logoEl.removeAttribute('src');
+          logoEl.hidden = true;
+          logoEl.classList.add('is-generic');
+          logoEl.classList.remove('is-nation');
+          return;
+        }
+        const displayName = team.displayName || team.name;
+        nameEl.textContent = displayName;
+        const assetKey = team.assetName || team.name;
+        const assets = findAssetsForName(assetKey) || findAssetsForName(team.name) || {};
+        const directLogo = team.logo || team.badge || team.logoUrl || '';
+        const logo = assets.logo || directLogo || defaultLogos[side];
+        const isGenericLogo = !logo || logo === defaultLogos[side];
+        const isNation = isNationalTeam(team) || simMode === 'world_cup_2026';
+        setLogo(logoEl, logo, displayName, isGenericLogo, isNation);
+      }
+
+      function applyTeam(team, sideOverride){
+        const side = sideOverride || activeSide;
+        const otherTeam = side === 'home' ? qmState.teamB : qmState.teamA;
+        if (team && isMixedMatch(team, otherTeam)){
+          alert(MIXED_TYPE_ALERT);
+          return;
+        }
+        updateTeamDisplay(team, side);
+        if (team){
+          applySavedFormation(side, team);
+          ensureFormationValue(side === 'home' ? teamAFormation : teamBFormation);
+        }
+        renderLineups();
+      }
+
+      const loadTeamsPromise = (window.MS && typeof MS.loadAllTeams === 'function')
+        ? MS.loadAllTeams()
+        : Promise.resolve([]);
+      loadTeamsPromise.then(list=>{
+        if (Array.isArray(list)){
+          allTeams = list;
+          displayTeams = allTeams.filter(t=>!isNationalTeam(t));
+          nationalTeams = allTeams.filter(isNationalTeam);
+          teamsByName = new Map(allTeams.map(t=>[norm(t.name), t]));
+          teamsReady = true;
+          const resolveByName = (name)=>{
+            if (!name) return null;
+            const key = norm(name);
+            return teamsByName.get(key) || (window.MS && typeof MS.getTeamByName === 'function' ? MS.getTeamByName(name) : null);
+          };
+          const preHomeTeam = resolveByName(presetHome);
+          const preAwayTeam = resolveByName(presetAway);
+          if (preHomeTeam) applyTeam(preHomeTeam, 'home');
+          if (preAwayTeam) applyTeam(preAwayTeam, 'away');
+          const hasPresets = !!(preHomeTeam || preAwayTeam);
+          if (!hasPresets && pendingRematch && pendingRematch.homeTeam && pendingRematch.awayTeam){
+            const remHome = resolveByName(pendingRematch.homeTeam);
+            const remAway = resolveByName(pendingRematch.awayTeam);
+            if (remHome) applyTeam(remHome, 'home');
+            if (remAway) applyTeam(remAway, 'away');
+            if (teamAFormation && pendingRematch.homeFormation && FORMATIONS.includes(pendingRematch.homeFormation)){
+              teamAFormation.value = pendingRematch.homeFormation;
+            }
+            if (teamBFormation && pendingRematch.awayFormation && FORMATIONS.includes(pendingRematch.awayFormation)){
+              teamBFormation.value = pendingRematch.awayFormation;
+            }
+            renderLineups();
+          }
+          pendingRematch = null;
+          if (window.MS && typeof MS.setTeamPickerData === 'function'){
+            const clubs = displayTeams.length ? displayTeams : allTeams.filter(t=>!isNationalTeam(t));
+            const clubTree = buildPickerTree(clubs);
+            const nations = nationalTeams.length ? nationalTeams : allTeams.filter(isNationalTeam);
+            const nationTree = buildNationPickerTree(nations);
+            MS.setTeamPickerData({ clubs: clubTree, nations: nationTree });
+          }
+        }
+      }).catch(()=>{ teamsReady = false; });
+
+      // Populate formation dropdowns
+      const FORMATIONS = [
+        'Default',
+        '4-2-3-1 Wide',
+        '4-4-2 (Flat)',
+        '4-4-2 Diamond (Narrow)',
+        '4-2-2-2',
+        '4-3-3 Holding (DM)',
+        '4-3-3 Attacking (with CAM)',
+        '4-3-3 Narrow',
+        '4-1-2-3 DM Wide',
+        '4-2-3-1 Narrow (Double DM)',
+        '4-1-4-1',
+        '4-3-2-1',
+        '4-2-4',
+        '4-6-0',
+        '3-5-2',
+        '3-4-1-2',
+        '3-1-4-2',
+        '3-5-2 Wing-Backs',
+        '3-4-3',
+        '3-4-3 Narrow',
+        '3-4-3 Diamond',
+        '3-4-2-1',
+        '3-2-2-3 (WM)',
+        '3-3-3-1',
+        '3-6-1',
+        '5-3-2',
+        '5-2-3',
+        '5-4-1',
+        '5-2-1-2',
+        '5-1-3-1',
+        '3-2-4-1',
+        '2-3-5 (Pyramid)',
+        '2-3-2-3 (WW)',
+        '3-1-6 / 2-3-5 Hybrid'
+      ];
+      function mapFormationToStyle(name){
+        const f = (name || '').toLowerCase();
+        const style = {};
+        if (f.includes('gegenpress') || f.includes('4-3-3') || f.includes('4-2-3-1') || f.includes('3-4-3') || f.includes('4-2-2-2')){
+          style.pressHigh = true;
+        }
+        if (f.includes('narrow') || f.includes('4-1-4-1') || f.includes('4-3-3') || f.includes('4-2-3-1') || f.includes('3-5-2') || f.includes('box')){
+          style.shortPassing = true;
+        }
+        if (f.includes('5-') || f.includes('back') || f.includes('defensive') || f.includes('4-5-1') || f.includes('4-1-4-1')){
+          style.sitBack = true;
+        }
+        if (f.includes('4-4-2') || f.includes('4-2-4') || f.includes('long ball') || f.includes('direct')){
+          style.direct = true;
+        }
+        return style;
+      }
+      function getSavedFormation(team){
+        if (!team || !window.MS || typeof MS.getClubLineupPrefs !== 'function') return null;
+        const key = getTeamKey(team);
+        if (!key) return null;
+        const prefs = MS.getClubLineupPrefs(key);
+        const formation = prefs && prefs.formation ? prefs.formation : null;
+        return formation && FORMATIONS.includes(formation) ? formation : null;
+      }
+      function applySavedFormation(side, team){
+        const select = side === 'home' ? teamAFormation : teamBFormation;
+        if (!select) return;
+        const saved = getSavedFormation(team);
+        if (!saved) return;
+        select.value = saved;
+      }
+      function populateFormations(selectEl, defaultValue){
+        if (!selectEl) return;
+        selectEl.innerHTML = '';
+        const placeholder = document.createElement('option');
+        placeholder.value = '';
+        placeholder.textContent = 'Select formation';
+        placeholder.disabled = true;
+        selectEl.appendChild(placeholder);
+        FORMATIONS.forEach(f=>{
+          const opt = document.createElement('option');
+          opt.value = f;
+          opt.textContent = f;
+          selectEl.appendChild(opt);
+        });
+        selectEl.value = defaultValue || 'Default';
+        ensureFormationValue(selectEl);
+      }
+      populateFormations(teamAFormation, 'Default');
+      populateFormations(teamBFormation, 'Default');
+
+      if (teamAFormation){
+        teamAFormation.addEventListener('change', ()=>renderLineups());
+      }
+      if (teamBFormation){
+        teamBFormation.addEventListener('change', ()=>renderLineups());
+      }
+
+      const homeEdgeButtons = Array.from(document.querySelectorAll('[data-home-edge]'));
+      function setHomeEdge(level){
+        const val = homeEdgeLocked ? (lockedHomeEdge || level || 'full') : (level || 'full');
+        if (homeEdgeSelect){
+          homeEdgeSelect.value = val;
+        }
+        qmState.homeEdge = val;
+        document.body.dataset.qmHomeAdvantage = val === 'neutral' ? 'off' : val;
+        homeEdgeButtons.forEach(btn=>{
+          btn.classList.toggle('active', (btn.dataset.homeEdge || '') === val);
+        });
+      }
+      function lockHomeEdgeButtons(){
+        homeEdgeButtons.forEach(btn=>{
+          btn.disabled = true;
+          btn.setAttribute('aria-disabled', 'true');
+          btn.classList.add('is-locked');
+        });
+      }
+      const initialHomeEdge = (forceNeutralSite || lockedHomeEdge === 'neutral' || simMode === 'world_cup_2026')
+        ? 'neutral'
+        : (homeEdgeLocked ? lockedHomeEdge : (presetHomeEdge || (homeEdgeSelect ? homeEdgeSelect.value : 'full')));
+      if (homeEdgeButtons.length){
+        homeEdgeButtons.forEach(btn=>{
+          btn.addEventListener('click', ()=>{
+            if (homeEdgeLocked) return;
+            setHomeEdge(btn.dataset.homeEdge || 'full');
+          });
+        });
+        if (homeEdgeLocked){
+          lockHomeEdgeButtons();
+        }
+      }
+      setHomeEdge(initialHomeEdge);
+
+      function findAssetsForName(name){
+        if (!window.MS || typeof MS.getClubAssets !== 'function') return null;
+        let assets = MS.getClubAssets(name);
+        if (assets && (assets.logo || assets.kit)) return assets;
+        const canonical = teamsByName.get(norm(name));
+        if (canonical && canonical.name && canonical.name !== name){
+          assets = MS.getClubAssets(canonical.name);
+          if (assets && (assets.logo || assets.kit)) return assets;
+        }
+        const noFc = name.replace(/\bfc\b/gi, '').replace(/\s{2,}/g, ' ').trim();
+        if (noFc && noFc !== name){
+          assets = MS.getClubAssets(noFc);
+          if (assets && (assets.logo || assets.kit)) return assets;
+        }
+        return assets;
+      }
+
+      function resolveAssets(team, side){
+        const assetKey = team.assetName || team.name;
+        const assets = findAssetsForName(assetKey) || findAssetsForName(team.name) || {};
+        const logo = assets.logo || team.logo || team.badge || team.logoUrl || defaultLogos[side];
+        const kit = assets.kit || team.kit || team.kitImage || '';
+        return { logo, kit, rating: team.rating || team.elo || 1600 };
+      }
+      function openIOSPicker(side){
+        activeSide = side;
+        if (!window.MS || typeof MS.openTeamPicker !== 'function'){
+          return;
+        }
+        const launch = ()=>{
+          MS.openTeamPicker({
+            allowMultiAdd: false,
+            onDone: (clubName)=>{
+              const t = teamsByName.get(norm(clubName)) || (MS.getTeamByName ? MS.getTeamByName(clubName) : null);
+              if (t) applyTeam(t, side);
+            }
+          });
+        };
+        if (!teamsReady){
+          loadTeamsPromise.finally(launch);
+        } else {
+          launch();
+        }
+      }
+
+      function cloneLineupState(state){
+        return {
+          teamName: state && state.teamName ? state.teamName : '',
+          formation: state && state.formation ? state.formation : 'Default',
+          slots: Object.assign({}, state && state.slots ? state.slots : {})
+        };
+      }
+
+      function swapTeams(){
+        if (!qmState.teamA && !qmState.teamB) return;
+        const homeForm = teamAFormation ? teamAFormation.value : null;
+        const awayForm = teamBFormation ? teamBFormation.value : null;
+        const newHome = qmState.teamB || null;
+        const newAway = qmState.teamA || null;
+
+        const homeState = cloneLineupState(lineupState.home);
+        const awayState = cloneLineupState(lineupState.away);
+        lineupState.home = awayState;
+        lineupState.away = homeState;
+
+        if (teamAFormation && awayForm !== null){
+          teamAFormation.value = awayForm || 'Default';
+          if (!teamAFormation.value) teamAFormation.value = 'Default';
+        }
+        if (teamBFormation && homeForm !== null){
+          teamBFormation.value = homeForm || 'Default';
+          if (!teamBFormation.value) teamBFormation.value = 'Default';
+        }
+
+        updateTeamDisplay(newHome, 'home');
+        updateTeamDisplay(newAway, 'away');
+        renderLineups();
+      }
+
+      teamAButton.addEventListener('click', ()=>openIOSPicker('home'));
+      teamBButton.addEventListener('click', ()=>openIOSPicker('away'));
+      if (swapBtn){
+        swapBtn.addEventListener('click', swapTeams);
+      }
+      function simulate(){
+        if (!qmState.teamA || !qmState.teamB){
+          alert('Select both teams first'); return;
+        }
+        if (isMixedMatch(qmState.teamA, qmState.teamB)){
+          alert(MIXED_TYPE_ALERT);
+          return;
+        }
+        const homeForm = ensureFormationValue(teamAFormation);
+        const awayForm = ensureFormationValue(teamBFormation);
+        const homeAssets = resolveAssets(qmState.teamA, 'home');
+        const awayAssets = resolveAssets(qmState.teamB, 'away');
+        const homeLabel = qmState.teamA.displayName || qmState.teamA.name;
+        const awayLabel = qmState.teamB.displayName || qmState.teamB.name;
+        const homeAssetName = qmState.teamA.assetName || qmState.teamA.assetSource || qmState.teamA.name;
+        const awayAssetName = qmState.teamB.assetName || qmState.teamB.assetSource || qmState.teamB.name;
+        const homeAdvantageLevel = (simMode === 'world_cup_2026' || forceNeutralSite) ? 'neutral' : (qmState.homeEdge || 'full');
+        const homeAdvantageStrength = homeAdvantageLevel === 'full' ? 60 : 0;
+        const payload = {
+          mode: simMode || 'quick',
+          competitionName: simCompetition || undefined,
+          round: simRound || undefined,
+          returnUrl: simReturnUrl || undefined,
+          homeTeam: homeLabel,
+          awayTeam: awayLabel,
+          homeAssetName,
+          awayAssetName,
+          homeFormation: homeForm,
+          awayFormation: awayForm,
+          stadium: 'National Stadium',
+          homeAdvantage: homeAdvantageLevel !== 'neutral',
+          homeAdvantageStrength,
+          homeAdvantageLevel,
+          homeRating: homeAssets.rating,
+          awayRating: awayAssets.rating,
+          homeLogo: homeAssets.logo || '',
+          awayLogo: awayAssets.logo || '',
+          homeKit: homeAssets.kit || '',
+          awayKit: awayAssets.kit || '',
+          homeStyle: mapFormationToStyle(homeForm),
+          awayStyle: mapFormationToStyle(awayForm),
+          homeCountry: qmState.teamA.country || qmState.teamA.nation || '',
+          awayCountry: qmState.teamB.country || qmState.teamB.nation || '',
+          homeRegion: qmState.teamA.continent || '',
+          awayRegion: qmState.teamB.continent || '',
+          homeIsNationalTeam: isNationalTeam(qmState.teamA),
+          awayIsNationalTeam: isNationalTeam(qmState.teamB)
+        };
+
+        // Attach selected Starting XIs (from rosters) for live match.
+        if (window.MS && typeof MS.buildLineup === 'function'){
+          const homeRosterName = getTeamKey(qmState.teamA);
+          const awayRosterName = getTeamKey(qmState.teamB);
+          payload.homeRosterName = homeRosterName;
+          payload.awayRosterName = awayRosterName;
+          const homeLineup = MS.buildLineup(homeRosterName, homeForm, lineupState.home.slots);
+          const awayLineup = MS.buildLineup(awayRosterName, awayForm, lineupState.away.slots);
+          payload.homeLineup = homeLineup;
+          payload.awayLineup = awayLineup;
+          if (typeof MS.saveClubLineupPrefs === 'function'){
+            MS.saveClubLineupPrefs(homeRosterName, homeForm, homeLineup.slots);
+            MS.saveClubLineupPrefs(awayRosterName, awayForm, awayLineup.slots);
+          }
+        }
+        if (window.MS && typeof MS.goToLiveMatch === 'function'){
+          MS.goToLiveMatch(payload);
+        } else {
+          console.log('Sim payload', payload);
+          alert('Simulation payload ready — connect MS.goToLiveMatch to run.');
+        }
+      }
+      if (simulateBtn){
+        simulateBtn.addEventListener('click', simulate);
+      }
+      function getPoolByType(type){
+        const wantsNations = type === 'national';
+        if (wantsNations){
+          if (nationalTeams.length) return nationalTeams;
+          return allTeams.filter(isNationalTeam);
+        }
+        if (displayTeams.length) return displayTeams;
+        return allTeams.filter(t=>!isNationalTeam(t));
+      }
+      function pickRandom(pool){
+        if (!pool || !pool.length) return null;
+        return pool[Math.floor(Math.random()*pool.length)];
+      }
+      function surpriseMatchType(){
+        if (qmState.teamA) return teamCategory(qmState.teamA);
+        if (qmState.teamB) return teamCategory(qmState.teamB);
+        return 'club';
+      }
+      if (surpriseBtn){
+        surpriseBtn.addEventListener('click', ()=>{
+          const pool = getPoolByType(surpriseMatchType());
+          if (!pool.length){
+            alert('No teams available for this category.');
+            return;
+          }
+          const pick = ()=>pickRandom(pool);
+          const homePick = pick();
+          let awayPick = pick();
+          if (pool.length > 1 && homePick && awayPick && homePick === awayPick){
+            awayPick = pick();
+          }
+          if (homePick) applyTeam(homePick, 'home');
+          if (awayPick) applyTeam(awayPick, 'away');
+        });
+      }
+    })();
+  </script>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

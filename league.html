@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>League Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/search.css" />
+  <link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/league.html" />
+</head>
+<body class="league-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="league-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+<nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="la_liga.html" data-i18n="La Liga">La Liga</a>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" class="active" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" id="loginLink" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <div class="card">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="league-create" data-i18n="Create League">Create League</button>
+        <button class="tab-btn" data-tab="league-fixtures" data-i18n="League Fixtures">League Fixtures</button>
+        <button class="tab-btn" data-tab="league-standings" data-i18n="Standings">Standings</button>
+      </div>
+
+      <section class="tab-pane active" data-pane="league-create">
+        <div class="builder-layout">
+          <aside class="card builder-sidebar">
+            <h2 data-i18n="Create League">Create League</h2>
+
+            <label for="leagueName" data-i18n="League Name">League Name</label>
+            <input id="leagueName" placeholder="My League" data-i18n="My League" data-i18n-attr="placeholder">
+
+            <label for="seasonType" data-i18n="Season Type">Season Type</label>
+            <select id="seasonType">
+              <option value="single" data-i18n="Single Round Robin">Single Round Robin</option>
+              <option value="double" data-i18n="Double Round Robin (Home & Away)">Double Round Robin (Home & Away)</option>
+            </select>
+
+            <p class="muted small" data-i18n="Max Teams (Free 20, Premium Unlimited)">Max Teams (Free 20, Premium Unlimited)</p>
+
+            <p class="selected-label" data-i18n="Picked Teams">Picked Teams</p>
+            <div id="selectedLeagueTeams" class="chips stacked"></div>
+
+            <div class="info muted small sidebar-info">
+            </div>
+            <button class="btn btn-primary full" id="createLeagueBtn" type="button" data-i18n="Create League">Create League</button>
+          </aside>
+
+          <section class="card builder-picker">
+            <div class="picker-head">
+              <div></div>
+              <div class="picker-tools">
+                <button type="button" class="btn btn-outline" id="leagueTeamPickerBtn" data-i18n="Add League Teams">Add League Teams</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="tab-pane" data-pane="league-fixtures">
+        <div class="fixture-card">
+          <h2 data-i18n="League Fixtures">League Fixtures</h2>
+          <p id="leagueMeta" class="muted small"></p>
+          <div id="leagueFixtureList" class="fixture-list"></div>
+          <div id="leagueChampionCard" class="champion-panel centered"></div>
+          <div class="leaderboard-grid" id="leagueLeaderboards">
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top scorers">Top scorers</h4>
+              <div id="leagueTopScorers"></div>
+            </div>
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top assisters">Top assisters</h4>
+              <div id="leagueTopAssisters"></div>
+            </div>
+          </div>
+          <p class="muted small" id="leagueStatsHint" data-i18n="Sim matches with the live engine to track player stats.">Sim matches with the live engine to track player stats.</p>
+        </div>
+      </section>
+
+      <section class="tab-pane" data-pane="league-standings">
+        <div class="fixture-card">
+          <h2 data-i18n="Standings">Standings</h2>
+          <p class="muted small" data-i18n="Pre-season table (all teams start level).">Pre-season table (all teams start level).</p>
+          <div id="leagueStandingsTable" class="fixture-list"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/usertype.js"></script>
+  <script src="js/competitions.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/live_sim.js"></script>
+  <script src="js/fixtures.js"></script>
+  <script src="js/search_teams.js"></script>
+  <script type="module" src="assets/js/firebase.js"></script>
+  <script type="module" src="assets/js/analytics.js"></script>
+  <script src="js/tournaments.js"></script>
+  <script src="js/team_modal.js"></script>
+  <script>
+    (function(){
+      const hasMs = typeof MS !== 'undefined';
+      const isGuest = hasMs && typeof MS.isGuest === 'function'
+        ? MS.isGuest()
+        : !(hasMs && typeof MS.getCurrentUser === 'function' && MS.getCurrentUser());
+      const isAuthed = hasMs && typeof MS.getCurrentUser === 'function' && !isGuest && !!MS.getCurrentUser();
+      let currentUser = isAuthed ? MS.getCurrentUser() : null;
+      const loginLink = document.getElementById('loginLink');
+      function translateNavText(key, fallback){
+        if (!loginLink) return;
+        const translator = window.MSI18N && typeof window.MSI18N.translate === 'function'
+          ? window.MSI18N.translate
+          : null;
+        const text = translator ? translator(key, fallback || key) : (fallback || key);
+        loginLink.textContent = text;
+        loginLink.setAttribute('data-i18n', key);
+      }
+
+      if (isAuthed){
+        translateNavText('Logout', 'Logout');
+        loginLink.href = '#';
+        loginLink.addEventListener('click', (e)=>{
+          e.preventDefault();
+          MS.signOut();
+          window.location.reload();
+        });
+      } else if (loginLink){
+        translateNavText('Login', 'Login');
+        loginLink.href = 'auth.html';
+      }
+
+      const tabButtons = document.querySelectorAll('[data-tab]');
+      const panes = document.querySelectorAll('[data-pane]');
+      let createInit = false;
+      let fixturesInit = false;
+      let standingsInit = false;
+
+      function show(tab){
+        tabButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
+        panes.forEach(pane => pane.classList.toggle('active', pane.dataset.pane === tab));
+
+        if (tab === 'league-create' && !createInit){
+          MS.initLeagueCreator(currentUser);
+          createInit = true;
+        }
+        if (tab === 'league-fixtures' && !fixturesInit){
+          MS.initLeagueFixturesPage();
+          fixturesInit = true;
+        }
+        if (tab === 'league-standings' && !standingsInit){
+          MS.initLeagueStandingsTab();
+          standingsInit = true;
+        }
+      }
+
+      const valid = ['league-create','league-fixtures','league-standings'];
+
+      function consumeAutoTab(){
+        if (typeof URLSearchParams === 'undefined') return null;
+        const params = new URLSearchParams(window.location.search);
+        const tab = params.get('auto');
+        if (tab && history.replaceState){
+          const newUrl = `${window.location.pathname}#${tab}`;
+          history.replaceState(null, '', newUrl);
+        }
+        return tab;
+      }
+
+      tabButtons.forEach(btn => btn.addEventListener('click', ()=>{
+        show(btn.dataset.tab);
+        if (history.replaceState){
+          history.replaceState(null, '', `#${btn.dataset.tab}`);
+        }
+      }));
+
+      window.addEventListener('hashchange', ()=>{
+        const target = window.location.hash.replace('#', '');
+        if (valid.includes(target)){
+          show(target);
+        }
+      });
+
+      const autoTab = consumeAutoTab();
+      const hash = window.location.hash.replace('#', '');
+      const initial = valid.includes(autoTab) ? autoTab : hash;
+      show(valid.includes(initial) ? initial : 'league-create');
+    })();
+  </script>
+  <div class="match-stats-overlay" id="matchStatsOverlay" aria-hidden="true">
+    <div class="match-stats-modal" role="dialog" aria-modal="true">
+      <button id="matchStatsClose" class="match-stats-close" aria-label="Close stats">×</button>
+      <div id="matchStatsBody" class="match-stats-body"></div>
+    </div>
+  </div>
+  <div class="team-modal-overlay" id="teamModalOverlay">
+    <div class="team-modal" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+      <header>
+        <div>
+          <h3 id="teamModalTitle">Club Insights</h3>
+          <p class="muted small" id="teamModalSubtitle"></p>
+        </div>
+        <button class="team-modal-close" id="teamModalClose" aria-label="Close">×</button>
+      </header>
+      <div class="team-modal-body">
+        <div class="team-modal-media">
+          <img id="teamModalLogo" class="team-modal-logo" alt="Club logo">
+            <button class="btn btn-outline" id="teamModalLogoBtn" type="button">Update Logo</button>
+            <div class="team-modal-kits">
+              <img id="teamModalKitPreview" class="team-modal-jersey" alt="Kit preview">
+              <button class="btn btn-outline" id="teamModalKitBtn" type="button">Upload Jersey</button>
+              <input type="file" id="teamModalKitInput" accept="image/png,image/jpeg,image/svg+xml" hidden>
+            </div>
+        </div>
+        <div>
+          <div class="team-modal-section">
+            <h4>Recent Matches</h4>
+            <ul class="team-modal-list" id="teamModalRecent"></ul>
+          </div>
+          <div class="team-modal-section">
+            <h4>Competitions</h4>
+            <div class="team-modal-stats" id="teamModalStats"></div>
+          </div>
+        </div>
+      </div>
+  </div>
+  </div>
+  <script src="js/i18n.js"></script>
+  </div>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

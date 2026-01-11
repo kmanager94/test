@@ -1,0 +1,1 @@
+window.API_FOOTBALL_KEY='b8fe98774b2cd8aadaf18d23a0d39739'

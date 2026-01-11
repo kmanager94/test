@@ -1,0 +1,9518 @@
+{
+  "generatedAt": "2025-12-28T05:05:26.207Z",
+  "count": 310,
+  "highlights": [
+    {
+      "id": "left-assist-goalData",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData.json",
+      "ballPath": [
+        {
+          "x": 6,
+          "y": 25.3
+        },
+        {
+          "x": 10,
+          "y": 30.4
+        },
+        {
+          "x": 1.2,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235349.869",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235349.869.json",
+      "ballPath": [
+        {
+          "x": 24.6,
+          "y": 5.9
+        },
+        {
+          "x": 12,
+          "y": 12.7
+        },
+        {
+          "x": 16.7,
+          "y": 19.7
+        },
+        {
+          "x": 1.3,
+          "y": 26.7
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 26.7
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235409.435",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235409.435.json",
+      "ballPath": [
+        {
+          "x": 74.8,
+          "y": 26
+        },
+        {
+          "x": 70.3,
+          "y": 38
+        },
+        {
+          "x": 54.9,
+          "y": 22.3
+        },
+        {
+          "x": 34.1,
+          "y": 13.9
+        },
+        {
+          "x": 28.4,
+          "y": 23.1
+        },
+        {
+          "x": 14.7,
+          "y": 32.6
+        },
+        {
+          "x": 1.2,
+          "y": 27.7
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.7
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235423.086",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235423.086.json",
+      "ballPath": [
+        {
+          "x": 76.3,
+          "y": 40.5
+        },
+        {
+          "x": 58.2,
+          "y": 50.2
+        },
+        {
+          "x": 49.4,
+          "y": 40.8
+        },
+        {
+          "x": 38.9,
+          "y": 31.2
+        },
+        {
+          "x": 35.8,
+          "y": 33.5
+        },
+        {
+          "x": 35.2,
+          "y": 28.5
+        },
+        {
+          "x": 15.7,
+          "y": 21.7
+        },
+        {
+          "x": 10,
+          "y": 34.2
+        },
+        {
+          "x": 1.3,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235448.469",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235448.469.json",
+      "ballPath": [
+        {
+          "x": 80.7,
+          "y": 51.1
+        },
+        {
+          "x": 47.6,
+          "y": 33.2
+        },
+        {
+          "x": 37.9,
+          "y": 21.3
+        },
+        {
+          "x": 27.6,
+          "y": 16.4
+        },
+        {
+          "x": 15.9,
+          "y": 13.4
+        },
+        {
+          "x": 20.1,
+          "y": 22.5
+        },
+        {
+          "x": 11.7,
+          "y": 33.6
+        },
+        {
+          "x": 1.3,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235500.519",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235500.519.json",
+      "ballPath": [
+        {
+          "x": 82,
+          "y": 8.7
+        },
+        {
+          "x": 67.2,
+          "y": 16.8
+        },
+        {
+          "x": 51.5,
+          "y": 25
+        },
+        {
+          "x": 51.3,
+          "y": 37.2
+        },
+        {
+          "x": 31.6,
+          "y": 28
+        },
+        {
+          "x": 28,
+          "y": 36.3
+        },
+        {
+          "x": 26.1,
+          "y": 39
+        },
+        {
+          "x": 10.3,
+          "y": 37.1
+        },
+        {
+          "x": 1.4,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235512.786",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235512.786.json",
+      "ballPath": [
+        {
+          "x": 44.8,
+          "y": 38
+        },
+        {
+          "x": 44.8,
+          "y": 24.2
+        },
+        {
+          "x": 59.8,
+          "y": 32.6
+        },
+        {
+          "x": 47,
+          "y": 16
+        },
+        {
+          "x": 27,
+          "y": 5.7
+        },
+        {
+          "x": 13,
+          "y": 5.2
+        },
+        {
+          "x": 8.5,
+          "y": 19.3
+        },
+        {
+          "x": 9.3,
+          "y": 28.9
+        },
+        {
+          "x": 1.6,
+          "y": 30.2
+        }
+      ],
+      "goal": {
+        "x": 1.6,
+        "y": 30.2
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235521.185",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235521.185.json",
+      "ballPath": [
+        {
+          "x": 73.7,
+          "y": 43.4
+        },
+        {
+          "x": 73.1,
+          "y": 20.7
+        },
+        {
+          "x": 61.2,
+          "y": 36.3
+        },
+        {
+          "x": 43.2,
+          "y": 45
+        },
+        {
+          "x": 30.9,
+          "y": 51.2
+        },
+        {
+          "x": 29.9,
+          "y": 29.3
+        },
+        {
+          "x": 16.1,
+          "y": 36.5
+        },
+        {
+          "x": 1.2,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235527.986",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235527.986.json",
+      "ballPath": [
+        {
+          "x": 22.5,
+          "y": 35
+        },
+        {
+          "x": 22.9,
+          "y": 25.1
+        },
+        {
+          "x": 15.5,
+          "y": 30.9
+        },
+        {
+          "x": 1.3,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235533.418",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235533.418.json",
+      "ballPath": [
+        {
+          "x": 23.3,
+          "y": 25.2
+        },
+        {
+          "x": 21.1,
+          "y": 30.1
+        },
+        {
+          "x": 19,
+          "y": 27.4
+        },
+        {
+          "x": 1.5,
+          "y": 30.1
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 30.1
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235540.368",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235540.368.json",
+      "ballPath": [
+        {
+          "x": 21.5,
+          "y": 18.5
+        },
+        {
+          "x": 11.8,
+          "y": 24.6
+        },
+        {
+          "x": 1.5,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235544.418",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235544.418.json",
+      "ballPath": [
+        {
+          "x": 19.3,
+          "y": 41.9
+        },
+        {
+          "x": 14.4,
+          "y": 37.2
+        },
+        {
+          "x": 1.5,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235549.302",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235549.302.json",
+      "ballPath": [
+        {
+          "x": 15.9,
+          "y": 39.2
+        },
+        {
+          "x": 15.4,
+          "y": 33.6
+        },
+        {
+          "x": 13.1,
+          "y": 29.7
+        },
+        {
+          "x": 1.4,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235553.435",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235553.435.json",
+      "ballPath": [
+        {
+          "x": 16,
+          "y": 21
+        },
+        {
+          "x": 13.3,
+          "y": 24.3
+        },
+        {
+          "x": 13.3,
+          "y": 30.9
+        },
+        {
+          "x": 1.2,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235559.550",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235559.550.json",
+      "ballPath": [
+        {
+          "x": 13.1,
+          "y": 25.2
+        },
+        {
+          "x": 16.1,
+          "y": 28.2
+        },
+        {
+          "x": 11.5,
+          "y": 33.2
+        },
+        {
+          "x": 11.1,
+          "y": 28.7
+        },
+        {
+          "x": 1.8,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.8,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235605.485",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235605.485.json",
+      "ballPath": [
+        {
+          "x": 13,
+          "y": 33.4
+        },
+        {
+          "x": 15.6,
+          "y": 30.3
+        },
+        {
+          "x": 12.2,
+          "y": 26.3
+        },
+        {
+          "x": 16.6,
+          "y": 27.2
+        },
+        {
+          "x": 1.2,
+          "y": 32.5
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235621.068",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235621.068.json",
+      "ballPath": [
+        {
+          "x": 16.7,
+          "y": 22.6
+        },
+        {
+          "x": 6.7,
+          "y": 15.6
+        },
+        {
+          "x": 6.4,
+          "y": 26.5
+        },
+        {
+          "x": 1.2,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235626.583",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235626.583.json",
+      "ballPath": [
+        {
+          "x": 17,
+          "y": 36.4
+        },
+        {
+          "x": 6.8,
+          "y": 43.8
+        },
+        {
+          "x": 7.7,
+          "y": 34.7
+        },
+        {
+          "x": 1.3,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235648.702",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235648.702.json",
+      "ballPath": [
+        {
+          "x": 26.1,
+          "y": 27
+        },
+        {
+          "x": 24.4,
+          "y": 27.1
+        },
+        {
+          "x": 19.9,
+          "y": 31.8
+        },
+        {
+          "x": 1.4,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235654.134",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235654.134.json",
+      "ballPath": [
+        {
+          "x": 24.6,
+          "y": 35.7
+        },
+        {
+          "x": 22.8,
+          "y": 35.3
+        },
+        {
+          "x": 19.6,
+          "y": 32
+        },
+        {
+          "x": 1.3,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235721.085",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235721.085.json",
+      "ballPath": [
+        {
+          "x": 19.9,
+          "y": 38.9
+        },
+        {
+          "x": 11.6,
+          "y": 23.9
+        },
+        {
+          "x": 1.3,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235725.534",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235725.534.json",
+      "ballPath": [
+        {
+          "x": 19.5,
+          "y": 21.7
+        },
+        {
+          "x": 6,
+          "y": 34.9
+        },
+        {
+          "x": 1.1,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "left-assist-goalData - 2025-12-27T235751.701",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData - 2025-12-27T235751.701.json",
+      "ballPath": [
+        {
+          "x": 11.7,
+          "y": 24.6
+        },
+        {
+          "x": 1.8,
+          "y": 26.1
+        },
+        {
+          "x": 6.9,
+          "y": 30.3
+        },
+        {
+          "x": 1.4,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (1)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (1).json",
+      "ballPath": [
+        {
+          "x": 5.6,
+          "y": 34.7
+        },
+        {
+          "x": 10.1,
+          "y": 31.5
+        },
+        {
+          "x": 1.5,
+          "y": 28.1
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 28.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (10)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (10).json",
+      "ballPath": [
+        {
+          "x": 47.5,
+          "y": 52.8
+        },
+        {
+          "x": 35.3,
+          "y": 46.6
+        },
+        {
+          "x": 25.6,
+          "y": 51.4
+        },
+        {
+          "x": 3.6,
+          "y": 45.6
+        },
+        {
+          "x": 8.5,
+          "y": 35.2
+        },
+        {
+          "x": 1.4,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (100)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (100).json",
+      "ballPath": [
+        {
+          "x": 20.9,
+          "y": 44.7
+        },
+        {
+          "x": 4.5,
+          "y": 39.6
+        },
+        {
+          "x": 13.3,
+          "y": 38.3
+        },
+        {
+          "x": 1.3,
+          "y": 26.5
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 26.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (11)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (11).json",
+      "ballPath": [
+        {
+          "x": 45.6,
+          "y": 11.3
+        },
+        {
+          "x": 30.5,
+          "y": 6
+        },
+        {
+          "x": 24.1,
+          "y": 14
+        },
+        {
+          "x": 4.1,
+          "y": 12.1
+        },
+        {
+          "x": 10.1,
+          "y": 24.6
+        },
+        {
+          "x": 4,
+          "y": 33
+        },
+        {
+          "x": 1.2,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (12)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (12).json",
+      "ballPath": [
+        {
+          "x": 44,
+          "y": 21.8
+        },
+        {
+          "x": 15.6,
+          "y": 34.5
+        },
+        {
+          "x": 1.2,
+          "y": 27.7
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (13)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (13).json",
+      "ballPath": [
+        {
+          "x": 40.4,
+          "y": 37.9
+        },
+        {
+          "x": 14.6,
+          "y": 23.1
+        },
+        {
+          "x": 12.1,
+          "y": 31.2
+        },
+        {
+          "x": 1,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 1,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (14)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (14).json",
+      "ballPath": [
+        {
+          "x": 40.6,
+          "y": 29.1
+        },
+        {
+          "x": 30.5,
+          "y": 29.1
+        },
+        {
+          "x": 23,
+          "y": 25.3
+        },
+        {
+          "x": 18.4,
+          "y": 32.1
+        },
+        {
+          "x": 1.3,
+          "y": 30
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-assist-goalData (15)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (15).json",
+      "ballPath": [
+        {
+          "x": 23.5,
+          "y": 44.1
+        },
+        {
+          "x": 27.3,
+          "y": 35.9
+        },
+        {
+          "x": 23.2,
+          "y": 23.1
+        },
+        {
+          "x": 18.7,
+          "y": 31.3
+        },
+        {
+          "x": 1.6,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (16)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (16).json",
+      "ballPath": [
+        {
+          "x": 23.3,
+          "y": 18.7
+        },
+        {
+          "x": 27.6,
+          "y": 25.6
+        },
+        {
+          "x": 22.4,
+          "y": 34.5
+        },
+        {
+          "x": 5.3,
+          "y": 40.5
+        },
+        {
+          "x": 8.9,
+          "y": 31.6
+        },
+        {
+          "x": 1.5,
+          "y": 31.8
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 31.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (17)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (17).json",
+      "ballPath": [
+        {
+          "x": 14,
+          "y": 20.1
+        },
+        {
+          "x": 7.1,
+          "y": 33.9
+        },
+        {
+          "x": 1.2,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (18)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (18).json",
+      "ballPath": [
+        {
+          "x": 14.7,
+          "y": 41
+        },
+        {
+          "x": 4.7,
+          "y": 36.7
+        },
+        {
+          "x": 7.1,
+          "y": 25.7
+        },
+        {
+          "x": 1.1,
+          "y": 27.7
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 27.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (19)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (19).json",
+      "ballPath": [
+        {
+          "x": 20.5,
+          "y": 39.2
+        },
+        {
+          "x": 18.9,
+          "y": 35.2
+        },
+        {
+          "x": 1.2,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (2)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (2).json",
+      "ballPath": [
+        {
+          "x": 2.2,
+          "y": 2.6
+        },
+        {
+          "x": 3.7,
+          "y": 26.5
+        },
+        {
+          "x": 1.3,
+          "y": 31.5
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-assist-goalData (2) copy",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (2) copy.json",
+      "ballPath": [
+        {
+          "x": 5.2,
+          "y": 31.8
+        },
+        {
+          "x": 9.9,
+          "y": 28.7
+        },
+        {
+          "x": 10.9,
+          "y": 33.2
+        },
+        {
+          "x": 1.2,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData (20)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (20).json",
+      "ballPath": [
+        {
+          "x": 20.5,
+          "y": 21.8
+        },
+        {
+          "x": 19.7,
+          "y": 26.7
+        },
+        {
+          "x": 1.1,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (21)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (21).json",
+      "ballPath": [
+        {
+          "x": 44.9,
+          "y": 42.3
+        },
+        {
+          "x": 56.3,
+          "y": 32.2
+        },
+        {
+          "x": 44.6,
+          "y": 23
+        },
+        {
+          "x": 34.1,
+          "y": 16.3
+        },
+        {
+          "x": 23.4,
+          "y": 8.6
+        },
+        {
+          "x": 10.8,
+          "y": 20.4
+        },
+        {
+          "x": 1.2,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (22)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (22).json",
+      "ballPath": [
+        {
+          "x": 44.8,
+          "y": 19.4
+        },
+        {
+          "x": 51.6,
+          "y": 33.2
+        },
+        {
+          "x": 29.4,
+          "y": 55.9
+        },
+        {
+          "x": 12.5,
+          "y": 50.5
+        },
+        {
+          "x": 21.3,
+          "y": 30.3
+        },
+        {
+          "x": 1.5,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (23)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (23).json",
+      "ballPath": [
+        {
+          "x": 44.4,
+          "y": 16.3
+        },
+        {
+          "x": 18.2,
+          "y": 3
+        },
+        {
+          "x": 20.1,
+          "y": 8.9
+        },
+        {
+          "x": 6.4,
+          "y": 34.4
+        },
+        {
+          "x": 1.2,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (24)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (24).json",
+      "ballPath": [
+        {
+          "x": 24.9,
+          "y": 34.2
+        },
+        {
+          "x": 25,
+          "y": 26.5
+        },
+        {
+          "x": 19.3,
+          "y": 22.7
+        },
+        {
+          "x": 4.5,
+          "y": 15.1
+        },
+        {
+          "x": 5.4,
+          "y": 26.7
+        },
+        {
+          "x": 1.3,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (25)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (25).json",
+      "ballPath": [
+        {
+          "x": 24.2,
+          "y": 26.8
+        },
+        {
+          "x": 26.7,
+          "y": 36.8
+        },
+        {
+          "x": 14.8,
+          "y": 41.5
+        },
+        {
+          "x": 15.3,
+          "y": 31
+        },
+        {
+          "x": 1.3,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (26)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (26).json",
+      "ballPath": [
+        {
+          "x": 92,
+          "y": 26.5
+        },
+        {
+          "x": 77.1,
+          "y": 13.9
+        },
+        {
+          "x": 78,
+          "y": 40.2
+        },
+        {
+          "x": 66.4,
+          "y": 54.4
+        },
+        {
+          "x": 65,
+          "y": 51.3
+        },
+        {
+          "x": 47.9,
+          "y": 56.1
+        },
+        {
+          "x": 6.4,
+          "y": 54.2
+        },
+        {
+          "x": 7.1,
+          "y": 33.3
+        },
+        {
+          "x": 1.6,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 1.6,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (27)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (27).json",
+      "ballPath": [
+        {
+          "x": 69.2,
+          "y": 30.9
+        },
+        {
+          "x": 47.5,
+          "y": 7.4
+        },
+        {
+          "x": 47.8,
+          "y": 11.7
+        },
+        {
+          "x": 46.1,
+          "y": 18.5
+        },
+        {
+          "x": 23.3,
+          "y": 18.4
+        },
+        {
+          "x": 5,
+          "y": 34.7
+        },
+        {
+          "x": 0.9,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 0.9,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (28)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (28).json",
+      "ballPath": [
+        {
+          "x": 2.3,
+          "y": 57.2
+        },
+        {
+          "x": 6.1,
+          "y": 33.9
+        },
+        {
+          "x": 1.3,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (29)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (29).json",
+      "ballPath": [
+        {
+          "x": 2.3,
+          "y": 57.2
+        },
+        {
+          "x": 4.4,
+          "y": 35.7
+        },
+        {
+          "x": 1.1,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (3)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (3).json",
+      "ballPath": [
+        {
+          "x": 2.5,
+          "y": 2.9
+        },
+        {
+          "x": 15.9,
+          "y": 24.5
+        },
+        {
+          "x": 4.5,
+          "y": 33.8
+        },
+        {
+          "x": 1.3,
+          "y": 31.2
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-assist-goalData (3) copy",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (3) copy.json",
+      "ballPath": [
+        {
+          "x": 6.6,
+          "y": 27.5
+        },
+        {
+          "x": 9.6,
+          "y": 29.4
+        },
+        {
+          "x": 9.4,
+          "y": 33.5
+        },
+        {
+          "x": 1.4,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData (30)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (30).json",
+      "ballPath": [
+        {
+          "x": 2.8,
+          "y": 57.1
+        },
+        {
+          "x": 6.5,
+          "y": 25.5
+        },
+        {
+          "x": 9.2,
+          "y": 31
+        },
+        {
+          "x": 1.3,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (31)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (31).json",
+      "ballPath": [
+        {
+          "x": 2.3,
+          "y": 2.3
+        },
+        {
+          "x": 5.8,
+          "y": 32
+        },
+        {
+          "x": 1.2,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (32)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (32).json",
+      "ballPath": [
+        {
+          "x": 2.8,
+          "y": 2.9
+        },
+        {
+          "x": 4.9,
+          "y": 27.9
+        },
+        {
+          "x": 0.9,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 0.9,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (33)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (33).json",
+      "ballPath": [
+        {
+          "x": 13.6,
+          "y": 6.2
+        },
+        {
+          "x": 21.8,
+          "y": 12.9
+        },
+        {
+          "x": 30.1,
+          "y": 22.7
+        },
+        {
+          "x": 21.9,
+          "y": 19.4
+        },
+        {
+          "x": 20.7,
+          "y": 52.1
+        },
+        {
+          "x": 5.9,
+          "y": 44.8
+        },
+        {
+          "x": 7.5,
+          "y": 27.6
+        },
+        {
+          "x": 1.2,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27
+      }
+    },
+    {
+      "id": "left-assist-goalData (34)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (34).json",
+      "ballPath": [
+        {
+          "x": 19.1,
+          "y": 51.4
+        },
+        {
+          "x": 28.7,
+          "y": 46.6
+        },
+        {
+          "x": 19.5,
+          "y": 41.5
+        },
+        {
+          "x": 22.2,
+          "y": 39.7
+        },
+        {
+          "x": 18.9,
+          "y": 35
+        },
+        {
+          "x": 1.4,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (35)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (35).json",
+      "ballPath": [
+        {
+          "x": 14.4,
+          "y": 28.9
+        },
+        {
+          "x": 11.6,
+          "y": 33.2
+        },
+        {
+          "x": 1.1,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (36)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (36).json",
+      "ballPath": [
+        {
+          "x": 14.5,
+          "y": 28.4
+        },
+        {
+          "x": 15.3,
+          "y": 25.3
+        },
+        {
+          "x": 1.3,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (37)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (37).json",
+      "ballPath": [
+        {
+          "x": 19,
+          "y": 31.1
+        },
+        {
+          "x": 13.2,
+          "y": 25
+        },
+        {
+          "x": 1.3,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (38)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (38).json",
+      "ballPath": [
+        {
+          "x": 22,
+          "y": 28.2
+        },
+        {
+          "x": 12.4,
+          "y": 35.6
+        },
+        {
+          "x": 1.3,
+          "y": 30.7
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 30.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (39)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (39).json",
+      "ballPath": [
+        {
+          "x": 90.3,
+          "y": 27.7
+        },
+        {
+          "x": 81.7,
+          "y": 7
+        },
+        {
+          "x": 25.8,
+          "y": 6.5
+        },
+        {
+          "x": 20.2,
+          "y": 24.2
+        },
+        {
+          "x": 13.1,
+          "y": 33.8
+        },
+        {
+          "x": 1.3,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (4)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (4).json",
+      "ballPath": [
+        {
+          "x": 2.5,
+          "y": 57.5
+        },
+        {
+          "x": 17.1,
+          "y": 54.8
+        },
+        {
+          "x": 5.6,
+          "y": 20.3
+        },
+        {
+          "x": 13.6,
+          "y": 30
+        },
+        {
+          "x": 1.3,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-assist-goalData (4) copy",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (4) copy.json",
+      "ballPath": [
+        {
+          "x": 2.7,
+          "y": 57.3
+        },
+        {
+          "x": 10.3,
+          "y": 54.3
+        },
+        {
+          "x": 20.6,
+          "y": 35.3
+        },
+        {
+          "x": 13.4,
+          "y": 27.7
+        },
+        {
+          "x": 1.2,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (40)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (40).json",
+      "ballPath": [
+        {
+          "x": 87,
+          "y": 36.5
+        },
+        {
+          "x": 80.3,
+          "y": 40.1
+        },
+        {
+          "x": 60,
+          "y": 26.6
+        },
+        {
+          "x": 51.7,
+          "y": 32.1
+        },
+        {
+          "x": 45.5,
+          "y": 35.6
+        },
+        {
+          "x": 39.8,
+          "y": 27.3
+        },
+        {
+          "x": 17.3,
+          "y": 19
+        },
+        {
+          "x": 5.8,
+          "y": 35.1
+        },
+        {
+          "x": 1.3,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (41)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (41).json",
+      "ballPath": [
+        {
+          "x": 9.7,
+          "y": 29.2
+        },
+        {
+          "x": 9.4,
+          "y": 31.2
+        },
+        {
+          "x": 1.5,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 32
+      }
+    },
+    {
+      "id": "left-assist-goalData (42)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (42).json",
+      "ballPath": [
+        {
+          "x": 9.1,
+          "y": 32.9
+        },
+        {
+          "x": 9.3,
+          "y": 30.5
+        },
+        {
+          "x": 0.9,
+          "y": 28
+        }
+      ],
+      "goal": {
+        "x": 0.9,
+        "y": 28
+      }
+    },
+    {
+      "id": "left-assist-goalData (43)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (43).json",
+      "ballPath": [
+        {
+          "x": 34.5,
+          "y": 28.3
+        },
+        {
+          "x": 26.3,
+          "y": 20.3
+        },
+        {
+          "x": 21.3,
+          "y": 26.8
+        },
+        {
+          "x": 16.6,
+          "y": 30.5
+        },
+        {
+          "x": 1.2,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (44)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (44).json",
+      "ballPath": [
+        {
+          "x": 35.7,
+          "y": 26.5
+        },
+        {
+          "x": 28.9,
+          "y": 36.9
+        },
+        {
+          "x": 21.8,
+          "y": 35.3
+        },
+        {
+          "x": 16.7,
+          "y": 28.3
+        },
+        {
+          "x": 1.3,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (45)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (45).json",
+      "ballPath": [
+        {
+          "x": 40.9,
+          "y": 7.6
+        },
+        {
+          "x": 23.6,
+          "y": 54.9
+        },
+        {
+          "x": 17.5,
+          "y": 53.6
+        },
+        {
+          "x": 15.5,
+          "y": 35.4
+        },
+        {
+          "x": 1.4,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (46)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (46).json",
+      "ballPath": [
+        {
+          "x": 52.4,
+          "y": 49.5
+        },
+        {
+          "x": 59.4,
+          "y": 30.9
+        },
+        {
+          "x": 76.3,
+          "y": 21.5
+        },
+        {
+          "x": 54.9,
+          "y": 9.5
+        },
+        {
+          "x": 37.2,
+          "y": 7.7
+        },
+        {
+          "x": 13.3,
+          "y": 8.1
+        },
+        {
+          "x": 18.8,
+          "y": 11.1
+        },
+        {
+          "x": 7.2,
+          "y": 14.9
+        },
+        {
+          "x": 6.5,
+          "y": 28.3
+        },
+        {
+          "x": 1.4,
+          "y": 28
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 28
+      }
+    },
+    {
+      "id": "left-assist-goalData (47)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (47).json",
+      "ballPath": [
+        {
+          "x": 74.3,
+          "y": 5.6
+        },
+        {
+          "x": 61.1,
+          "y": 20.9
+        },
+        {
+          "x": 30.4,
+          "y": 20.9
+        },
+        {
+          "x": 25.3,
+          "y": 16.8
+        },
+        {
+          "x": 12.7,
+          "y": 15.4
+        },
+        {
+          "x": 10.5,
+          "y": 32.7
+        },
+        {
+          "x": 1.3,
+          "y": 32.5
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (48)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (48).json",
+      "ballPath": [
+        {
+          "x": 78.8,
+          "y": 51.6
+        },
+        {
+          "x": 69.4,
+          "y": 43.1
+        },
+        {
+          "x": 52.9,
+          "y": 49.4
+        },
+        {
+          "x": 41.5,
+          "y": 41.9
+        },
+        {
+          "x": 31.3,
+          "y": 36.2
+        },
+        {
+          "x": 9.8,
+          "y": 39.6
+        },
+        {
+          "x": 1.3,
+          "y": 32.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 32.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (49)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (49).json",
+      "ballPath": [
+        {
+          "x": 75,
+          "y": 29.8
+        },
+        {
+          "x": 48.9,
+          "y": 3.9
+        },
+        {
+          "x": 38,
+          "y": 11.6
+        },
+        {
+          "x": 47,
+          "y": 17.3
+        },
+        {
+          "x": 36.7,
+          "y": 24.7
+        },
+        {
+          "x": 14.5,
+          "y": 36.3
+        },
+        {
+          "x": 11.2,
+          "y": 28.2
+        },
+        {
+          "x": 1.5,
+          "y": 27.5
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 27.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (5)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (5).json",
+      "ballPath": [
+        {
+          "x": 2.6,
+          "y": 2.6
+        },
+        {
+          "x": 12.8,
+          "y": 7.9
+        },
+        {
+          "x": 16.4,
+          "y": 16.8
+        },
+        {
+          "x": 10.4,
+          "y": 33.7
+        },
+        {
+          "x": 1.4,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (50)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (50).json",
+      "ballPath": [
+        {
+          "x": 56.6,
+          "y": 24.3
+        },
+        {
+          "x": 56.1,
+          "y": 32.3
+        },
+        {
+          "x": 50.2,
+          "y": 26.2
+        },
+        {
+          "x": 45.6,
+          "y": 19.7
+        },
+        {
+          "x": 42.5,
+          "y": 35.9
+        },
+        {
+          "x": 25.3,
+          "y": 52.9
+        },
+        {
+          "x": 22.8,
+          "y": 44.8
+        },
+        {
+          "x": 8.1,
+          "y": 44
+        },
+        {
+          "x": 16.6,
+          "y": 31.9
+        },
+        {
+          "x": 1.5,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (51)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (51).json",
+      "ballPath": [
+        {
+          "x": 9.3,
+          "y": 50
+        },
+        {
+          "x": 5,
+          "y": 27.1
+        },
+        {
+          "x": 1.2,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (52)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (52).json",
+      "ballPath": [
+        {
+          "x": 14.8,
+          "y": 6.1
+        },
+        {
+          "x": 10.7,
+          "y": 34.6
+        },
+        {
+          "x": 7.4,
+          "y": 28.1
+        },
+        {
+          "x": 1.4,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (53)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (53).json",
+      "ballPath": [
+        {
+          "x": 22,
+          "y": 22.8
+        },
+        {
+          "x": 6.4,
+          "y": 20.6
+        },
+        {
+          "x": 7.4,
+          "y": 33.1
+        },
+        {
+          "x": 1.2,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (54)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (54).json",
+      "ballPath": [
+        {
+          "x": 23.7,
+          "y": 38.2
+        },
+        {
+          "x": 5.3,
+          "y": 37.7
+        },
+        {
+          "x": 9.8,
+          "y": 34.9
+        },
+        {
+          "x": 1.3,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData (55)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (55).json",
+      "ballPath": [
+        {
+          "x": 22.3,
+          "y": 31.6
+        },
+        {
+          "x": 20.5,
+          "y": 26.7
+        },
+        {
+          "x": 1.2,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (56)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (56).json",
+      "ballPath": [
+        {
+          "x": 22.4,
+          "y": 31
+        },
+        {
+          "x": 17.1,
+          "y": 36.1
+        },
+        {
+          "x": 7,
+          "y": 35.6
+        },
+        {
+          "x": 1.4,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (57)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (57).json",
+      "ballPath": [
+        {
+          "x": 23.4,
+          "y": 39.9
+        },
+        {
+          "x": 9.3,
+          "y": 35.4
+        },
+        {
+          "x": 1.3,
+          "y": 26.7
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 26.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (58)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (58).json",
+      "ballPath": [
+        {
+          "x": 24.4,
+          "y": 19.5
+        },
+        {
+          "x": 10.9,
+          "y": 23.6
+        },
+        {
+          "x": 1.4,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData (59)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (59).json",
+      "ballPath": [
+        {
+          "x": 21.8,
+          "y": 25
+        },
+        {
+          "x": 21.8,
+          "y": 27.9
+        },
+        {
+          "x": 1.2,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (6)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (6).json",
+      "ballPath": [
+        {
+          "x": 2.8,
+          "y": 2.8
+        },
+        {
+          "x": 10.2,
+          "y": 3.4
+        },
+        {
+          "x": 9.7,
+          "y": 17.2
+        },
+        {
+          "x": 3.3,
+          "y": 33.9
+        },
+        {
+          "x": 1.3,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (60)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (60).json",
+      "ballPath": [
+        {
+          "x": 22.7,
+          "y": 37
+        },
+        {
+          "x": 20.6,
+          "y": 34.6
+        },
+        {
+          "x": 1.2,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (61)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (61).json",
+      "ballPath": [
+        {
+          "x": 17.3,
+          "y": 34.6
+        },
+        {
+          "x": 15.4,
+          "y": 31.6
+        },
+        {
+          "x": 1.5,
+          "y": 31.2
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 31.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (62)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (62).json",
+      "ballPath": [
+        {
+          "x": 14.2,
+          "y": 28.2
+        },
+        {
+          "x": 16.6,
+          "y": 29.9
+        },
+        {
+          "x": 1.3,
+          "y": 30.9
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 30.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (63)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (63).json",
+      "ballPath": [
+        {
+          "x": 30.4,
+          "y": 58
+        },
+        {
+          "x": 12.6,
+          "y": 56.1
+        },
+        {
+          "x": 17.9,
+          "y": 48.5
+        },
+        {
+          "x": 6.5,
+          "y": 25.3
+        },
+        {
+          "x": 1,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (64)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (64).json",
+      "ballPath": [
+        {
+          "x": 36.1,
+          "y": 3.4
+        },
+        {
+          "x": 26.9,
+          "y": 3.3
+        },
+        {
+          "x": 36.1,
+          "y": 10.2
+        },
+        {
+          "x": 16.9,
+          "y": 48.1
+        },
+        {
+          "x": 18,
+          "y": 40.5
+        },
+        {
+          "x": 15.7,
+          "y": 29.9
+        },
+        {
+          "x": 1.5,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (65)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (65).json",
+      "ballPath": [
+        {
+          "x": 28.9,
+          "y": 41.4
+        },
+        {
+          "x": 20.8,
+          "y": 33.1
+        },
+        {
+          "x": 22.5,
+          "y": 24.5
+        },
+        {
+          "x": 1.3,
+          "y": 27.1
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (66)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (66).json",
+      "ballPath": [
+        {
+          "x": 27.3,
+          "y": 22.5
+        },
+        {
+          "x": 32.1,
+          "y": 30.3
+        },
+        {
+          "x": 17.6,
+          "y": 36.1
+        },
+        {
+          "x": 1.3,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (67)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (67).json",
+      "ballPath": [
+        {
+          "x": 17.2,
+          "y": 23.4
+        },
+        {
+          "x": 16.1,
+          "y": 25
+        },
+        {
+          "x": 1.3,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (68)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (68).json",
+      "ballPath": [
+        {
+          "x": 16.8,
+          "y": 37
+        },
+        {
+          "x": 15,
+          "y": 34.8
+        },
+        {
+          "x": 1.5,
+          "y": 27.9
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 27.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (69)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (69).json",
+      "ballPath": [
+        {
+          "x": 20.2,
+          "y": 6.2
+        },
+        {
+          "x": 29.6,
+          "y": 9.5
+        },
+        {
+          "x": 20.4,
+          "y": 11.6
+        },
+        {
+          "x": 27.5,
+          "y": 17.8
+        },
+        {
+          "x": 20,
+          "y": 21.8
+        },
+        {
+          "x": 7.8,
+          "y": 33.2
+        },
+        {
+          "x": 1.4,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (7)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (7).json",
+      "ballPath": [
+        {
+          "x": 2.8,
+          "y": 57.5
+        },
+        {
+          "x": 10.4,
+          "y": 48.4
+        },
+        {
+          "x": 13.2,
+          "y": 40.8
+        },
+        {
+          "x": 17.2,
+          "y": 33.6
+        },
+        {
+          "x": 10.4,
+          "y": 26.3
+        },
+        {
+          "x": 1.6,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.6,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (70)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (70).json",
+      "ballPath": [
+        {
+          "x": 20.1,
+          "y": 48.6
+        },
+        {
+          "x": 27.7,
+          "y": 43.1
+        },
+        {
+          "x": 30.6,
+          "y": 36.4
+        },
+        {
+          "x": 26.4,
+          "y": 39.4
+        },
+        {
+          "x": 19.1,
+          "y": 42
+        },
+        {
+          "x": 3.3,
+          "y": 36.8
+        },
+        {
+          "x": 4.3,
+          "y": 34.4
+        },
+        {
+          "x": 1.4,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (71)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (71).json",
+      "ballPath": [
+        {
+          "x": 23.3,
+          "y": 6.7
+        },
+        {
+          "x": 28.2,
+          "y": 9.8
+        },
+        {
+          "x": 20.1,
+          "y": 10
+        },
+        {
+          "x": 17.2,
+          "y": 5.4
+        },
+        {
+          "x": 10.6,
+          "y": 25.6
+        },
+        {
+          "x": 1.3,
+          "y": 27.8
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (72)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (72).json",
+      "ballPath": [
+        {
+          "x": 2.5,
+          "y": 3.2
+        },
+        {
+          "x": 12.1,
+          "y": 3.2
+        },
+        {
+          "x": 14.1,
+          "y": 7.7
+        },
+        {
+          "x": 5.7,
+          "y": 32.8
+        },
+        {
+          "x": 1.2,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (73)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (73).json",
+      "ballPath": [
+        {
+          "x": 2.5,
+          "y": 56.6
+        },
+        {
+          "x": 20.5,
+          "y": 38.4
+        },
+        {
+          "x": 6.1,
+          "y": 25
+        },
+        {
+          "x": 1.4,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (74)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (74).json",
+      "ballPath": [
+        {
+          "x": 4.9,
+          "y": 12.4
+        },
+        {
+          "x": 14.4,
+          "y": 17.2
+        },
+        {
+          "x": 5.9,
+          "y": 31.8
+        },
+        {
+          "x": 1.4,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (75)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (75).json",
+      "ballPath": [
+        {
+          "x": 3.8,
+          "y": 47.7
+        },
+        {
+          "x": 14.9,
+          "y": 41.4
+        },
+        {
+          "x": 8.9,
+          "y": 29.8
+        },
+        {
+          "x": 1.4,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 33
+      }
+    },
+    {
+      "id": "left-assist-goalData (76)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (76).json",
+      "ballPath": [
+        {
+          "x": 6.6,
+          "y": 32.6
+        },
+        {
+          "x": 6.8,
+          "y": 29.8
+        },
+        {
+          "x": 1.4,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (77)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (77).json",
+      "ballPath": [
+        {
+          "x": 6.6,
+          "y": 27.5
+        },
+        {
+          "x": 6.6,
+          "y": 31.1
+        },
+        {
+          "x": 12.1,
+          "y": 29.4
+        },
+        {
+          "x": 1.3,
+          "y": 29.3
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 29.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (78)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (78).json",
+      "ballPath": [
+        {
+          "x": 9.7,
+          "y": 33.4
+        },
+        {
+          "x": 10.7,
+          "y": 28.8
+        },
+        {
+          "x": 15.7,
+          "y": 23.6
+        },
+        {
+          "x": 1.2,
+          "y": 32.4
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 32.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (79)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (79).json",
+      "ballPath": [
+        {
+          "x": 14.4,
+          "y": 34.7
+        },
+        {
+          "x": 21.4,
+          "y": 28.1
+        },
+        {
+          "x": 1.1,
+          "y": 27.1
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 27.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (8)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (8).json",
+      "ballPath": [
+        {
+          "x": 10.8,
+          "y": 34.8
+        },
+        {
+          "x": 19.2,
+          "y": 27.3
+        },
+        {
+          "x": 1.3,
+          "y": 27.1
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 27.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (80)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (80).json",
+      "ballPath": [
+        {
+          "x": 14.1,
+          "y": 28
+        },
+        {
+          "x": 15.1,
+          "y": 32.6
+        },
+        {
+          "x": 1,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (81)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (81).json",
+      "ballPath": [
+        {
+          "x": 57.4,
+          "y": 30.1
+        },
+        {
+          "x": 34.1,
+          "y": 6.3
+        },
+        {
+          "x": 15.9,
+          "y": 4.3
+        },
+        {
+          "x": 13.4,
+          "y": 30.9
+        },
+        {
+          "x": 14.8,
+          "y": 28.1
+        },
+        {
+          "x": 1.4,
+          "y": 27.9
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (82)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (82).json",
+      "ballPath": [
+        {
+          "x": 55,
+          "y": 45.4
+        },
+        {
+          "x": 44.1,
+          "y": 40.8
+        },
+        {
+          "x": 31.6,
+          "y": 51.1
+        },
+        {
+          "x": 21.7,
+          "y": 39.2
+        },
+        {
+          "x": 15.7,
+          "y": 36
+        },
+        {
+          "x": 11.4,
+          "y": 33.5
+        },
+        {
+          "x": 1.4,
+          "y": 27.7
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.7
+      }
+    },
+    {
+      "id": "left-assist-goalData (83)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (83).json",
+      "ballPath": [
+        {
+          "x": 47.7,
+          "y": 29.9
+        },
+        {
+          "x": 11.2,
+          "y": 3.8
+        },
+        {
+          "x": 12.9,
+          "y": 14.4
+        },
+        {
+          "x": 7.3,
+          "y": 14.3
+        },
+        {
+          "x": 10.2,
+          "y": 26.7
+        },
+        {
+          "x": 1.4,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-assist-goalData (84)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (84).json",
+      "ballPath": [
+        {
+          "x": 38.1,
+          "y": 26.7
+        },
+        {
+          "x": 52.1,
+          "y": 29.6
+        },
+        {
+          "x": 37.8,
+          "y": 36.6
+        },
+        {
+          "x": 26.8,
+          "y": 8.1
+        },
+        {
+          "x": 19.3,
+          "y": 18.3
+        },
+        {
+          "x": 28.4,
+          "y": 27.2
+        },
+        {
+          "x": 16.7,
+          "y": 33.6
+        },
+        {
+          "x": 1.1,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 1.1,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (85)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (85).json",
+      "ballPath": [
+        {
+          "x": 22.2,
+          "y": 31
+        },
+        {
+          "x": 29.5,
+          "y": 22.6
+        },
+        {
+          "x": 27.8,
+          "y": 35.6
+        },
+        {
+          "x": 22,
+          "y": 24.4
+        },
+        {
+          "x": 12.6,
+          "y": 22
+        },
+        {
+          "x": 1.2,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (86)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (86).json",
+      "ballPath": [
+        {
+          "x": 18.9,
+          "y": 35.9
+        },
+        {
+          "x": 21,
+          "y": 39.9
+        },
+        {
+          "x": 22.8,
+          "y": 31.4
+        },
+        {
+          "x": 9.4,
+          "y": 34.6
+        },
+        {
+          "x": 1.5,
+          "y": 32.4
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 32.4
+      }
+    },
+    {
+      "id": "left-assist-goalData (87)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (87).json",
+      "ballPath": [
+        {
+          "x": 19.6,
+          "y": 37
+        },
+        {
+          "x": 19.8,
+          "y": 32
+        },
+        {
+          "x": 1.2,
+          "y": 27.8
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 27.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (88)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (88).json",
+      "ballPath": [
+        {
+          "x": 20,
+          "y": 21.9
+        },
+        {
+          "x": 20.7,
+          "y": 26.9
+        },
+        {
+          "x": 1.3,
+          "y": 31.5
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 31.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (89)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (89).json",
+      "ballPath": [
+        {
+          "x": 19.1,
+          "y": 24.4
+        },
+        {
+          "x": 9.7,
+          "y": 24.7
+        },
+        {
+          "x": 1.5,
+          "y": 26.6
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (9)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (9).json",
+      "ballPath": [
+        {
+          "x": 12,
+          "y": 27.6
+        },
+        {
+          "x": 15.7,
+          "y": 33.2
+        },
+        {
+          "x": 1.7,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 1.7,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (90)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (90).json",
+      "ballPath": [
+        {
+          "x": 19.5,
+          "y": 36.8
+        },
+        {
+          "x": 12.1,
+          "y": 34.3
+        },
+        {
+          "x": 1.2,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1.2,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (91)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (91).json",
+      "ballPath": [
+        {
+          "x": 21.3,
+          "y": 30.5
+        },
+        {
+          "x": 3.4,
+          "y": 38
+        },
+        {
+          "x": 4.7,
+          "y": 30.8
+        },
+        {
+          "x": 1.3,
+          "y": 28
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 28
+      }
+    },
+    {
+      "id": "left-assist-goalData (92)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (92).json",
+      "ballPath": [
+        {
+          "x": 21.1,
+          "y": 33
+        },
+        {
+          "x": 13,
+          "y": 23.2
+        },
+        {
+          "x": 5.5,
+          "y": 21.2
+        },
+        {
+          "x": 6.2,
+          "y": 28.5
+        },
+        {
+          "x": 1.3,
+          "y": 31.8
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 31.8
+      }
+    },
+    {
+      "id": "left-assist-goalData (93)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (93).json",
+      "ballPath": [
+        {
+          "x": 16.8,
+          "y": 33
+        },
+        {
+          "x": 16.4,
+          "y": 25.5
+        },
+        {
+          "x": 19.9,
+          "y": 29.1
+        },
+        {
+          "x": 4.8,
+          "y": 37.1
+        },
+        {
+          "x": 5.5,
+          "y": 32.9
+        },
+        {
+          "x": 1.3,
+          "y": 33.5
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "left-assist-goalData (94)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (94).json",
+      "ballPath": [
+        {
+          "x": 14.9,
+          "y": 22.5
+        },
+        {
+          "x": 18.2,
+          "y": 27.2
+        },
+        {
+          "x": 14.6,
+          "y": 27.8
+        },
+        {
+          "x": 1.3,
+          "y": 31.2
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 31.2
+      }
+    },
+    {
+      "id": "left-assist-goalData (95)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (95).json",
+      "ballPath": [
+        {
+          "x": 27.2,
+          "y": 8.7
+        },
+        {
+          "x": 36.6,
+          "y": 13.6
+        },
+        {
+          "x": 26.7,
+          "y": 16.6
+        },
+        {
+          "x": 23.5,
+          "y": 5.2
+        },
+        {
+          "x": 13.5,
+          "y": 18.1
+        },
+        {
+          "x": 17.3,
+          "y": 23.8
+        },
+        {
+          "x": 1.5,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 1.5,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "left-assist-goalData (96)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (96).json",
+      "ballPath": [
+        {
+          "x": 24.3,
+          "y": 43.1
+        },
+        {
+          "x": 31.5,
+          "y": 47.9
+        },
+        {
+          "x": 19.9,
+          "y": 48.7
+        },
+        {
+          "x": 21.7,
+          "y": 41
+        },
+        {
+          "x": 1.4,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "left-assist-goalData (97)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (97).json",
+      "ballPath": [
+        {
+          "x": 38.4,
+          "y": 17.4
+        },
+        {
+          "x": 38.8,
+          "y": 39.2
+        },
+        {
+          "x": 31.5,
+          "y": 43.2
+        },
+        {
+          "x": 18.2,
+          "y": 50.7
+        },
+        {
+          "x": 2.9,
+          "y": 40.1
+        },
+        {
+          "x": 4.8,
+          "y": 34.1
+        },
+        {
+          "x": 1.4,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "left-assist-goalData (98)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (98).json",
+      "ballPath": [
+        {
+          "x": 39,
+          "y": 19.2
+        },
+        {
+          "x": 45.8,
+          "y": 24.2
+        },
+        {
+          "x": 35,
+          "y": 5.9
+        },
+        {
+          "x": 22.6,
+          "y": 3.6
+        },
+        {
+          "x": 12.7,
+          "y": 8.9
+        },
+        {
+          "x": 6,
+          "y": 30.1
+        },
+        {
+          "x": 1.3,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 1.3,
+        "y": 32
+      }
+    },
+    {
+      "id": "left-assist-goalData (99)",
+      "assisted": true,
+      "side": "left",
+      "source": "playgoal-assisted-leftside/goalData (99).json",
+      "ballPath": [
+        {
+          "x": 19.9,
+          "y": 48.3
+        },
+        {
+          "x": 9.7,
+          "y": 44.4
+        },
+        {
+          "x": 6.6,
+          "y": 25.2
+        },
+        {
+          "x": 1.4,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 1.4,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "left-noassist-goalData",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData.json",
+      "ballPath": [
+        {
+          "x": 15.4,
+          "y": 21.2
+        },
+        {
+          "x": 1.2,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (1)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (1).json",
+      "ballPath": [
+        {
+          "x": 4.5,
+          "y": 29.6
+        },
+        {
+          "x": 1.3,
+          "y": 32.3
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (10)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (10).json",
+      "ballPath": [
+        {
+          "x": 9.8,
+          "y": 25.7
+        },
+        {
+          "x": 1.3,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (11)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (11).json",
+      "ballPath": [
+        {
+          "x": 19.2,
+          "y": 42.7
+        },
+        {
+          "x": 1.3,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (12)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (12).json",
+      "ballPath": [
+        {
+          "x": 18.5,
+          "y": 32.8
+        },
+        {
+          "x": 1.3,
+          "y": 31.5
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (13)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (13).json",
+      "ballPath": [
+        {
+          "x": 9.6,
+          "y": 17.2
+        },
+        {
+          "x": 1.2,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (14)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (14).json",
+      "ballPath": [
+        {
+          "x": 5.7,
+          "y": 25.6
+        },
+        {
+          "x": 1.3,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (15)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (15).json",
+      "ballPath": [
+        {
+          "x": 16.1,
+          "y": 25.2
+        },
+        {
+          "x": 1.3,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (16)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (16).json",
+      "ballPath": [
+        {
+          "x": 3.8,
+          "y": 29.5
+        },
+        {
+          "x": 1.2,
+          "y": 31.3
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (17)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (17).json",
+      "ballPath": [
+        {
+          "x": 8,
+          "y": 27.7
+        },
+        {
+          "x": 1.2,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (18)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (18).json",
+      "ballPath": [
+        {
+          "x": 7.6,
+          "y": 32.3
+        },
+        {
+          "x": 1.4,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (19)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (19).json",
+      "ballPath": [
+        {
+          "x": 11.4,
+          "y": 25.9
+        },
+        {
+          "x": 1.4,
+          "y": 29.4
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (2)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (2).json",
+      "ballPath": [
+        {
+          "x": 12.1,
+          "y": 34.9
+        },
+        {
+          "x": 1.4,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (20)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (20).json",
+      "ballPath": [
+        {
+          "x": 4.9,
+          "y": 37.3
+        },
+        {
+          "x": 1.5,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (3)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (3).json",
+      "ballPath": [
+        {
+          "x": 21.7,
+          "y": 29.5
+        },
+        {
+          "x": 1.1,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (4)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (4).json",
+      "ballPath": [
+        {
+          "x": 3.7,
+          "y": 35.6
+        },
+        {
+          "x": 1.5,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (5)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (5).json",
+      "ballPath": [
+        {
+          "x": 9.8,
+          "y": 34.4
+        },
+        {
+          "x": 1.3,
+          "y": 29.9
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (6)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (6).json",
+      "ballPath": [
+        {
+          "x": 20.5,
+          "y": 35.7
+        },
+        {
+          "x": 1.3,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (7)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (7).json",
+      "ballPath": [
+        {
+          "x": 20.1,
+          "y": 23
+        },
+        {
+          "x": 1.2,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (8)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (8).json",
+      "ballPath": [
+        {
+          "x": 15.8,
+          "y": 30.6
+        },
+        {
+          "x": 1.4,
+          "y": 29.8
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData (9)",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData (9).json",
+      "ballPath": [
+        {
+          "x": 23.2,
+          "y": 32.9
+        },
+        {
+          "x": 1.5,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData copy",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData copy.json",
+      "ballPath": [
+        {
+          "x": 12.8,
+          "y": 30
+        },
+        {
+          "x": 1.3,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "left-noassist-goalData copy 2",
+      "assisted": false,
+      "side": "left",
+      "source": "playgoal-noassist-leftside/goalData copy 2.json",
+      "ballPath": [
+        {
+          "x": 22.1,
+          "y": 37.4
+        },
+        {
+          "x": 1.4,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "right-assist-goalData",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData.json",
+      "ballPath": [
+        {
+          "x": 8.1,
+          "y": 34
+        },
+        {
+          "x": 13.2,
+          "y": 52.7
+        },
+        {
+          "x": 33.9,
+          "y": 38.3
+        },
+        {
+          "x": 62.6,
+          "y": 52.5
+        },
+        {
+          "x": 87.8,
+          "y": 52.4
+        },
+        {
+          "x": 89.9,
+          "y": 30.1
+        },
+        {
+          "x": 98.8,
+          "y": 27.5
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.5
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232203.759",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232203.759.json",
+      "ballPath": [
+        {
+          "x": 71.6,
+          "y": 48.4
+        },
+        {
+          "x": 97.2,
+          "y": 47.9
+        },
+        {
+          "x": 96.1,
+          "y": 34.8
+        },
+        {
+          "x": 98.7,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232215.359",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232215.359.json",
+      "ballPath": [
+        {
+          "x": 79.4,
+          "y": 7.8
+        },
+        {
+          "x": 97.5,
+          "y": 8.6
+        },
+        {
+          "x": 90.2,
+          "y": 17.1
+        },
+        {
+          "x": 94.6,
+          "y": 27.1
+        },
+        {
+          "x": 98.7,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232247.776",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232247.776.json",
+      "ballPath": [
+        {
+          "x": 80.6,
+          "y": 39.4
+        },
+        {
+          "x": 80.5,
+          "y": 32.7
+        },
+        {
+          "x": 81.7,
+          "y": 26.9
+        },
+        {
+          "x": 98.7,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232254.725",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232254.725.json",
+      "ballPath": [
+        {
+          "x": 84.2,
+          "y": 21.5
+        },
+        {
+          "x": 83.6,
+          "y": 26.3
+        },
+        {
+          "x": 83.3,
+          "y": 33.1
+        },
+        {
+          "x": 98.8,
+          "y": 28.5
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.5
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232300.442",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232300.442.json",
+      "ballPath": [
+        {
+          "x": 74.3,
+          "y": 40.1
+        },
+        {
+          "x": 74.6,
+          "y": 32.9
+        },
+        {
+          "x": 82.9,
+          "y": 40.4
+        },
+        {
+          "x": 86.7,
+          "y": 31.9
+        },
+        {
+          "x": 98.8,
+          "y": 29.9
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 29.9
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232308.842",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232308.842.json",
+      "ballPath": [
+        {
+          "x": 79.5,
+          "y": 22.5
+        },
+        {
+          "x": 84.1,
+          "y": 24.2
+        },
+        {
+          "x": 80.5,
+          "y": 30.7
+        },
+        {
+          "x": 98.8,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232402.143",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232402.143.json",
+      "ballPath": [
+        {
+          "x": 8,
+          "y": 34.6
+        },
+        {
+          "x": 7,
+          "y": 44.1
+        },
+        {
+          "x": 17.8,
+          "y": 54.8
+        },
+        {
+          "x": 20.7,
+          "y": 37.8
+        },
+        {
+          "x": 32.3,
+          "y": 25.5
+        },
+        {
+          "x": 36.2,
+          "y": 6.4
+        },
+        {
+          "x": 55.8,
+          "y": 18.6
+        },
+        {
+          "x": 60,
+          "y": 11.8
+        },
+        {
+          "x": 56.7,
+          "y": 23.8
+        },
+        {
+          "x": 63.4,
+          "y": 30.6
+        },
+        {
+          "x": 67.4,
+          "y": 20
+        },
+        {
+          "x": 81.2,
+          "y": 21.3
+        },
+        {
+          "x": 81.2,
+          "y": 36
+        },
+        {
+          "x": 84.4,
+          "y": 30.2
+        },
+        {
+          "x": 98.7,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232448.174",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232448.174.json",
+      "ballPath": [
+        {
+          "x": 56,
+          "y": 44.7
+        },
+        {
+          "x": 60.6,
+          "y": 40.2
+        },
+        {
+          "x": 66.1,
+          "y": 42.3
+        },
+        {
+          "x": 90.8,
+          "y": 55.5
+        },
+        {
+          "x": 89.8,
+          "y": 33.8
+        },
+        {
+          "x": 92.7,
+          "y": 27.5
+        },
+        {
+          "x": 98.5,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232458.557",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232458.557.json",
+      "ballPath": [
+        {
+          "x": 53.2,
+          "y": 15
+        },
+        {
+          "x": 58.3,
+          "y": 13.3
+        },
+        {
+          "x": 60.7,
+          "y": 18.1
+        },
+        {
+          "x": 83.8,
+          "y": 6.4
+        },
+        {
+          "x": 92.1,
+          "y": 24.6
+        },
+        {
+          "x": 98.5,
+          "y": 28.8
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 28.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232518.040",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232518.040.json",
+      "ballPath": [
+        {
+          "x": 26.7,
+          "y": 26.4
+        },
+        {
+          "x": 80,
+          "y": 25.2
+        },
+        {
+          "x": 99,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232524.640",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232524.640.json",
+      "ballPath": [
+        {
+          "x": 34.7,
+          "y": 33
+        },
+        {
+          "x": 63,
+          "y": 45.1
+        },
+        {
+          "x": 80.2,
+          "y": 33
+        },
+        {
+          "x": 98.8,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232547.073",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232547.073.json",
+      "ballPath": [
+        {
+          "x": 31.2,
+          "y": 39.3
+        },
+        {
+          "x": 51.9,
+          "y": 51.3
+        },
+        {
+          "x": 78.4,
+          "y": 51
+        },
+        {
+          "x": 91.4,
+          "y": 49.2
+        },
+        {
+          "x": 91.7,
+          "y": 29.6
+        },
+        {
+          "x": 98.6,
+          "y": 32.1
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232606.740",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232606.740.json",
+      "ballPath": [
+        {
+          "x": 96,
+          "y": 29.4
+        },
+        {
+          "x": 96.5,
+          "y": 30.8
+        },
+        {
+          "x": 99.3,
+          "y": 29.5
+        }
+      ],
+      "goal": {
+        "x": 99.3,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232627.939",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232627.939.json",
+      "ballPath": [
+        {
+          "x": 82.7,
+          "y": 50.8
+        },
+        {
+          "x": 91.3,
+          "y": 32.8
+        },
+        {
+          "x": 98.9,
+          "y": 30.2
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 30.2
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232633.839",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232633.839.json",
+      "ballPath": [
+        {
+          "x": 62.8,
+          "y": 8.6
+        },
+        {
+          "x": 87,
+          "y": 14.1
+        },
+        {
+          "x": 91.8,
+          "y": 29.4
+        },
+        {
+          "x": 98.5,
+          "y": 32.1
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232641.938",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232641.938.json",
+      "ballPath": [
+        {
+          "x": 28.6,
+          "y": 17.8
+        },
+        {
+          "x": 48.8,
+          "y": 15.1
+        },
+        {
+          "x": 61.5,
+          "y": 17.5
+        },
+        {
+          "x": 71.8,
+          "y": 25.8
+        },
+        {
+          "x": 84.8,
+          "y": 32.6
+        },
+        {
+          "x": 88.9,
+          "y": 26.4
+        },
+        {
+          "x": 98.7,
+          "y": 29.1
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 29.1
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232657.689",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232657.689.json",
+      "ballPath": [
+        {
+          "x": 36.1,
+          "y": 39.6
+        },
+        {
+          "x": 36.1,
+          "y": 28.9
+        },
+        {
+          "x": 47.6,
+          "y": 33.2
+        },
+        {
+          "x": 53.5,
+          "y": 24.2
+        },
+        {
+          "x": 59.7,
+          "y": 38
+        },
+        {
+          "x": 66,
+          "y": 43.5
+        },
+        {
+          "x": 69.4,
+          "y": 36.2
+        },
+        {
+          "x": 70.2,
+          "y": 17.8
+        },
+        {
+          "x": 60.5,
+          "y": 9
+        },
+        {
+          "x": 86.5,
+          "y": 5
+        },
+        {
+          "x": 90.8,
+          "y": 25.4
+        },
+        {
+          "x": 89.5,
+          "y": 35.7
+        },
+        {
+          "x": 98.8,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232708.888",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232708.888.json",
+      "ballPath": [
+        {
+          "x": 27.7,
+          "y": 50.7
+        },
+        {
+          "x": 30.5,
+          "y": 38.4
+        },
+        {
+          "x": 47.3,
+          "y": 50.8
+        },
+        {
+          "x": 60.7,
+          "y": 48.9
+        },
+        {
+          "x": 63.8,
+          "y": 37.1
+        },
+        {
+          "x": 94.2,
+          "y": 52.3
+        },
+        {
+          "x": 94.1,
+          "y": 36.7
+        },
+        {
+          "x": 88.1,
+          "y": 34
+        },
+        {
+          "x": 98.8,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232724.255",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232724.255.json",
+      "ballPath": [
+        {
+          "x": 45.7,
+          "y": 30
+        },
+        {
+          "x": 50.8,
+          "y": 28.5
+        },
+        {
+          "x": 59.3,
+          "y": 22
+        },
+        {
+          "x": 70,
+          "y": 15.5
+        },
+        {
+          "x": 80.1,
+          "y": 25.7
+        },
+        {
+          "x": 79.8,
+          "y": 37.6
+        },
+        {
+          "x": 88.9,
+          "y": 35.5
+        },
+        {
+          "x": 95.9,
+          "y": 30
+        },
+        {
+          "x": 98.8,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232734.938",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232734.938.json",
+      "ballPath": [
+        {
+          "x": 57.7,
+          "y": 41.4
+        },
+        {
+          "x": 57.7,
+          "y": 27.6
+        },
+        {
+          "x": 57.4,
+          "y": 18.9
+        },
+        {
+          "x": 59.8,
+          "y": 10
+        },
+        {
+          "x": 67.9,
+          "y": 25.7
+        },
+        {
+          "x": 78,
+          "y": 45.4
+        },
+        {
+          "x": 84.7,
+          "y": 27.4
+        },
+        {
+          "x": 99,
+          "y": 28.5
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 28.5
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232742.522",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232742.522.json",
+      "ballPath": [
+        {
+          "x": 58.3,
+          "y": 26
+        },
+        {
+          "x": 65.2,
+          "y": 30.1
+        },
+        {
+          "x": 72.2,
+          "y": 26.6
+        },
+        {
+          "x": 81,
+          "y": 31.1
+        },
+        {
+          "x": 87.3,
+          "y": 26.9
+        },
+        {
+          "x": 98.8,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232802.788",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232802.788.json",
+      "ballPath": [
+        {
+          "x": 61,
+          "y": 45.7
+        },
+        {
+          "x": 73.2,
+          "y": 54.4
+        },
+        {
+          "x": 73.2,
+          "y": 47.1
+        },
+        {
+          "x": 66.6,
+          "y": 41.5
+        },
+        {
+          "x": 68,
+          "y": 32
+        },
+        {
+          "x": 73.5,
+          "y": 37.4
+        },
+        {
+          "x": 81.3,
+          "y": 40.9
+        },
+        {
+          "x": 92.5,
+          "y": 45.5
+        },
+        {
+          "x": 96.3,
+          "y": 26.6
+        },
+        {
+          "x": 98.6,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232815.988",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232815.988.json",
+      "ballPath": [
+        {
+          "x": 66.6,
+          "y": 21
+        },
+        {
+          "x": 58.3,
+          "y": 15.8
+        },
+        {
+          "x": 68.6,
+          "y": 7.5
+        },
+        {
+          "x": 77.6,
+          "y": 8
+        },
+        {
+          "x": 79.3,
+          "y": 16.9
+        },
+        {
+          "x": 95.5,
+          "y": 12
+        },
+        {
+          "x": 95.2,
+          "y": 27.1
+        },
+        {
+          "x": 98.7,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232834.321",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232834.321.json",
+      "ballPath": [
+        {
+          "x": 56.9,
+          "y": 22.3
+        },
+        {
+          "x": 63.4,
+          "y": 12.8
+        },
+        {
+          "x": 80,
+          "y": 17.3
+        },
+        {
+          "x": 86.3,
+          "y": 10.8
+        },
+        {
+          "x": 92.7,
+          "y": 21
+        },
+        {
+          "x": 96.9,
+          "y": 33.4
+        },
+        {
+          "x": 98.7,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232918.820",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232918.820.json",
+      "ballPath": [
+        {
+          "x": 55.4,
+          "y": 39
+        },
+        {
+          "x": 85.6,
+          "y": 43.3
+        },
+        {
+          "x": 81.4,
+          "y": 35.4
+        },
+        {
+          "x": 98.8,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232926.003",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232926.003.json",
+      "ballPath": [
+        {
+          "x": 53.6,
+          "y": 22.1
+        },
+        {
+          "x": 83,
+          "y": 16.8
+        },
+        {
+          "x": 80.6,
+          "y": 23.9
+        },
+        {
+          "x": 98.9,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T232953.303",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T232953.303.json",
+      "ballPath": [
+        {
+          "x": 81,
+          "y": 30.9
+        },
+        {
+          "x": 81.5,
+          "y": 26.6
+        },
+        {
+          "x": 98.8,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233000.820",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233000.820.json",
+      "ballPath": [
+        {
+          "x": 81.1,
+          "y": 30.5
+        },
+        {
+          "x": 82.7,
+          "y": 34.6
+        },
+        {
+          "x": 98.9,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233028.853",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233028.853.json",
+      "ballPath": [
+        {
+          "x": 97.4,
+          "y": 57.3
+        },
+        {
+          "x": 96.4,
+          "y": 31.2
+        },
+        {
+          "x": 98.7,
+          "y": 32.1
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233034.985",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233034.985.json",
+      "ballPath": [
+        {
+          "x": 97.4,
+          "y": 2.7
+        },
+        {
+          "x": 96.3,
+          "y": 30.7
+        },
+        {
+          "x": 98.6,
+          "y": 28.2
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 28.2
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233047.569",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233047.569.json",
+      "ballPath": [
+        {
+          "x": 62.1,
+          "y": 45.8
+        },
+        {
+          "x": 80.6,
+          "y": 35.7
+        },
+        {
+          "x": 98.9,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233053.152",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233053.152.json",
+      "ballPath": [
+        {
+          "x": 59.9,
+          "y": 15.2
+        },
+        {
+          "x": 74.3,
+          "y": 21.9
+        },
+        {
+          "x": 84,
+          "y": 33.6
+        },
+        {
+          "x": 98.7,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233107.402",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233107.402.json",
+      "ballPath": [
+        {
+          "x": 97.6,
+          "y": 57.1
+        },
+        {
+          "x": 88.6,
+          "y": 25.2
+        },
+        {
+          "x": 86.6,
+          "y": 28.6
+        },
+        {
+          "x": 98.8,
+          "y": 28.4
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.4
+      }
+    },
+    {
+      "id": "right-assist-goalData - 2025-12-27T233119.252",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData - 2025-12-27T233119.252.json",
+      "ballPath": [
+        {
+          "x": 93.7,
+          "y": 14.4
+        },
+        {
+          "x": 86.7,
+          "y": 21.6
+        },
+        {
+          "x": 79.2,
+          "y": 28.1
+        },
+        {
+          "x": 88.5,
+          "y": 35.7
+        },
+        {
+          "x": 98.8,
+          "y": 32.5
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "right-assist-goalData (1)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (1).json",
+      "ballPath": [
+        {
+          "x": 28.8,
+          "y": 43.3
+        },
+        {
+          "x": 37.2,
+          "y": 48.1
+        },
+        {
+          "x": 56.8,
+          "y": 10
+        },
+        {
+          "x": 65.9,
+          "y": 22.4
+        },
+        {
+          "x": 85.1,
+          "y": 38.4
+        },
+        {
+          "x": 88.4,
+          "y": 28.5
+        },
+        {
+          "x": 99,
+          "y": 31.3
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (10)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (10).json",
+      "ballPath": [
+        {
+          "x": 54.1,
+          "y": 35
+        },
+        {
+          "x": 53.4,
+          "y": 28.8
+        },
+        {
+          "x": 58,
+          "y": 35.6
+        },
+        {
+          "x": 66,
+          "y": 25.1
+        },
+        {
+          "x": 77.3,
+          "y": 55.9
+        },
+        {
+          "x": 88.9,
+          "y": 48.7
+        },
+        {
+          "x": 90.2,
+          "y": 30.6
+        },
+        {
+          "x": 98.7,
+          "y": 31.1
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 31.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (100)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (100).json",
+      "ballPath": [
+        {
+          "x": 89.2,
+          "y": 25.1
+        },
+        {
+          "x": 89.9,
+          "y": 34.1
+        },
+        {
+          "x": 91.7,
+          "y": 28.8
+        },
+        {
+          "x": 98.8,
+          "y": 29.1
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 29.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (11)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (11).json",
+      "ballPath": [
+        {
+          "x": 70.7,
+          "y": 21.8
+        },
+        {
+          "x": 65.3,
+          "y": 22.9
+        },
+        {
+          "x": 80.9,
+          "y": 9.6
+        },
+        {
+          "x": 81.1,
+          "y": 29.1
+        },
+        {
+          "x": 99,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 32
+      }
+    },
+    {
+      "id": "right-assist-goalData (12)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (12).json",
+      "ballPath": [
+        {
+          "x": 91,
+          "y": 47.5
+        },
+        {
+          "x": 83.1,
+          "y": 43.8
+        },
+        {
+          "x": 91.2,
+          "y": 43.4
+        },
+        {
+          "x": 85.2,
+          "y": 31.8
+        },
+        {
+          "x": 98.7,
+          "y": 28.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 28.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (13)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (13).json",
+      "ballPath": [
+        {
+          "x": 85.7,
+          "y": 36.5
+        },
+        {
+          "x": 88.1,
+          "y": 29
+        },
+        {
+          "x": 98.8,
+          "y": 29
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 29
+      }
+    },
+    {
+      "id": "right-assist-goalData (14)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (14).json",
+      "ballPath": [
+        {
+          "x": 87.7,
+          "y": 25.5
+        },
+        {
+          "x": 87,
+          "y": 30.8
+        },
+        {
+          "x": 98.5,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (15)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (15).json",
+      "ballPath": [
+        {
+          "x": 94.8,
+          "y": 21.5
+        },
+        {
+          "x": 90.5,
+          "y": 32.6
+        },
+        {
+          "x": 98.7,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData (16)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (16).json",
+      "ballPath": [
+        {
+          "x": 94.7,
+          "y": 37.1
+        },
+        {
+          "x": 91,
+          "y": 25.7
+        },
+        {
+          "x": 98.7,
+          "y": 28.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 28.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (17)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (17).json",
+      "ballPath": [
+        {
+          "x": 94.7,
+          "y": 37.1
+        },
+        {
+          "x": 91,
+          "y": 25.7
+        },
+        {
+          "x": 98.7,
+          "y": 28.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 28.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (18)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (18).json",
+      "ballPath": [
+        {
+          "x": 90,
+          "y": 26.4
+        },
+        {
+          "x": 87.1,
+          "y": 31
+        },
+        {
+          "x": 93.1,
+          "y": 37.3
+        },
+        {
+          "x": 94,
+          "y": 27.4
+        },
+        {
+          "x": 98.8,
+          "y": 28.6
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (19)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (19).json",
+      "ballPath": [
+        {
+          "x": 89.1,
+          "y": 24.4
+        },
+        {
+          "x": 82.6,
+          "y": 31.3
+        },
+        {
+          "x": 98.9,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (2)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (2).json",
+      "ballPath": [
+        {
+          "x": 64.4,
+          "y": 48.8
+        },
+        {
+          "x": 67.9,
+          "y": 33.1
+        },
+        {
+          "x": 81.5,
+          "y": 28.1
+        },
+        {
+          "x": 98.6,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (20)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (20).json",
+      "ballPath": [
+        {
+          "x": 93.9,
+          "y": 38
+        },
+        {
+          "x": 87.5,
+          "y": 36.8
+        },
+        {
+          "x": 90,
+          "y": 31.1
+        },
+        {
+          "x": 98.6,
+          "y": 32.1
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (21)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (21).json",
+      "ballPath": [
+        {
+          "x": 90.1,
+          "y": 53.7
+        },
+        {
+          "x": 83,
+          "y": 55.1
+        },
+        {
+          "x": 81.2,
+          "y": 36.1
+        },
+        {
+          "x": 98.9,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (22)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (22).json",
+      "ballPath": [
+        {
+          "x": 88.2,
+          "y": 6.4
+        },
+        {
+          "x": 77.8,
+          "y": 11.9
+        },
+        {
+          "x": 80.7,
+          "y": 29.2
+        },
+        {
+          "x": 99,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData (23)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (23).json",
+      "ballPath": [
+        {
+          "x": 90.8,
+          "y": 13.2
+        },
+        {
+          "x": 85.4,
+          "y": 21.2
+        },
+        {
+          "x": 81.3,
+          "y": 30.6
+        },
+        {
+          "x": 91.1,
+          "y": 36.6
+        },
+        {
+          "x": 98.4,
+          "y": 29.6
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 29.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (24)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (24).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 57
+        },
+        {
+          "x": 90.1,
+          "y": 55.5
+        },
+        {
+          "x": 88.4,
+          "y": 35.9
+        },
+        {
+          "x": 94,
+          "y": 27.1
+        },
+        {
+          "x": 98.7,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (25)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (25).json",
+      "ballPath": [
+        {
+          "x": 97,
+          "y": 2.6
+        },
+        {
+          "x": 88.5,
+          "y": 4.1
+        },
+        {
+          "x": 88.3,
+          "y": 32.5
+        },
+        {
+          "x": 93.1,
+          "y": 25.9
+        },
+        {
+          "x": 99,
+          "y": 30.2
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 30.2
+      }
+    },
+    {
+      "id": "right-assist-goalData (26)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (26).json",
+      "ballPath": [
+        {
+          "x": 97.2,
+          "y": 16.2
+        },
+        {
+          "x": 95.2,
+          "y": 25.8
+        },
+        {
+          "x": 98.7,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (27)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (27).json",
+      "ballPath": [
+        {
+          "x": 93.8,
+          "y": 48.1
+        },
+        {
+          "x": 86,
+          "y": 47.1
+        },
+        {
+          "x": 93,
+          "y": 30.9
+        },
+        {
+          "x": 98.9,
+          "y": 27.9
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (28)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (28).json",
+      "ballPath": [
+        {
+          "x": 8.1,
+          "y": 27.8
+        },
+        {
+          "x": 32.2,
+          "y": 19.3
+        },
+        {
+          "x": 56.4,
+          "y": 19
+        },
+        {
+          "x": 48,
+          "y": 29
+        },
+        {
+          "x": 59.6,
+          "y": 24.9
+        },
+        {
+          "x": 66.9,
+          "y": 5
+        },
+        {
+          "x": 73.4,
+          "y": 23.3
+        },
+        {
+          "x": 84.2,
+          "y": 33.4
+        },
+        {
+          "x": 98.5,
+          "y": 28.1
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 28.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (29)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (29).json",
+      "ballPath": [
+        {
+          "x": 40,
+          "y": 32.1
+        },
+        {
+          "x": 67.7,
+          "y": 43.9
+        },
+        {
+          "x": 92.4,
+          "y": 52.4
+        },
+        {
+          "x": 93,
+          "y": 34.4
+        },
+        {
+          "x": 89.3,
+          "y": 29.2
+        },
+        {
+          "x": 98.7,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (3)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (3).json",
+      "ballPath": [
+        {
+          "x": 88.7,
+          "y": 21.7
+        },
+        {
+          "x": 93.3,
+          "y": 25.6
+        },
+        {
+          "x": 99.2,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 99.2,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (30)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (30).json",
+      "ballPath": [
+        {
+          "x": 36.2,
+          "y": 16.1
+        },
+        {
+          "x": 72.3,
+          "y": 23.2
+        },
+        {
+          "x": 66.1,
+          "y": 34.1
+        },
+        {
+          "x": 71.7,
+          "y": 35.6
+        },
+        {
+          "x": 74.8,
+          "y": 30.6
+        },
+        {
+          "x": 90.4,
+          "y": 24.6
+        },
+        {
+          "x": 98.7,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (31)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (31).json",
+      "ballPath": [
+        {
+          "x": 97.4,
+          "y": 3
+        },
+        {
+          "x": 87.1,
+          "y": 38
+        },
+        {
+          "x": 93.4,
+          "y": 26.7
+        },
+        {
+          "x": 98.7,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (32)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (32).json",
+      "ballPath": [
+        {
+          "x": 97.7,
+          "y": 3
+        },
+        {
+          "x": 90.9,
+          "y": 31.3
+        },
+        {
+          "x": 86.8,
+          "y": 27.3
+        },
+        {
+          "x": 98.8,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "right-assist-goalData (33)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (33).json",
+      "ballPath": [
+        {
+          "x": 58.3,
+          "y": 21.1
+        },
+        {
+          "x": 72.1,
+          "y": 40.1
+        },
+        {
+          "x": 76.5,
+          "y": 44.2
+        },
+        {
+          "x": 73.3,
+          "y": 36.9
+        },
+        {
+          "x": 78.3,
+          "y": 28.1
+        },
+        {
+          "x": 93,
+          "y": 32.8
+        },
+        {
+          "x": 98.4,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (34)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (34).json",
+      "ballPath": [
+        {
+          "x": 39.7,
+          "y": 9.6
+        },
+        {
+          "x": 62.7,
+          "y": 11
+        },
+        {
+          "x": 79.9,
+          "y": 6.5
+        },
+        {
+          "x": 79.8,
+          "y": 18.3
+        },
+        {
+          "x": 88.6,
+          "y": 8.4
+        },
+        {
+          "x": 92,
+          "y": 24.3
+        },
+        {
+          "x": 90.6,
+          "y": 34.8
+        },
+        {
+          "x": 98.8,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData (35)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (35).json",
+      "ballPath": [
+        {
+          "x": 70.8,
+          "y": 55.9
+        },
+        {
+          "x": 59.5,
+          "y": 41.5
+        },
+        {
+          "x": 72.2,
+          "y": 27.9
+        },
+        {
+          "x": 85.3,
+          "y": 40
+        },
+        {
+          "x": 88.3,
+          "y": 29.4
+        },
+        {
+          "x": 99.1,
+          "y": 26.5
+        }
+      ],
+      "goal": {
+        "x": 99.1,
+        "y": 26.5
+      }
+    },
+    {
+      "id": "right-assist-goalData (36)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (36).json",
+      "ballPath": [
+        {
+          "x": 69.9,
+          "y": 35
+        },
+        {
+          "x": 61.5,
+          "y": 49.7
+        },
+        {
+          "x": 73.3,
+          "y": 49.3
+        },
+        {
+          "x": 90.1,
+          "y": 49.2
+        },
+        {
+          "x": 91.9,
+          "y": 39.2
+        },
+        {
+          "x": 88.7,
+          "y": 29.5
+        },
+        {
+          "x": 98.3,
+          "y": 31.6
+        }
+      ],
+      "goal": {
+        "x": 98.3,
+        "y": 31.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (37)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (37).json",
+      "ballPath": [
+        {
+          "x": 94.5,
+          "y": 28
+        },
+        {
+          "x": 92.7,
+          "y": 31.1
+        },
+        {
+          "x": 98.5,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (38)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (38).json",
+      "ballPath": [
+        {
+          "x": 37.3,
+          "y": 7.3
+        },
+        {
+          "x": 23,
+          "y": 18.4
+        },
+        {
+          "x": 46.7,
+          "y": 29.9
+        },
+        {
+          "x": 65,
+          "y": 18.4
+        },
+        {
+          "x": 92.4,
+          "y": 24.9
+        },
+        {
+          "x": 98.9,
+          "y": 27.6
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (39)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (39).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 2.6
+        },
+        {
+          "x": 89.2,
+          "y": 33.8
+        },
+        {
+          "x": 98.2,
+          "y": 34
+        },
+        {
+          "x": 93.6,
+          "y": 29.6
+        },
+        {
+          "x": 98.2,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.2,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (4)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (4).json",
+      "ballPath": [
+        {
+          "x": 94,
+          "y": 45.3
+        },
+        {
+          "x": 92.7,
+          "y": 30.2
+        },
+        {
+          "x": 98.8,
+          "y": 28.7
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (40)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (40).json",
+      "ballPath": [
+        {
+          "x": 97.6,
+          "y": 57.2
+        },
+        {
+          "x": 90.2,
+          "y": 38.3
+        },
+        {
+          "x": 97.9,
+          "y": 31
+        },
+        {
+          "x": 93.9,
+          "y": 30.4
+        },
+        {
+          "x": 98.6,
+          "y": 28.6
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (41)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (41).json",
+      "ballPath": [
+        {
+          "x": 56.5,
+          "y": 20.3
+        },
+        {
+          "x": 56.7,
+          "y": 13.7
+        },
+        {
+          "x": 65,
+          "y": 13.3
+        },
+        {
+          "x": 55.8,
+          "y": 25.5
+        },
+        {
+          "x": 81.9,
+          "y": 40.4
+        },
+        {
+          "x": 82.3,
+          "y": 33.8
+        },
+        {
+          "x": 94.3,
+          "y": 37.9
+        },
+        {
+          "x": 93.6,
+          "y": 27.6
+        },
+        {
+          "x": 98.8,
+          "y": 30.7
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 30.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (42)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (42).json",
+      "ballPath": [
+        {
+          "x": 44.8,
+          "y": 34.2
+        },
+        {
+          "x": 49.4,
+          "y": 21.8
+        },
+        {
+          "x": 43.1,
+          "y": 11.9
+        },
+        {
+          "x": 74.7,
+          "y": 11.2
+        },
+        {
+          "x": 80.5,
+          "y": 24.3
+        },
+        {
+          "x": 89,
+          "y": 31.1
+        },
+        {
+          "x": 98.7,
+          "y": 33.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (43)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (43).json",
+      "ballPath": [
+        {
+          "x": 90.4,
+          "y": 34.8
+        },
+        {
+          "x": 85.5,
+          "y": 25.4
+        },
+        {
+          "x": 83,
+          "y": 33.6
+        },
+        {
+          "x": 98.6,
+          "y": 29.9
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 29.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (44)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (44).json",
+      "ballPath": [
+        {
+          "x": 75.2,
+          "y": 58.1
+        },
+        {
+          "x": 96.5,
+          "y": 50.2
+        },
+        {
+          "x": 84.8,
+          "y": 35.7
+        },
+        {
+          "x": 89.2,
+          "y": 28.9
+        },
+        {
+          "x": 98.5,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 32
+      }
+    },
+    {
+      "id": "right-assist-goalData (45)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (45).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 57.3
+        },
+        {
+          "x": 96.1,
+          "y": 33
+        },
+        {
+          "x": 92.9,
+          "y": 31.6
+        },
+        {
+          "x": 98.5,
+          "y": 28.2
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 28.2
+      }
+    },
+    {
+      "id": "right-assist-goalData (46)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (46).json",
+      "ballPath": [
+        {
+          "x": 78.8,
+          "y": 38.1
+        },
+        {
+          "x": 85,
+          "y": 28.6
+        },
+        {
+          "x": 98.7,
+          "y": 29.6
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 29.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (47)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (47).json",
+      "ballPath": [
+        {
+          "x": 78.6,
+          "y": 31
+        },
+        {
+          "x": 88.1,
+          "y": 34.9
+        },
+        {
+          "x": 98.8,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (48)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (48).json",
+      "ballPath": [
+        {
+          "x": 82.4,
+          "y": 28.8
+        },
+        {
+          "x": 94,
+          "y": 26.6
+        },
+        {
+          "x": 98.8,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "right-assist-goalData (49)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (49).json",
+      "ballPath": [
+        {
+          "x": 97.6,
+          "y": 2.8
+        },
+        {
+          "x": 93.8,
+          "y": 2.6
+        },
+        {
+          "x": 87.4,
+          "y": 15.5
+        },
+        {
+          "x": 96.6,
+          "y": 33.5
+        },
+        {
+          "x": 98.7,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (5)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (5).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 2.7
+        },
+        {
+          "x": 96.2,
+          "y": 27.3
+        },
+        {
+          "x": 98.5,
+          "y": 28.4
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 28.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (50)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (50).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 57
+        },
+        {
+          "x": 93.6,
+          "y": 34.6
+        },
+        {
+          "x": 98.6,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (51)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (51).json",
+      "ballPath": [
+        {
+          "x": 83.8,
+          "y": 54.5
+        },
+        {
+          "x": 80.1,
+          "y": 38.5
+        },
+        {
+          "x": 98.7,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (52)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (52).json",
+      "ballPath": [
+        {
+          "x": 77.9,
+          "y": 6.5
+        },
+        {
+          "x": 90.9,
+          "y": 12
+        },
+        {
+          "x": 85.4,
+          "y": 24
+        },
+        {
+          "x": 98.9,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (53)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (53).json",
+      "ballPath": [
+        {
+          "x": 85.5,
+          "y": 7.4
+        },
+        {
+          "x": 90.2,
+          "y": 11.4
+        },
+        {
+          "x": 84.9,
+          "y": 12.9
+        },
+        {
+          "x": 79.1,
+          "y": 16.2
+        },
+        {
+          "x": 83.8,
+          "y": 31.2
+        },
+        {
+          "x": 98.8,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (54)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (54).json",
+      "ballPath": [
+        {
+          "x": 94.3,
+          "y": 53.9
+        },
+        {
+          "x": 83.6,
+          "y": 50.1
+        },
+        {
+          "x": 63.4,
+          "y": 38.1
+        },
+        {
+          "x": 63.8,
+          "y": 30.6
+        },
+        {
+          "x": 79.9,
+          "y": 31.4
+        },
+        {
+          "x": 74.5,
+          "y": 14.7
+        },
+        {
+          "x": 92.1,
+          "y": 12
+        },
+        {
+          "x": 91.6,
+          "y": 32.5
+        },
+        {
+          "x": 86.8,
+          "y": 28.9
+        },
+        {
+          "x": 98.9,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (55)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (55).json",
+      "ballPath": [
+        {
+          "x": 88.2,
+          "y": 43.4
+        },
+        {
+          "x": 86.3,
+          "y": 38.3
+        },
+        {
+          "x": 98.6,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (56)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (56).json",
+      "ballPath": [
+        {
+          "x": 86.3,
+          "y": 31.4
+        },
+        {
+          "x": 84.1,
+          "y": 29.5
+        },
+        {
+          "x": 98.5,
+          "y": 30.3
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 30.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (57)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (57).json",
+      "ballPath": [
+        {
+          "x": 14.2,
+          "y": 25.1
+        },
+        {
+          "x": 20.5,
+          "y": 22.6
+        },
+        {
+          "x": 28.9,
+          "y": 22.3
+        },
+        {
+          "x": 33.4,
+          "y": 27.4
+        },
+        {
+          "x": 44.6,
+          "y": 22.9
+        },
+        {
+          "x": 65.8,
+          "y": 21.5
+        },
+        {
+          "x": 80.7,
+          "y": 27
+        },
+        {
+          "x": 87.4,
+          "y": 33
+        },
+        {
+          "x": 88.8,
+          "y": 29.8
+        },
+        {
+          "x": 98.8,
+          "y": 28.4
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (58)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (58).json",
+      "ballPath": [
+        {
+          "x": 31.5,
+          "y": 38
+        },
+        {
+          "x": 27.3,
+          "y": 18.6
+        },
+        {
+          "x": 37.2,
+          "y": 26.1
+        },
+        {
+          "x": 40,
+          "y": 35.7
+        },
+        {
+          "x": 44.7,
+          "y": 34.4
+        },
+        {
+          "x": 57.9,
+          "y": 23.7
+        },
+        {
+          "x": 71.4,
+          "y": 3.5
+        },
+        {
+          "x": 84.2,
+          "y": 13.4
+        },
+        {
+          "x": 88,
+          "y": 33.9
+        },
+        {
+          "x": 99,
+          "y": 29.6
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 29.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (59)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (59).json",
+      "ballPath": [
+        {
+          "x": 25.3,
+          "y": 48.9
+        },
+        {
+          "x": 44,
+          "y": 52.4
+        },
+        {
+          "x": 53.8,
+          "y": 25.4
+        },
+        {
+          "x": 79.9,
+          "y": 54.6
+        },
+        {
+          "x": 86.6,
+          "y": 47.9
+        },
+        {
+          "x": 91.1,
+          "y": 33.6
+        },
+        {
+          "x": 98.9,
+          "y": 28
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 28
+      }
+    },
+    {
+      "id": "right-assist-goalData (6)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (6).json",
+      "ballPath": [
+        {
+          "x": 97.3,
+          "y": 57.2
+        },
+        {
+          "x": 94.6,
+          "y": 35.8
+        },
+        {
+          "x": 98.7,
+          "y": 28.9
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 28.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (60)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (60).json",
+      "ballPath": [
+        {
+          "x": 57.6,
+          "y": 20.3
+        },
+        {
+          "x": 69.9,
+          "y": 35.3
+        },
+        {
+          "x": 74.8,
+          "y": 21.4
+        },
+        {
+          "x": 79.7,
+          "y": 32.7
+        },
+        {
+          "x": 74.6,
+          "y": 28.1
+        },
+        {
+          "x": 85.6,
+          "y": 29.3
+        },
+        {
+          "x": 98.9,
+          "y": 27.1
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (61)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (61).json",
+      "ballPath": [
+        {
+          "x": 42.5,
+          "y": 21
+        },
+        {
+          "x": 39.4,
+          "y": 27.1
+        },
+        {
+          "x": 46.3,
+          "y": 28.9
+        },
+        {
+          "x": 52.5,
+          "y": 39
+        },
+        {
+          "x": 66.8,
+          "y": 46
+        },
+        {
+          "x": 72.2,
+          "y": 38.5
+        },
+        {
+          "x": 80.5,
+          "y": 31.3
+        },
+        {
+          "x": 98.6,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (62)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (62).json",
+      "ballPath": [
+        {
+          "x": 92.2,
+          "y": 24.2
+        },
+        {
+          "x": 90.7,
+          "y": 30.4
+        },
+        {
+          "x": 98.6,
+          "y": 30.1
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 30.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (63)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (63).json",
+      "ballPath": [
+        {
+          "x": 80.2,
+          "y": 39.8
+        },
+        {
+          "x": 82.2,
+          "y": 30.3
+        },
+        {
+          "x": 88.3,
+          "y": 35.3
+        },
+        {
+          "x": 88,
+          "y": 28.9
+        },
+        {
+          "x": 98.8,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (64)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (64).json",
+      "ballPath": [
+        {
+          "x": 51.5,
+          "y": 32.3
+        },
+        {
+          "x": 42.4,
+          "y": 23.1
+        },
+        {
+          "x": 38.5,
+          "y": 11.7
+        },
+        {
+          "x": 57.8,
+          "y": 17.8
+        },
+        {
+          "x": 65.6,
+          "y": 41.5
+        },
+        {
+          "x": 68.5,
+          "y": 39.4
+        },
+        {
+          "x": 72.2,
+          "y": 41.7
+        },
+        {
+          "x": 80.1,
+          "y": 29.8
+        },
+        {
+          "x": 98.7,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (65)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (65).json",
+      "ballPath": [
+        {
+          "x": 58.3,
+          "y": 24.2
+        },
+        {
+          "x": 61.4,
+          "y": 26.2
+        },
+        {
+          "x": 58.6,
+          "y": 26.5
+        },
+        {
+          "x": 65.5,
+          "y": 32.6
+        },
+        {
+          "x": 59.3,
+          "y": 49
+        },
+        {
+          "x": 73.8,
+          "y": 43.8
+        },
+        {
+          "x": 80.7,
+          "y": 34
+        },
+        {
+          "x": 90.9,
+          "y": 25.8
+        },
+        {
+          "x": 98.8,
+          "y": 26.6
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (66)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (66).json",
+      "ballPath": [
+        {
+          "x": 58.3,
+          "y": 24.2
+        },
+        {
+          "x": 61.4,
+          "y": 26.2
+        },
+        {
+          "x": 58.6,
+          "y": 26.5
+        },
+        {
+          "x": 65.5,
+          "y": 32.6
+        },
+        {
+          "x": 59.3,
+          "y": 49
+        },
+        {
+          "x": 73.8,
+          "y": 43.8
+        },
+        {
+          "x": 80.7,
+          "y": 34
+        },
+        {
+          "x": 90.9,
+          "y": 25.8
+        },
+        {
+          "x": 98.8,
+          "y": 26.6
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (67)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (67).json",
+      "ballPath": [
+        {
+          "x": 64.6,
+          "y": 23.5
+        },
+        {
+          "x": 68.5,
+          "y": 34.9
+        },
+        {
+          "x": 68.5,
+          "y": 34.9
+        },
+        {
+          "x": 71.5,
+          "y": 27.6
+        },
+        {
+          "x": 73.5,
+          "y": 32
+        },
+        {
+          "x": 76.6,
+          "y": 36
+        },
+        {
+          "x": 90.5,
+          "y": 31.4
+        },
+        {
+          "x": 94.9,
+          "y": 26.6
+        },
+        {
+          "x": 98.9,
+          "y": 26.6
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (68)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (68).json",
+      "ballPath": [
+        {
+          "x": 94.3,
+          "y": 13.2
+        },
+        {
+          "x": 87,
+          "y": 15.5
+        },
+        {
+          "x": 91,
+          "y": 22.8
+        },
+        {
+          "x": 93.1,
+          "y": 29.9
+        },
+        {
+          "x": 98.7,
+          "y": 30.7
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 30.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (69)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (69).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 57.4
+        },
+        {
+          "x": 96.5,
+          "y": 48.5
+        },
+        {
+          "x": 91,
+          "y": 55.2
+        },
+        {
+          "x": 86.5,
+          "y": 40.6
+        },
+        {
+          "x": 93.4,
+          "y": 26
+        },
+        {
+          "x": 98.9,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (7)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (7).json",
+      "ballPath": [
+        {
+          "x": 97.1,
+          "y": 57.3
+        },
+        {
+          "x": 82.5,
+          "y": 54.1
+        },
+        {
+          "x": 78.1,
+          "y": 37.5
+        },
+        {
+          "x": 89.2,
+          "y": 25.6
+        },
+        {
+          "x": 98.7,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (70)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (70).json",
+      "ballPath": [
+        {
+          "x": 97.5,
+          "y": 2.4
+        },
+        {
+          "x": 89.3,
+          "y": 9.8
+        },
+        {
+          "x": 83.7,
+          "y": 5.6
+        },
+        {
+          "x": 80.7,
+          "y": 22.2
+        },
+        {
+          "x": 95.7,
+          "y": 35.4
+        },
+        {
+          "x": 95.6,
+          "y": 32.3
+        },
+        {
+          "x": 98.2,
+          "y": 30.4
+        }
+      ],
+      "goal": {
+        "x": 98.2,
+        "y": 30.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (71)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (71).json",
+      "ballPath": [
+        {
+          "x": 14.2,
+          "y": 35.5
+        },
+        {
+          "x": 75.9,
+          "y": 47.1
+        },
+        {
+          "x": 83.4,
+          "y": 34.6
+        },
+        {
+          "x": 98.7,
+          "y": 27.9
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (72)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (72).json",
+      "ballPath": [
+        {
+          "x": 29.7,
+          "y": 17.9
+        },
+        {
+          "x": 45.4,
+          "y": 9
+        },
+        {
+          "x": 30.4,
+          "y": 29.5
+        },
+        {
+          "x": 37.6,
+          "y": 43.9
+        },
+        {
+          "x": 54.4,
+          "y": 31.1
+        },
+        {
+          "x": 56.6,
+          "y": 18.1
+        },
+        {
+          "x": 79,
+          "y": 9.6
+        },
+        {
+          "x": 76.9,
+          "y": 27.4
+        },
+        {
+          "x": 93.7,
+          "y": 37
+        },
+        {
+          "x": 98.5,
+          "y": 33
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 33
+      }
+    },
+    {
+      "id": "right-assist-goalData (73)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (73).json",
+      "ballPath": [
+        {
+          "x": 21.5,
+          "y": 47.7
+        },
+        {
+          "x": 29.1,
+          "y": 53.5
+        },
+        {
+          "x": 10.6,
+          "y": 31.6
+        },
+        {
+          "x": 31.7,
+          "y": 24
+        },
+        {
+          "x": 49.5,
+          "y": 13.2
+        },
+        {
+          "x": 64.6,
+          "y": 3.9
+        },
+        {
+          "x": 71.8,
+          "y": 11.4
+        },
+        {
+          "x": 82.2,
+          "y": 25.2
+        },
+        {
+          "x": 98.7,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (74)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (74).json",
+      "ballPath": [
+        {
+          "x": 24.4,
+          "y": 40.3
+        },
+        {
+          "x": 30.4,
+          "y": 30.2
+        },
+        {
+          "x": 14.3,
+          "y": 29.7
+        },
+        {
+          "x": 75.4,
+          "y": 6.8
+        },
+        {
+          "x": 95.7,
+          "y": 15.4
+        },
+        {
+          "x": 95.5,
+          "y": 26.9
+        },
+        {
+          "x": 98.4,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (75)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (75).json",
+      "ballPath": [
+        {
+          "x": 18.4,
+          "y": 39.3
+        },
+        {
+          "x": 41.3,
+          "y": 43.8
+        },
+        {
+          "x": 55.1,
+          "y": 49.8
+        },
+        {
+          "x": 57.7,
+          "y": 42.9
+        },
+        {
+          "x": 42.9,
+          "y": 28
+        },
+        {
+          "x": 31.6,
+          "y": 24.7
+        },
+        {
+          "x": 53.2,
+          "y": 16.9
+        },
+        {
+          "x": 62,
+          "y": 27.2
+        },
+        {
+          "x": 74.2,
+          "y": 36
+        },
+        {
+          "x": 69.8,
+          "y": 28
+        },
+        {
+          "x": 83.5,
+          "y": 19.3
+        },
+        {
+          "x": 98.6,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (76)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (76).json",
+      "ballPath": [
+        {
+          "x": 89.5,
+          "y": 39.1
+        },
+        {
+          "x": 85.4,
+          "y": 28
+        },
+        {
+          "x": 89.6,
+          "y": 24.8
+        },
+        {
+          "x": 98.4,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (77)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (77).json",
+      "ballPath": [
+        {
+          "x": 92,
+          "y": 20.7
+        },
+        {
+          "x": 88.2,
+          "y": 27
+        },
+        {
+          "x": 89.5,
+          "y": 34.1
+        },
+        {
+          "x": 98.8,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (78)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (78).json",
+      "ballPath": [
+        {
+          "x": 84.5,
+          "y": 32.7
+        },
+        {
+          "x": 89.8,
+          "y": 27.8
+        },
+        {
+          "x": 89.8,
+          "y": 32.2
+        },
+        {
+          "x": 99,
+          "y": 31.7
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (79)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (79).json",
+      "ballPath": [
+        {
+          "x": 97.4,
+          "y": 57.1
+        },
+        {
+          "x": 97.5,
+          "y": 33.7
+        },
+        {
+          "x": 97.1,
+          "y": 26.7
+        },
+        {
+          "x": 98.5,
+          "y": 26.7
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 26.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (8)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (8).json",
+      "ballPath": [
+        {
+          "x": 93.6,
+          "y": 14
+        },
+        {
+          "x": 95.1,
+          "y": 26.3
+        },
+        {
+          "x": 99.1,
+          "y": 28.3
+        }
+      ],
+      "goal": {
+        "x": 99.1,
+        "y": 28.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (80)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (80).json",
+      "ballPath": [
+        {
+          "x": 97.6,
+          "y": 2.3
+        },
+        {
+          "x": 95.9,
+          "y": 12.8
+        },
+        {
+          "x": 82.7,
+          "y": 30.1
+        },
+        {
+          "x": 98.9,
+          "y": 30
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 30
+      }
+    },
+    {
+      "id": "right-assist-goalData (81)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (81).json",
+      "ballPath": [
+        {
+          "x": 79.6,
+          "y": 22.9
+        },
+        {
+          "x": 79.5,
+          "y": 24.1
+        },
+        {
+          "x": 93.4,
+          "y": 38
+        },
+        {
+          "x": 92.6,
+          "y": 29.9
+        },
+        {
+          "x": 98.8,
+          "y": 32.5
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "right-assist-goalData (82)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (82).json",
+      "ballPath": [
+        {
+          "x": 79.4,
+          "y": 38.8
+        },
+        {
+          "x": 79.5,
+          "y": 36.6
+        },
+        {
+          "x": 82.2,
+          "y": 29.8
+        },
+        {
+          "x": 91.7,
+          "y": 26
+        },
+        {
+          "x": 98.6,
+          "y": 27.7
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 27.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (83)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (83).json",
+      "ballPath": [
+        {
+          "x": 83.2,
+          "y": 46
+        },
+        {
+          "x": 90.3,
+          "y": 42.1
+        },
+        {
+          "x": 84.6,
+          "y": 32.5
+        },
+        {
+          "x": 98.6,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (84)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (84).json",
+      "ballPath": [
+        {
+          "x": 53.6,
+          "y": 44.3
+        },
+        {
+          "x": 60.2,
+          "y": 53.5
+        },
+        {
+          "x": 72,
+          "y": 46.7
+        },
+        {
+          "x": 77.4,
+          "y": 55.8
+        },
+        {
+          "x": 83.1,
+          "y": 47.9
+        },
+        {
+          "x": 81.5,
+          "y": 45.9
+        },
+        {
+          "x": 84,
+          "y": 31.4
+        },
+        {
+          "x": 98.7,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (85)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (85).json",
+      "ballPath": [
+        {
+          "x": 79.4,
+          "y": 5.5
+        },
+        {
+          "x": 74.2,
+          "y": 7.5
+        },
+        {
+          "x": 66.1,
+          "y": 4.3
+        },
+        {
+          "x": 68.7,
+          "y": 17.3
+        },
+        {
+          "x": 74.1,
+          "y": 28.4
+        },
+        {
+          "x": 83.6,
+          "y": 35.6
+        },
+        {
+          "x": 98.7,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (86)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (86).json",
+      "ballPath": [
+        {
+          "x": 97,
+          "y": 56.8
+        },
+        {
+          "x": 88.2,
+          "y": 33.5
+        },
+        {
+          "x": 98.9,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (87)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (87).json",
+      "ballPath": [
+        {
+          "x": 97.8,
+          "y": 56.9
+        },
+        {
+          "x": 94.1,
+          "y": 33.6
+        },
+        {
+          "x": 98.5,
+          "y": 29.7
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (88)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (88).json",
+      "ballPath": [
+        {
+          "x": 97.1,
+          "y": 2.7
+        },
+        {
+          "x": 93,
+          "y": 22.4
+        },
+        {
+          "x": 91.2,
+          "y": 31.6
+        },
+        {
+          "x": 99.1,
+          "y": 33.4
+        }
+      ],
+      "goal": {
+        "x": 99.1,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "right-assist-goalData (89)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (89).json",
+      "ballPath": [
+        {
+          "x": 58.2,
+          "y": 21.1
+        },
+        {
+          "x": 58.3,
+          "y": 33.8
+        },
+        {
+          "x": 50,
+          "y": 26.2
+        },
+        {
+          "x": 70.1,
+          "y": 26.5
+        },
+        {
+          "x": 81.1,
+          "y": 21.2
+        },
+        {
+          "x": 89.8,
+          "y": 30
+        },
+        {
+          "x": 98.7,
+          "y": 31.7
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (9)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (9).json",
+      "ballPath": [
+        {
+          "x": 43.6,
+          "y": 11.1
+        },
+        {
+          "x": 59,
+          "y": 17.3
+        },
+        {
+          "x": 89,
+          "y": 12.7
+        },
+        {
+          "x": 90.8,
+          "y": 26.6
+        },
+        {
+          "x": 99,
+          "y": 32.1
+        }
+      ],
+      "goal": {
+        "x": 99,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "right-assist-goalData (90)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (90).json",
+      "ballPath": [
+        {
+          "x": 63.1,
+          "y": 47.3
+        },
+        {
+          "x": 58.7,
+          "y": 37.2
+        },
+        {
+          "x": 68.7,
+          "y": 39.6
+        },
+        {
+          "x": 92.9,
+          "y": 50.6
+        },
+        {
+          "x": 91.5,
+          "y": 26.9
+        },
+        {
+          "x": 98.7,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-assist-goalData (91)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (91).json",
+      "ballPath": [
+        {
+          "x": 88.7,
+          "y": 53.9
+        },
+        {
+          "x": 64.2,
+          "y": 54.4
+        },
+        {
+          "x": 77.2,
+          "y": 46.3
+        },
+        {
+          "x": 88.4,
+          "y": 49.7
+        },
+        {
+          "x": 88.9,
+          "y": 37.6
+        },
+        {
+          "x": 98.6,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (92)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (92).json",
+      "ballPath": [
+        {
+          "x": 67.7,
+          "y": 6
+        },
+        {
+          "x": 83.7,
+          "y": 8.8
+        },
+        {
+          "x": 83.7,
+          "y": 19.7
+        },
+        {
+          "x": 66.1,
+          "y": 23.1
+        },
+        {
+          "x": 73.5,
+          "y": 30.8
+        },
+        {
+          "x": 88.5,
+          "y": 29.6
+        },
+        {
+          "x": 98.9,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (93)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (93).json",
+      "ballPath": [
+        {
+          "x": 68,
+          "y": 29
+        },
+        {
+          "x": 68,
+          "y": 24.8
+        },
+        {
+          "x": 74,
+          "y": 25.9
+        },
+        {
+          "x": 74.1,
+          "y": 27.7
+        },
+        {
+          "x": 81.1,
+          "y": 30.9
+        },
+        {
+          "x": 99.1,
+          "y": 32.7
+        }
+      ],
+      "goal": {
+        "x": 99.1,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "right-assist-goalData (94)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (94).json",
+      "ballPath": [
+        {
+          "x": 87.3,
+          "y": 42.2
+        },
+        {
+          "x": 81.9,
+          "y": 37.2
+        },
+        {
+          "x": 86.5,
+          "y": 32.8
+        },
+        {
+          "x": 89.5,
+          "y": 27.6
+        },
+        {
+          "x": 98.8,
+          "y": 28.6
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "right-assist-goalData (95)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (95).json",
+      "ballPath": [
+        {
+          "x": 35.3,
+          "y": 2
+        },
+        {
+          "x": 22.9,
+          "y": 15
+        },
+        {
+          "x": 40.5,
+          "y": 18.4
+        },
+        {
+          "x": 49.9,
+          "y": 27.4
+        },
+        {
+          "x": 59.7,
+          "y": 41
+        },
+        {
+          "x": 82.5,
+          "y": 53.5
+        },
+        {
+          "x": 89.3,
+          "y": 14.1
+        },
+        {
+          "x": 90.3,
+          "y": 28.7
+        },
+        {
+          "x": 98.5,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-assist-goalData (96)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (96).json",
+      "ballPath": [
+        {
+          "x": 28.4,
+          "y": 56.7
+        },
+        {
+          "x": 23.9,
+          "y": 54.8
+        },
+        {
+          "x": 29.5,
+          "y": 50
+        },
+        {
+          "x": 41.3,
+          "y": 42.9
+        },
+        {
+          "x": 41.6,
+          "y": 52.5
+        },
+        {
+          "x": 49.1,
+          "y": 47.5
+        },
+        {
+          "x": 74.4,
+          "y": 56.3
+        },
+        {
+          "x": 75.4,
+          "y": 44.6
+        },
+        {
+          "x": 85.9,
+          "y": 53.9
+        },
+        {
+          "x": 85.3,
+          "y": 37.8
+        },
+        {
+          "x": 95.1,
+          "y": 27
+        },
+        {
+          "x": 98.7,
+          "y": 29.2
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "right-assist-goalData (97)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (97).json",
+      "ballPath": [
+        {
+          "x": 22.4,
+          "y": 30.3
+        },
+        {
+          "x": 40.6,
+          "y": 23.5
+        },
+        {
+          "x": 30.9,
+          "y": 32.5
+        },
+        {
+          "x": 37.7,
+          "y": 47.3
+        },
+        {
+          "x": 51.5,
+          "y": 53.1
+        },
+        {
+          "x": 63.7,
+          "y": 47
+        },
+        {
+          "x": 80.3,
+          "y": 56.6
+        },
+        {
+          "x": 76.5,
+          "y": 37.7
+        },
+        {
+          "x": 66.3,
+          "y": 19.7
+        },
+        {
+          "x": 83.7,
+          "y": 22.4
+        },
+        {
+          "x": 98.6,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-assist-goalData (98)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (98).json",
+      "ballPath": [
+        {
+          "x": 88.1,
+          "y": 24.4
+        },
+        {
+          "x": 88.1,
+          "y": 27.5
+        },
+        {
+          "x": 84.7,
+          "y": 26.5
+        },
+        {
+          "x": 91.6,
+          "y": 35.1
+        },
+        {
+          "x": 98.8,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "right-assist-goalData (99)",
+      "assisted": true,
+      "side": "right",
+      "source": "playgoal-assisted-rightside/goalData (99).json",
+      "ballPath": [
+        {
+          "x": 94.9,
+          "y": 36.6
+        },
+        {
+          "x": 88.7,
+          "y": 35.4
+        },
+        {
+          "x": 89,
+          "y": 32.8
+        },
+        {
+          "x": 98.8,
+          "y": 28.9
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 28.9
+      }
+    },
+    {
+      "id": "right-noassist-goalData",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData.json",
+      "ballPath": [
+        {
+          "x": 87.2,
+          "y": 30.8
+        },
+        {
+          "x": 98.5,
+          "y": 26.9
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 26.9
+      }
+    },
+    {
+      "id": "right-noassist-goalData (1)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (1).json",
+      "ballPath": [
+        {
+          "x": 87.3,
+          "y": 30.2
+        },
+        {
+          "x": 98.7,
+          "y": 30.2
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 30.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (10)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (10).json",
+      "ballPath": [
+        {
+          "x": 88.9,
+          "y": 29.9
+        },
+        {
+          "x": 98.5,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-noassist-goalData (11)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (11).json",
+      "ballPath": [
+        {
+          "x": 95.6,
+          "y": 26.4
+        },
+        {
+          "x": 98.5,
+          "y": 29.4
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 29.4
+      }
+    },
+    {
+      "id": "right-noassist-goalData (12)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (12).json",
+      "ballPath": [
+        {
+          "x": 87.8,
+          "y": 39.9
+        },
+        {
+          "x": 98.8,
+          "y": 26.8
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 26.8
+      }
+    },
+    {
+      "id": "right-noassist-goalData (13)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (13).json",
+      "ballPath": [
+        {
+          "x": 91.6,
+          "y": 20.4
+        },
+        {
+          "x": 98.3,
+          "y": 27.2
+        }
+      ],
+      "goal": {
+        "x": 98.3,
+        "y": 27.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (14)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (14).json",
+      "ballPath": [
+        {
+          "x": 94,
+          "y": 36.7
+        },
+        {
+          "x": 98.9,
+          "y": 32.6
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "right-noassist-goalData (15)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (15).json",
+      "ballPath": [
+        {
+          "x": 87.7,
+          "y": 35
+        },
+        {
+          "x": 99.2,
+          "y": 33.2
+        }
+      ],
+      "goal": {
+        "x": 99.2,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (16)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (16).json",
+      "ballPath": [
+        {
+          "x": 90.5,
+          "y": 26
+        },
+        {
+          "x": 98.8,
+          "y": 29.5
+        }
+      ],
+      "goal": {
+        "x": 98.8,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "right-noassist-goalData (17)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (17).json",
+      "ballPath": [
+        {
+          "x": 96.7,
+          "y": 25.1
+        },
+        {
+          "x": 98.7,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-noassist-goalData (18)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (18).json",
+      "ballPath": [
+        {
+          "x": 96.1,
+          "y": 34.6
+        },
+        {
+          "x": 98.9,
+          "y": 33.1
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 33.1
+      }
+    },
+    {
+      "id": "right-noassist-goalData (19)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (19).json",
+      "ballPath": [
+        {
+          "x": 95.1,
+          "y": 30
+        },
+        {
+          "x": 99.1,
+          "y": 29.9
+        }
+      ],
+      "goal": {
+        "x": 99.1,
+        "y": 29.9
+      }
+    },
+    {
+      "id": "right-noassist-goalData (2)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (2).json",
+      "ballPath": [
+        {
+          "x": 87.2,
+          "y": 30.2
+        },
+        {
+          "x": 98.7,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-noassist-goalData (20)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (20).json",
+      "ballPath": [
+        {
+          "x": 94.4,
+          "y": 30.2
+        },
+        {
+          "x": 98.7,
+          "y": 32.2
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 32.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (21)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (21).json",
+      "ballPath": [
+        {
+          "x": 94.6,
+          "y": 30.8
+        },
+        {
+          "x": 98.4,
+          "y": 27.9
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 27.9
+      }
+    },
+    {
+      "id": "right-noassist-goalData (22)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (22).json",
+      "ballPath": [
+        {
+          "x": 91.1,
+          "y": 34.5
+        },
+        {
+          "x": 98.6,
+          "y": 28.2
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 28.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (23)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (23).json",
+      "ballPath": [
+        {
+          "x": 92.1,
+          "y": 19.9
+        },
+        {
+          "x": 98.5,
+          "y": 29.5
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "right-noassist-goalData (24)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (24).json",
+      "ballPath": [
+        {
+          "x": 95.4,
+          "y": 39.2
+        },
+        {
+          "x": 98.5,
+          "y": 32.2
+        }
+      ],
+      "goal": {
+        "x": 98.5,
+        "y": 32.2
+      }
+    },
+    {
+      "id": "right-noassist-goalData (25)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (25).json",
+      "ballPath": [
+        {
+          "x": 90.9,
+          "y": 43.1
+        },
+        {
+          "x": 98.4,
+          "y": 32.8
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "right-noassist-goalData (3)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (3).json",
+      "ballPath": [
+        {
+          "x": 77.8,
+          "y": 22.8
+        },
+        {
+          "x": 98.4,
+          "y": 27
+        }
+      ],
+      "goal": {
+        "x": 98.4,
+        "y": 27
+      }
+    },
+    {
+      "id": "right-noassist-goalData (4)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (4).json",
+      "ballPath": [
+        {
+          "x": 78,
+          "y": 27.4
+        },
+        {
+          "x": 98.7,
+          "y": 27.4
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "right-noassist-goalData (5)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (5).json",
+      "ballPath": [
+        {
+          "x": 79.4,
+          "y": 33.9
+        },
+        {
+          "x": 98.9,
+          "y": 27.1
+        }
+      ],
+      "goal": {
+        "x": 98.9,
+        "y": 27.1
+      }
+    },
+    {
+      "id": "right-noassist-goalData (6)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (6).json",
+      "ballPath": [
+        {
+          "x": 80.7,
+          "y": 39.3
+        },
+        {
+          "x": 98.7,
+          "y": 27.3
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 27.3
+      }
+    },
+    {
+      "id": "right-noassist-goalData (7)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (7).json",
+      "ballPath": [
+        {
+          "x": 77.1,
+          "y": 35.1
+        },
+        {
+          "x": 98.6,
+          "y": 32.9
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32.9
+      }
+    },
+    {
+      "id": "right-noassist-goalData (8)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (8).json",
+      "ballPath": [
+        {
+          "x": 79.7,
+          "y": 36.2
+        },
+        {
+          "x": 98.7,
+          "y": 29.5
+        }
+      ],
+      "goal": {
+        "x": 98.7,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "right-noassist-goalData (9)",
+      "assisted": false,
+      "side": "right",
+      "source": "playgoal-noassist-rightside/goalData (9).json",
+      "ballPath": [
+        {
+          "x": 93.2,
+          "y": 34
+        },
+        {
+          "x": 98.6,
+          "y": 32
+        }
+      ],
+      "goal": {
+        "x": 98.6,
+        "y": 32
+      }
+    }
+  ]
+}

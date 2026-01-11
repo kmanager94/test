@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <title>Goal Highlight Builder</title>
+    <style>
+      :root {
+        --bg: #0c1c0c;
+        --panel: #132313;
+        --accent: #3adb79;
+        --accent-2: #ffb703;
+        --text: #e8f1e8;
+        --muted: #9bb49b;
+        --border: #1f331f;
+        --error: #ff5c5c;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(circle at 20% 20%, #123112, #0c1c0c 50%),
+          radial-gradient(circle at 80% 80%, #0f2b0f, #0c1c0c 55%);
+        color: var(--text);
+        font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      }
+
+      .app {
+        max-width: 1500px;
+        margin: 0 auto;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 24px;
+        letter-spacing: 0.3px;
+      }
+
+      .sub {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .status {
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.04);
+        min-width: 220px;
+        text-align: right;
+        font-size: 13px;
+      }
+
+      .status[data-tone="error"] {
+        border-color: var(--error);
+        color: var(--error);
+      }
+
+      .status[data-tone="muted"] {
+        color: var(--muted);
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        gap: 16px;
+        align-items: start;
+      }
+
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        box-shadow: 0 14px 45px rgba(0, 0, 0, 0.3);
+      }
+
+      .group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      label {
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      input,
+      select,
+      button,
+      textarea {
+        font: inherit;
+      }
+
+      input,
+      select,
+      textarea {
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.04);
+        color: var(--text);
+      }
+
+      textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 8px;
+      }
+
+      .modes {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+
+      .mode {
+        flex: 1;
+        min-width: 80px;
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text);
+        cursor: pointer;
+        transition: border 120ms ease, transform 120ms ease;
+      }
+
+      .mode:hover {
+        transform: translateY(-1px);
+      }
+
+      .mode.active {
+        border-color: var(--accent);
+        box-shadow: 0 8px 20px rgba(58, 219, 121, 0.15);
+      }
+
+      .actions {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      button {
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--text);
+        cursor: pointer;
+        transition: transform 120ms ease, box-shadow 120ms ease, border 120ms ease;
+      }
+
+      button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+      }
+
+      .primary {
+        background: linear-gradient(135deg, var(--accent), #18974b);
+        border-color: #1bc064;
+        color: #0b250f;
+        font-weight: 700;
+      }
+
+      .canvas-area {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .canvas-wrap {
+        position: relative;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        background: #0b1c0b;
+        max-width: 100%;
+        width: 1000px;
+      }
+
+      canvas {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .logo-hotspot {
+        position: absolute;
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        cursor: pointer;
+        top: 30px;
+        background: transparent;
+        color: transparent;
+        border: none;
+        box-shadow: none;
+        opacity: 0;
+      }
+
+      .logo-hotspot.home {
+        left: 30px;
+      }
+
+      .logo-hotspot.away {
+        right: 30px;
+      }
+
+      .hint {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 4px 8px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .library-select {
+        width: 100%;
+        min-height: 160px;
+      }
+
+      @media (max-width: 1000px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        .canvas-wrap {
+          max-width: 100%;
+          overflow-x: auto;
+        }
+
+        canvas {
+          width: 100%;
+          height: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div>
+          <h1>Goal Highlight Builder</h1>
+          <p class="sub">Click the pitch to place the ball path and shot target. Export as JSON or play it.</p>
+        </div>
+        <div class="status" id="status" aria-live="polite">Loading...</div>
+      </div>
+
+      <div class="layout">
+        <aside class="panel">
+          <div class="group row">
+            <div>
+              <label for="homeLogo">Home logo URL (optional)</label>
+              <input id="homeLogo" name="homeLogo" placeholder="https://…" />
+            </div>
+            <div>
+              <label for="awayLogo">Away logo URL (optional)</label>
+              <input id="awayLogo" name="awayLogo" placeholder="https://…" />
+            </div>
+          </div>
+          <span class="badge">Logos/team are for preview/playback only; downloads exclude them.</span>
+
+          <div class="group">
+            <label>Placement mode</label>
+            <div class="modes">
+              <button class="mode active" data-mode="path">Ball path</button>
+            </div>
+            <span class="badge" id="modeHint">Click the pitch to add path points; the goal follows the last point.</span>
+          </div>
+
+          <div class="group">
+            <label for="team">Highlight team</label>
+            <select id="team" name="team">
+              <option value="home">Home</option>
+              <option value="away">Away</option>
+            </select>
+            <span class="badge">Used to pick which logo follows the ball trace.</span>
+          </div>
+
+          <div class="group">
+            <label>Highlight library</label>
+            <div class="row">
+              <select id="sideFilter" name="sideFilter">
+                <option value="any">Any side</option>
+                <option value="left">Left</option>
+                <option value="right">Right</option>
+              </select>
+              <select id="assistFilter" name="assistFilter">
+                <option value="any">Any assist</option>
+                <option value="assisted">Assisted</option>
+                <option value="noassist">No assist</option>
+              </select>
+            </div>
+            <select id="highlightSelect" class="library-select" size="6"></select>
+            <div class="actions">
+              <button id="loadHighlight" class="primary">Load selection</button>
+              <button id="randomHighlight">Random</button>
+              <button id="prevHighlight">Prev</button>
+              <button id="nextHighlight">Next</button>
+            </div>
+            <span class="badge" id="libraryBadge">Loading highlights…</span>
+          </div>
+
+          <div class="group actions">
+            <button id="undo">Undo last point</button>
+            <button id="resetPath">Reset path</button>
+          </div>
+
+          <div class="group actions">
+            <button id="playBtn" class="primary">Play highlight</button>
+            <button id="download">Download JSON</button>
+            <button id="importJson">Import JSON</button>
+          </div>
+
+          <div class="group">
+            <label for="preview">Preview</label>
+            <textarea id="preview" readonly></textarea>
+          </div>
+        </aside>
+
+        <main class="canvas-area">
+          <div class="canvas-wrap">
+            <canvas id="c" width="1000" height="600"></canvas>
+            <div class="logo-hotspot home" id="homeLogoHit" title="Click to set home logo">H</div>
+            <div class="logo-hotspot away" id="awayLogoHit" title="Click to set away logo">A</div>
+            <input type="file" id="homeLogoFile" accept="image/*" hidden />
+            <input type="file" id="awayLogoFile" accept="image/*" hidden />
+            <input type="file" id="importFile" accept="application/json" hidden />
+          </div>
+          <div class="hint" id="hint">Tip: click to add path points; the goal target follows your last point.</div>
+        </main>
+      </div>
+    </div>
+
+    <script type="module">
+      import { drawPitch } from "./drawPitch.js";
+      import { playGoal } from "./playGoal.js";
+
+      const PITCH_WIDTH = 1000;
+      const PITCH_HEIGHT = 600;
+      const canvas = document.getElementById("c");
+      const ctx = canvas.getContext("2d");
+      const LOGO_SIZE = 80;
+      const LOGO_RADIUS = LOGO_SIZE / 2;
+      const HOME_LOGO_POS = { x: 70, y: 70 };
+      const AWAY_LOGO_POS = { x: PITCH_WIDTH - 70, y: 70 };
+      const LOGO_INSET = 6;
+      setupCanvasQuality();
+
+      const homeLogoInput = document.getElementById("homeLogo");
+      const awayLogoInput = document.getElementById("awayLogo");
+      const teamSelect = document.getElementById("team");
+      const homeLogoHit = document.getElementById("homeLogoHit");
+      const awayLogoHit = document.getElementById("awayLogoHit");
+      const homeLogoFile = document.getElementById("homeLogoFile");
+      const awayLogoFile = document.getElementById("awayLogoFile");
+      const modeButtons = Array.from(document.querySelectorAll(".mode"));
+      const modeHint = document.getElementById("modeHint");
+      const statusEl = document.getElementById("status");
+      const previewEl = document.getElementById("preview");
+      const hintEl = document.getElementById("hint");
+      const importBtn = document.getElementById("importJson");
+      const importFile = document.getElementById("importFile");
+      const highlightSelect = document.getElementById("highlightSelect");
+      const sideFilter = document.getElementById("sideFilter");
+      const assistFilter = document.getElementById("assistFilter");
+      const loadHighlightBtn = document.getElementById("loadHighlight");
+      const randomHighlightBtn = document.getElementById("randomHighlight");
+      const nextHighlightBtn = document.getElementById("nextHighlight");
+      const prevHighlightBtn = document.getElementById("prevHighlight");
+      const libraryBadge = document.getElementById("libraryBadge");
+
+      const defaultData = {
+        ballPath: [],
+        goal: { x: 95, y: 30 },
+        team: "home",
+        homeLogo: "",
+        awayLogo: ""
+      };
+
+      let mode = "path";
+      let state = clone(defaultData);
+      let activeLoopId = 0;
+      const logoCache = new Map();
+      let homeLogoDirty = false;
+      let awayLogoDirty = false;
+      let library = [];
+      let filteredLibrary = [];
+      let libraryIndex = 0;
+
+      function setupCanvasQuality() {
+        const dpr = window.devicePixelRatio || 1;
+        canvas.style.width = "100%";
+        canvas.style.height = "auto";
+        canvas.width = PITCH_WIDTH * dpr;
+        canvas.height = PITCH_HEIGHT * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = "high";
+      }
+
+      function clone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function setStatus(msg, tone = "info") {
+        statusEl.textContent = msg;
+        statusEl.dataset.tone = tone;
+      }
+
+      function setMode(nextMode) {
+        mode = nextMode;
+        modeButtons.forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.mode === mode);
+        });
+        modeHint.textContent = "Click to append ball path points. Goal follows the last point.";
+      }
+
+      function coordsFromEvent(evt) {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = PITCH_WIDTH / rect.width;
+        const scaleY = PITCH_HEIGHT / rect.height;
+        const x = Math.min(
+          100,
+          Math.max(0, (((evt.clientX - rect.left) * scaleX) / 10).toFixed(1))
+        );
+        const y = Math.min(
+          60,
+          Math.max(0, (((evt.clientY - rect.top) * scaleY) / 10).toFixed(1))
+        );
+        return { x: Number(x), y: Number(y) };
+      }
+
+      function syncStateFromInputs() {
+        const homeVal = homeLogoInput.value.trim();
+        const awayVal = awayLogoInput.value.trim();
+        state.team = teamSelect.value || "home";
+
+        if (homeLogoDirty || homeVal) {
+          state.homeLogo = homeVal;
+          homeLogoDirty = false;
+        }
+
+        if (awayLogoDirty || awayVal) {
+          state.awayLogo = awayVal;
+          awayLogoDirty = false;
+        }
+        updatePreview();
+      }
+
+      function syncGoalToPath() {
+        if (state.ballPath.length) {
+          const last = state.ballPath[state.ballPath.length - 1];
+          state.goal = { x: last.x, y: last.y };
+        } else {
+          state.goal = { ...defaultData.goal };
+        }
+      }
+
+      function loadData(data) {
+        state = clone({
+          ...defaultData,
+          ...data,
+          homeLogo: data.homeLogo || "",
+          awayLogo: data.awayLogo || "",
+        });
+        homeLogoInput.value = state.homeLogo || "";
+        awayLogoInput.value = state.awayLogo || "";
+        teamSelect.value = state.team || "home";
+        updatePreview();
+        renderEditor();
+      }
+
+      function formatHighlightLabel(item) {
+        const assistLabel = item.assisted ? "assist" : "no assist";
+        return `${item.id} · ${item.side} · ${assistLabel}`;
+      }
+
+      function updateLibraryBadge() {
+        if (!library.length) {
+          libraryBadge.textContent = "Library not available";
+          return;
+        }
+        libraryBadge.textContent = `${filteredLibrary.length} of ${library.length} highlights shown`;
+      }
+
+      function refreshHighlightSelect() {
+        highlightSelect.innerHTML = "";
+        filteredLibrary.forEach((item, idx) => {
+          const option = document.createElement("option");
+          option.value = String(idx);
+          option.textContent = formatHighlightLabel(item);
+          highlightSelect.appendChild(option);
+        });
+        if (filteredLibrary.length) {
+          highlightSelect.value = String(Math.min(libraryIndex, filteredLibrary.length - 1));
+        }
+      }
+
+      function applyLibraryFilters() {
+        filteredLibrary = library.filter((item) => {
+          const sideOk = sideFilter.value === "any" || item.side === sideFilter.value;
+          const assistOk =
+            assistFilter.value === "any" ||
+            (assistFilter.value === "assisted" ? item.assisted : !item.assisted);
+          return sideOk && assistOk;
+        });
+        libraryIndex = 0;
+        refreshHighlightSelect();
+        updateLibraryBadge();
+      }
+
+      async function loadHighlightLibrary() {
+        try {
+          libraryBadge.textContent = "Loading highlights…";
+          const res = await fetch("./goalHighlights.json");
+          if (!res.ok) throw new Error("Load failed");
+          const data = await res.json();
+          library = Array.isArray(data.highlights) ? data.highlights : [];
+          applyLibraryFilters();
+          if (filteredLibrary.length) {
+            highlightSelect.selectedIndex = 0;
+          }
+          libraryBadge.textContent = `${filteredLibrary.length} of ${library.length} highlights ready`;
+        } catch (err) {
+          library = [];
+          filteredLibrary = [];
+          updateLibraryBadge();
+        }
+      }
+
+      function loadHighlightFromLibrary(index) {
+        if (!filteredLibrary.length) {
+          setStatus("No highlights match the filters.", "error");
+          return;
+        }
+        const safeIndex = ((index % filteredLibrary.length) + filteredLibrary.length) % filteredLibrary.length;
+        libraryIndex = safeIndex;
+        const item = filteredLibrary[libraryIndex];
+        highlightSelect.value = String(libraryIndex);
+        const payload = {
+          ...item,
+          team: item.side === "left" ? "home" : "away",
+          homeLogo: "",
+          awayLogo: ""
+        };
+        loadData(payload);
+        setStatus(`Loaded ${formatHighlightLabel(item)}.`);
+      }
+
+      function stepLibrary(delta) {
+        loadHighlightFromLibrary((libraryIndex + delta + filteredLibrary.length) % Math.max(filteredLibrary.length, 1));
+      }
+
+      function loadRandomHighlight() {
+        if (!filteredLibrary.length) {
+          setStatus("No highlights match the filters.", "error");
+          return;
+        }
+        const randomIndex = Math.floor(Math.random() * filteredLibrary.length);
+        loadHighlightFromLibrary(randomIndex);
+      }
+
+      function renderEditor() {
+        ctx.clearRect(0, 0, PITCH_WIDTH, PITCH_HEIGHT);
+        drawPitch(ctx);
+        drawBallPath();
+        drawLogos();
+      }
+
+      function drawBallPath() {
+        if (!state.ballPath.length) return;
+        ctx.strokeStyle = "#0a0a0a";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        state.ballPath.forEach((p, i) => {
+          const x = p.x * 10;
+          const y = p.y * 10;
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+
+        ctx.fillStyle = "#ffffff";
+        state.ballPath.forEach((p, i) => {
+          const x = p.x * 10;
+          const y = p.y * 10;
+          ctx.beginPath();
+          ctx.arc(x, y, 6, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = "#000";
+          ctx.font = "bold 12px Arial";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(String(i + 1), x, y);
+          ctx.fillStyle = "#ffffff";
+        });
+      }
+
+      function updatePreview() {
+        const payload = buildExportData();
+        previewEl.value = JSON.stringify(payload, null, 2);
+      }
+
+      function buildPlaybackData() {
+        return {
+          ballPath: state.ballPath.map((p) => ({ x: Number(p.x), y: Number(p.y) })),
+          goal: { x: Number(state.goal.x), y: Number(state.goal.y) },
+          team: state.team || "home",
+          homeLogo: state.homeLogo || "",
+          awayLogo: state.awayLogo || ""
+        };
+      }
+
+      function buildExportData() {
+        return {
+          ballPath: state.ballPath.map((p) => ({ x: Number(p.x), y: Number(p.y) })),
+          goal: { x: Number(state.goal.x), y: Number(state.goal.y) }
+        };
+      }
+
+      async function bootstrap() {
+        try {
+          const res = await fetch("./goalData.json");
+          if (!res.ok) throw new Error("Load failed");
+          const data = await res.json();
+          loadData(data);
+          setStatus("Loaded goalData.json");
+        } catch (err) {
+          loadData(defaultData);
+          setStatus("Start building a play.", "muted");
+        }
+      }
+
+      canvas.addEventListener("click", (evt) => {
+        activeLoopId++;
+        const { x, y } = coordsFromEvent(evt);
+        syncStateFromInputs();
+
+        state.ballPath.push({ x, y });
+        syncGoalToPath();
+        setStatus("Added path point (" + x + ", " + y + ").");
+
+        updatePreview();
+        renderEditor();
+      });
+
+      modeButtons.forEach((btn) =>
+        btn.addEventListener("click", () => {
+          setMode(btn.dataset.mode);
+        })
+      );
+
+      homeLogoInput.addEventListener("input", () => {
+        homeLogoDirty = true;
+        syncStateFromInputs();
+      });
+      awayLogoInput.addEventListener("input", () => {
+        awayLogoDirty = true;
+        syncStateFromInputs();
+      });
+      teamSelect.addEventListener("change", syncStateFromInputs);
+      sideFilter.addEventListener("change", applyLibraryFilters);
+      assistFilter.addEventListener("change", applyLibraryFilters);
+      highlightSelect.addEventListener("change", () => {
+        libraryIndex = Number(highlightSelect.value) || 0;
+        loadHighlightFromLibrary(libraryIndex);
+      });
+      loadHighlightBtn.addEventListener("click", () => {
+        loadHighlightFromLibrary(Number(highlightSelect.value) || 0);
+      });
+      randomHighlightBtn.addEventListener("click", loadRandomHighlight);
+      nextHighlightBtn.addEventListener("click", () => stepLibrary(1));
+      prevHighlightBtn.addEventListener("click", () => stepLibrary(-1));
+      homeLogoHit.addEventListener("click", () => homeLogoFile.click());
+      awayLogoHit.addEventListener("click", () => awayLogoFile.click());
+      homeLogoFile.addEventListener("change", () => handleLogoFile("home", homeLogoFile.files[0]));
+      awayLogoFile.addEventListener("change", () => handleLogoFile("away", awayLogoFile.files[0]));
+
+      document.getElementById("undo").addEventListener("click", () => {
+        activeLoopId++;
+        if (state.ballPath.length) {
+          state.ballPath.pop();
+          syncGoalToPath();
+          setStatus("Removed last ball path point.", "muted");
+        } else {
+          syncGoalToPath();
+          setStatus("No path points to remove.", "muted");
+        }
+        updatePreview();
+        renderEditor();
+      });
+
+      document.getElementById("resetPath").addEventListener("click", () => {
+        activeLoopId++;
+        state.ballPath = [];
+        syncGoalToPath();
+        setStatus("Ball path cleared.", "muted");
+        updatePreview();
+        renderEditor();
+      });
+
+      document.getElementById("playBtn").addEventListener("click", () => {
+        const payload = buildPlaybackData();
+        if (!payload.ballPath || payload.ballPath.length < 2) {
+          setStatus("Add at least two ball path points to play.", "error");
+          return;
+        }
+        const loopId = ++activeLoopId;
+        setStatus("Looping highlight playback…");
+        const loop = () => {
+          playGoal(ctx, payload, () => {
+            if (loopId !== activeLoopId) return;
+            loop();
+          });
+        };
+        loop();
+      });
+
+      document.getElementById("download").addEventListener("click", () => {
+        const payload = buildExportData();
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "goalData.json";
+        a.click();
+        URL.revokeObjectURL(url);
+        setStatus("goalData.json downloaded (no team/logos included).");
+      });
+
+      importBtn.addEventListener("click", () => importFile.click());
+      importFile.addEventListener("change", () => {
+        const file = importFile.files[0];
+        importFile.value = "";
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const data = JSON.parse(reader.result);
+            activeLoopId++;
+            loadData(data);
+            setStatus("Imported highlight JSON.");
+          } catch (err) {
+            setStatus("Invalid JSON file.", "error");
+          }
+        };
+        reader.onerror = () => setStatus("Failed to read file.", "error");
+        reader.readAsText(file);
+      });
+
+      loadHighlightLibrary();
+      bootstrap().then(() => {
+        setMode("path");
+        hintEl.textContent = "Click to add path points; the goal target follows your last point.";
+      });
+
+      function handleLogoFile(side, file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          if (side === "home") {
+            state.homeLogo = reader.result;
+            homeLogoInput.value = "";
+            setStatus("Home logo updated.");
+          } else {
+            state.awayLogo = reader.result;
+            awayLogoInput.value = "";
+            setStatus("Away logo updated.");
+          }
+          updatePreview();
+          renderEditor();
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function drawLogos() {
+        drawLogo(HOME_LOGO_POS.x, HOME_LOGO_POS.y, "H", state.homeLogo);
+        drawLogo(AWAY_LOGO_POS.x, AWAY_LOGO_POS.y, "A", state.awayLogo);
+      }
+
+      function drawLogo(x, y, label, url) {
+        const size = LOGO_SIZE;
+        const half = LOGO_RADIUS;
+
+        if (url) {
+          const entry = getLogoEntry(url);
+          if (entry.status === "ready") {
+            drawImageContain(ctx, entry.img, x, y, size - LOGO_INSET * 2);
+            return;
+          }
+          // Wait for logo to load; don't draw placeholder over user logo
+          return;
+        }
+
+        ctx.beginPath();
+        ctx.fillStyle = "#202b20";
+        ctx.strokeStyle = "#dfe5df";
+        ctx.lineWidth = 2;
+        ctx.arc(x, y, half, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = "#dfe5df";
+        ctx.font = "bold 18px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(label, x, y);
+      }
+
+      function drawImageContain(context, image, centerX, centerY, boxSize) {
+        const scale = Math.min(boxSize / image.width, boxSize / image.height);
+        const drawW = image.width * scale;
+        const drawH = image.height * scale;
+        context.drawImage(image, centerX - drawW / 2, centerY - drawH / 2, drawW, drawH);
+      }
+
+      function getLogoEntry(url) {
+        let entry = logoCache.get(url);
+        if (!entry) {
+          const img = new Image();
+          entry = { img, status: "loading" };
+          logoCache.set(url, entry);
+          img.crossOrigin = "anonymous";
+          img.onload = () => {
+            entry.status = "ready";
+            renderEditor();
+          };
+          img.onerror = () => {
+            entry.status = "error";
+            renderEditor();
+          };
+          img.src = url;
+        }
+        return entry;
+      }
+    </script>
+  </body>
+</html>

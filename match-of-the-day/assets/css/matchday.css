@@ -1,0 +1,403 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap");
+@import url("./flags-extra.css");
+
+:root {
+  --card-bg: #ffffff;
+  --card-border: #e0e0e0;
+  --text-muted: #555;
+  --panel: #0f172a;
+  --accent: #ff9f1c;
+  --grid-card: 200px;
+  --grid-gap: 20px;
+}
+
+body {
+  margin: 0;
+  padding: 28px;
+  font-family: "Oxanium", "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(circle at 20% 20%, #eef2ff 0, #e8eef9 45%, #e3e9f5 75%, #dce3f2 100%);
+  color: #0b0f1a;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  font-family: "Anton", "Oxanium", sans-serif;
+}
+.note {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.filter-btn {
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid #0f172a;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+.filter-btn.secondary {
+  background: #fff;
+  color: #0f172a;
+}
+.filter-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+}
+.filter-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0f172a;
+}
+.filter-status {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: var(--grid-gap);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+@media (max-width: 900px) {
+  body {
+    overflow-x: auto;
+  }
+  .grid {
+    grid-template-columns: repeat(4, minmax(var(--grid-card), 1fr));
+    width: calc(4 * var(--grid-card) + 3 * var(--grid-gap));
+    min-width: calc(4 * var(--grid-card) + 3 * var(--grid-gap));
+    overflow-x: auto;
+    padding-bottom: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .grid > .match-block {
+    min-width: var(--grid-card);
+  }
+}
+
+.match-block {
+  background: var(--card-bg);
+  border: 1px solid #e3e6ef;
+  border-radius: 18px;
+  padding: 16px 18px;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+.match-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.match-head .meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.competition {
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.3px;
+  font-family: "Anton", "Oxanium", sans-serif;
+}
+
+.time {
+  color: var(--text-muted);
+  font-size: 13px;
+  display: none;
+}
+
+.match {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255, 252, 245, 0.94), rgba(240, 244, 252, 0.92));
+  border: 1px dashed rgba(12, 18, 33, 0.1);
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.match + .match {
+  margin-top: 6px;
+}
+
+.club-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.ko {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+  display: none;
+}
+
+.sim-btn {
+  margin-top: 6px;
+  padding: 8px 16px;
+  border: 1px solid #0f172a;
+  background: #0f172a;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  align-self: flex-start;
+}
+
+.sim-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2);
+}
+
+.flag-round {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: inline-block;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    0 3px 8px rgba(15, 23, 42, 0.25);
+  flex-shrink: 0;
+}
+
+.flag-italy {
+  background: linear-gradient(90deg, #009246 0 33%, #ffffff 33% 66%, #ce2b37 66%);
+}
+
+.flag-spain {
+  background: linear-gradient(#aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75% 100%);
+}
+
+.flag-germany {
+  background: linear-gradient(#000000 0 33%, #dd0000 33% 66%, #ffce00 66% 100%);
+}
+
+.flag-france {
+  background: linear-gradient(90deg, #0055a4 0 33%, #ffffff 33% 66%, #ef4135 66%);
+}
+
+.flag-portugal {
+  background: linear-gradient(90deg, #006600 0 40%, #c0003c 40% 100%);
+}
+
+.flag-netherlands {
+  background: linear-gradient(#ae1c28 0 33%, #ffffff 33% 66%, #21468b 66% 100%);
+}
+
+.flag-brazil {
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='c'><circle cx='32' cy='32' r='32'/></clipPath></defs><g clip-path='url(%23c)'><rect width='64' height='64' fill='%23009b3a'/><polygon points='32,6 58,32 32,58 6,32' fill='%23ffdf00'/><circle cx='32' cy='32' r='14' fill='%23002776'/><path d='M8 27c16-8 32-8 48 0' fill='none' stroke='%23ffffff' stroke-width='3'/><g fill='%23ffffff' transform='translate(32 32)'><circle r='1.2'/><circle r='1' cx='5' cy='-3'/><circle r='1' cx='-5' cy='4'/><circle r='1' cx='7' cy='4'/><circle r='1' cx='-3' cy='-5'/></g><text x='32' y='26.5' font-size='4' font-family='Arial,sans-serif' fill='%2300913a' text-anchor='middle'>ORDEM E PROGRESSO</text></g></svg>") center/cover no-repeat;
+}
+
+.flag-england {
+  background:
+    linear-gradient(90deg, #ffffff 0 37%, #ce1126 37% 63%, #ffffff 63% 100%),
+    linear-gradient(#ffffff 0 45%, #ce1126 45% 55%, #ffffff 55% 100%);
+}
+
+.flag-mexico {
+  background: linear-gradient(90deg, #006341 0 33%, #ffffff 33% 66%, #ce1126 66% 100%);
+}
+
+.flag-croatia {
+  background: linear-gradient(#ff0000 0 33%, #ffffff 33% 66%, #171796 66% 100%);
+}
+
+.flag-usa {
+  background:
+    repeating-linear-gradient(#b22234 0 7.69%, #ffffff 7.69% 15.38%),
+    linear-gradient(90deg, #3c3b6e 0 45%, transparent 45% 100%);
+  background-size: 100% 100%, 100% 100%;
+}
+
+.flag-turkey {
+  background: #e30a17;
+}
+
+.flag-belgium {
+  background: linear-gradient(90deg, #000000 0 33%, #fdda24 33% 66%, #ef3340 66% 100%);
+}
+
+.flag-uruguay {
+  background:
+    repeating-linear-gradient(#ffffff 0 12.5%, #6cc6ff 12.5% 25%),
+    radial-gradient(circle at 20% 30%, #ffca28 0 18%, transparent 19%),
+    linear-gradient(#ffffff 0 100%);
+}
+
+.flag-argentina {
+  background: linear-gradient(#75aadb 0 33%, #ffffff 33% 66%, #75aadb 66% 100%);
+}
+
+.flag-switzerland {
+  background: linear-gradient(#d80027 0 100%);
+}
+
+.flag-colombia {
+  background: linear-gradient(#fcd116 0 50%, #003893 50% 75%, #ce1126 75% 100%);
+}
+
+.flag-ecuador {
+  background: linear-gradient(#fcd116 0 50%, #003893 50% 75%, #ce1126 75% 100%);
+}
+
+.flag-egypt {
+  background: linear-gradient(#ce1126 0 33%, #ffffff 33% 66%, #000000 66% 100%);
+}
+
+.flag-ukraine {
+  background: linear-gradient(#0057b7 0 50%, #ffd700 50% 100%);
+}
+
+.flag-peru {
+  background: linear-gradient(90deg, #d91023 0 33%, #ffffff 33% 66%, #d91023 66% 100%);
+}
+
+.flag-chile {
+  background:
+    linear-gradient(90deg, #0039a6 0 33%, #ffffff 33% 100%),
+    linear-gradient(#d52b1e 0 50%, transparent 50% 100%);
+  background-blend-mode: normal;
+}
+
+.flag-denmark {
+  background:
+    linear-gradient(90deg, #c60c30 0 30%, #ffffff 30% 38%, #c60c30 38% 100%),
+    linear-gradient(#c60c30 0 45%, #ffffff 45% 55%, #c60c30 55% 100%);
+}
+
+.flag-greece {
+  background:
+    repeating-linear-gradient(#0d5eaf 0 10%, #ffffff 10% 20%),
+    linear-gradient(#0d5eaf 0 100%);
+}
+
+.flag-scotland {
+  background:
+    linear-gradient(45deg, transparent 46%, #ffffff 46% 54%, transparent 54%),
+    linear-gradient(-45deg, transparent 46%, #ffffff 46% 54%, transparent 54%),
+    linear-gradient(#0065bd 0 100%);
+}
+
+.flag-japan {
+  background:
+    radial-gradient(circle at 50% 50%, #bc002d 0 32%, transparent 32%),
+    linear-gradient(#ffffff 0 100%);
+}
+
+.flag-serbia {
+  background: linear-gradient(#c6363c 0 33%, #0c4076 33% 66%, #ffffff 66% 100%);
+}
+
+.flag-conmebol {
+  background: radial-gradient(circle at 40% 40%, #f8e3a1 0 45%, transparent 46%), linear-gradient(135deg, #caa34a 0 50%, #f4d77c 50% 100%);
+}
+
+.flag-world {
+  background: linear-gradient(135deg, #2563eb 0 50%, #7c3aed 50% 100%);
+}
+
+.flag-south-africa {
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='c'><circle cx='32' cy='32' r='32'/></clipPath></defs><g clip-path='url(%23c)'><rect width='64' height='64' fill='%23de3831'/><rect y='32' width='64' height='32' fill='%23002395'/><path d='M0 8 L24 32 L0 56 L0 64 L8 64 L36 36 H64 V28 H36 L8 0 H0 Z' fill='%23ffffff'/><path d='M0 14 L22 32 L0 50 L0 64 L10 64 L38 36 H64 V28 H38 L10 0 H0 Z' fill='%23007a4d'/><path d='M0 20 L18 32 L0 44 L0 64 L6 64 L24 46 V18 L6 0 H0 Z' fill='%23007a4d'/><path d='M0 24 L14 32 L0 40 Z' fill='%23000000'/></g></svg>") center/cover no-repeat;
+}
+
+.flag-europe {
+  background:
+    radial-gradient(circle at 25% 30%, #facc15 0 6%, transparent 7%),
+    radial-gradient(circle at 40% 45%, #facc15 0 6%, transparent 7%),
+    radial-gradient(circle at 60% 35%, #facc15 0 6%, transparent 7%),
+    radial-gradient(circle at 75% 50%, #facc15 0 6%, transparent 7%),
+    radial-gradient(circle at 50% 70%, #facc15 0 6%, transparent 7%),
+    linear-gradient(#1d4ed8 0 100%);
+  background-size: 100% 100%;
+}
+
+.flag-romania {
+  background: linear-gradient(90deg, #002b7f 0 33%, #fcd116 33% 66%, #ce1126 66% 100%);
+}
+
+.flag-world {
+  background: linear-gradient(135deg, #2563eb 0 50%, #7c3aed 50% 100%);
+}
+
+.club-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--sub, #e5e7eb);
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.08) 35%, rgba(0, 0, 0, 0.25) 65%, rgba(255, 255, 255, 0.25));
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #0b1020;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.6),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.32),
+    0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.club-badge::after {
+  content: "";
+  width: 70%;
+  height: 70%;
+  border-radius: 50%;
+  background-color: var(--main, #0b1020);
+  background-image:
+    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.45), transparent 50%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.05) 35%, rgba(0, 0, 0, 0.2) 65%, rgba(255, 255, 255, 0.2));
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+footer {
+  margin-top: 22px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.no-matches {
+  display: none;
+  margin-top: 10px;
+  color: var(--text-muted);
+  font-size: 14px;
+}

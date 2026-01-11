@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>SoccerFootballSim - Match Simulator - Subscription Success</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/success.html" />
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+<nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" class="active" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main container">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <section class="auth-grid">
+      <div class="auth-copy">
+        <p class="eyebrow" data-i18n="Premium upgrade">Premium upgrade</p>
+        <h1 data-i18n="Thanks! Your payment succeeded.">Thanks! Your payment succeeded.</h1>
+        <p class="sub" data-i18n="We're updating your account with Premium perks right now.">We're updating your account with Premium perks right now.</p>
+      </div>
+      <div class="card auth-card">
+        <p id="successStatus" class="sub" data-i18n="Finishing up your upgrade... sit tight and we'll redirect you shortly.">Finishing up your upgrade... sit tight and we'll redirect you shortly.</p>
+        <p class="muted small" data-i18n="If nothing happens, use the button below to keep playing.">If nothing happens, use the button below to keep playing.</p>
+        <a class="btn btn-primary" href="dashboard.html" data-i18n="Go to dashboard">Go to dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/usertype.js"></script>
+  <script src="js/i18n.js"></script>
+  <script>
+    (function(){
+      var statusEl = document.getElementById('successStatus');
+      function updateStatus(message){
+        if (statusEl){
+          statusEl.textContent = message;
+        }
+      }
+
+      if (!window.MS || typeof MS.getCurrentUser !== 'function' || typeof MS.saveUser !== 'function'){
+        updateStatus('Almost done! Please sign back in so we can finish your upgrade.');
+        setTimeout(function(){
+          window.location.href = 'auth.html';
+        }, 2000);
+        return;
+      }
+
+      var user = MS.getCurrentUser();
+      if (!user){
+        updateStatus('Please log in so we can apply Premium to your account.');
+        setTimeout(function(){
+          window.location.href = 'auth.html';
+        }, 1500);
+        return;
+      }
+
+      user.userType = 'premium';
+      MS.saveUser(user);
+      updateStatus('Premium unlocked! Redirecting you to your dashboard...');
+      setTimeout(function(){
+        window.location.href = 'dashboard.html';
+      }, 1500);
+    })();
+  </script>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

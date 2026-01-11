@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FAQ | Soccer Football Simulator</title>
+  <meta name="description" content="Frequently asked questions about Soccer Football Simulator, subscriptions, teams, leagues, and gameplay." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/i18n.css">
+  <style>
+    body{
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Oxanium", sans-serif;
+    }
+    .faq-shell{
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main{
+      flex:1;
+    }
+    .faq{
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 16px 60px;
+    }
+    .faq h1{
+      margin-bottom: 20px;
+    }
+    .faq details{
+      margin-bottom: 12px;
+      border: 1px solid var(--border, #ddd);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: var(--card, #fff);
+      box-shadow: var(--shadow, 0 8px 30px rgba(0,0,0,0.06));
+    }
+    .faq summary{
+      cursor: pointer;
+      font-weight: 700;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .faq summary::-webkit-details-marker{
+      display:none;
+    }
+    .faq summary::after{
+      content:"+";
+      font-weight: 700;
+      color: var(--muted, #5c677d);
+      transition: transform .2s ease;
+    }
+    .faq details[open] summary::after{
+      transform: rotate(45deg);
+    }
+    .faq summary::marker{
+      color:#0d6efd;
+    }
+    .faq h2{
+      margin-top:32px;
+    }
+    .faq p, .faq ul{
+      margin: 10px 0 0;
+      color: var(--muted, #5c677d);
+      line-height: 1.6;
+    }
+    .faq ul{
+      padding-left: 20px;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is this football simulator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SoccerFootballSim lets you simulate quick matches, custom cups, and full leagues with 2,100+ clubs and 150+ national teams. You can pick formations, home advantage, and see stats like xG, possession, cards, and more."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an account to play?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Guests can play unlimited quick matches without signing up. Create a free account to save up to 10 cups, 10 leagues per week, and 5 custom clubs. Upgrade to Premium for unlimited leagues, cups, custom clubs, logo/kit uploads, and God Mode editing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I upload custom logos and kits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Premium users can upload custom club logos and kits for their created teams and competitions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I cancel my subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can cancel anytime from your billing portal link (in your account or email receipts). After cancellation, you keep access until the end of the current billing period."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer refunds?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do not offer refunds. You can cancel at any time to stop the next billing cycle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which languages are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The interface supports English, Portuguese (Brazil), and Spanish."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="faq-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img src="websitelogo/soccer-football-sim-icon.svg" alt="Match Simulator logo" class="brand-logo" id="main-logo">
+          <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown-trigger">Play ▾</button>
+            <div class="nav-dropdown-menu">
+              <a href="quick_match.html">Quick Match</a>
+              <a href="super-league-simulator.html">Super League</a>
+              <a href="champions-league-simulator.html">Champions League</a>
+              <a href="premier_league.html">Premier League</a>
+              <a href="bundesliga.html">Bundesliga</a>
+              <a href="ligue_1.html">Ligue 1</a>
+              <a href="la_liga.html">La Liga</a>
+              <a href="serie_a.html">Serie A</a>
+              <a href="campeonato-brasileiro-2026.html">Campeonato Brasileiro 2026</a>
+              <a href="world-cup-2026.html">World Cup 2026</a>
+            </div>
+          </div>
+          <a href="cup.html">Cup</a>
+          <a href="league.html">League</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="faq.html" class="active">FAQ</a>
+          <a href="auth.html" id="loginLink">Login</a>
+          <a href="signup.html" id="signupLink">Sign Up</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="faq container">
+        <h1 data-faq-key="title">Frequently Asked Questions</h1>
+
+        <h2 data-faq-key="section_getting">Getting Started</h2>
+
+        <details open>
+          <summary data-faq-key="q1_summary">What is this football simulator?</summary>
+          <p data-faq-key="q1_p1">
+            This simulator allows users to create teams and simulate football matches and competitions in different modes such as quick matches, derbies, leagues, and tournaments.
+            Users can play and simulate major competitions including the World Cup, Champions League, Super League, Premier League, Serie A, La Liga, Bundesliga, Ligue 1, and the Brazilian League (Campeonato Brasileiro), as well as custom leagues and tournaments.
+          </p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q2_summary">How many teams and national teams are available?</summary>
+          <p data-faq-key="q2_p1">
+            Our database includes <strong>2,100+ clubs worldwide</strong> and <strong>150+ national teams</strong>.
+          </p>
+          <p data-faq-key="q2_p2">
+            You can also create your own regional or custom clubs and assign them a reputation rating that matches real-world strength:
+          </p>
+          <ul>
+            <li data-faq-key="q2_li1"><strong>1000 rating</strong> → amateur / semi-pro level</li>
+            <li data-faq-key="q2_li2"><strong>2100 rating</strong> → world-class / elite clubs</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary data-faq-key="q3_summary">Do I need an account to play?</summary>
+          <p data-faq-key="q3_p1">No. You can use the simulator without creating an account. Some advanced features may require registration.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q4_summary">Is this a live football game?</summary>
+          <p data-faq-key="q4_p1">No. This is a simulation platform. Matches are calculated instantly and are not played in real time.</p>
+        </details>
+
+        <h2 data-faq-key="section_teams">Teams, Squads &amp; Data</h2>
+
+        <details>
+          <summary data-faq-key="q5_summary">Are teams and players real?</summary>
+          <p data-faq-key="q5_p1">
+            Team and player names may reference real football entities. The simulator is not officially affiliated with any clubs, leagues, or federations.
+          </p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q6_summary">Can I create my own teams?</summary>
+          <p data-faq-key="q6_p1">Yes. You can create custom clubs.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q7_summary">Can I import and edit squads?</summary>
+          <p data-faq-key="q7_p1">You can add, import, and edit squads in multiple ways:</p>
+          <ul>
+            <li data-faq-key="q7_li1">Add a single player manually</li>
+            <li data-faq-key="q7_li2">Batch add multiple players at once</li>
+            <li data-faq-key="q7_li3">Copy and paste squad data from Transfermarkt, SofaScore, and Wikipedia</li>
+          </ul>
+          <p data-faq-key="q7_p2">
+            After a squad or roster is added, you can edit players directly on the team page by clicking the player name to open the player card.
+          </p>
+          <p data-faq-key="q7_p3">You may need to remove extra data such as age, height, nationality, or club.</p>
+          <p data-faq-key="q7_p4">Example JSON format:</p>
+<pre>
+[
+  { "name": "Lionel Messi", "position": "RW" },
+  { "name": "Julián Álvarez", "position": "ST" },
+  { "name": "Lautaro Martínez", "position": "ST" }
+]
+</pre>
+        </details>
+
+        <details>
+          <summary data-faq-key="q8_summary">Can I upload a team logo?</summary>
+          <p data-faq-key="q8_p1">
+            Yes. On the team page, click directly on the team logo to upload a PNG image with a transparent background.
+          </p>
+          <p data-faq-key="q8_p2">
+            You can find logos on Wikipedia or Google and remove the background using tools such as remove.bg.
+          </p>
+        </details>
+
+        <h2 data-faq-key="section_saving">Saving Progress &amp; Files</h2>
+
+        <details>
+          <summary data-faq-key="q9_summary">How is my progress saved?</summary>
+          <p data-faq-key="q9_p1">Your progress is saved in your browser using local storage.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q10_summary">What happens if I clear my browser cache?</summary>
+          <p data-faq-key="q10_p1">Clearing your browser data will remove locally saved progress.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q11_summary">Can I download my data?</summary>
+          <p data-faq-key="q11_p1">
+            No , we planning to add export teams, leagues and simulations as a file and load them again later.
+          </p>
+        </details>
+
+        <h2 data-faq-key="section_accounts">Accounts &amp; Subscriptions</h2>
+
+        <details>
+          <summary data-faq-key="q12_summary">What do I get with a premium subscription?</summary>
+          <ul>
+            <li data-faq-key="q12_li1">Simulate an entire matchday with one click</li>
+            <li data-faq-key="q12_li2">Re-simulate played fixtures</li>
+            <li data-faq-key="q12_li3">Unlimited custom cups with no team limits</li>
+            <li data-faq-key="q12_li4">Unlimited custom leagues with no team limits</li>
+            <li data-faq-key="q12_li5">Unlimited custom clubs</li>
+            <li data-faq-key="q12_li6">God Mode in the Super League (swap any club into any tier)</li>
+            <li data-faq-key="q12_li7">Ad-free experience</li>
+            <li data-faq-key="q12_li8">Support the continued development of the project</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary data-faq-key="q13_summary">How do I cancel my subscription?</summary>
+          <p data-faq-key="q13_p1">Subscriptions can be canceled at any time by contacting support.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q14_summary">Can I request a refund?</summary>
+          <p data-faq-key="q14_p1">
+            We do not offer refunds. Payments are processed using a secure and independent payment platform.
+            You can request a subscription cancellation at any time and you will not be charged for the next billing cycle.
+          </p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q15_summary">Why don’t I see my subscription in Stripe?</summary>
+          <p data-faq-key="q15_p1">
+            Payments are processed through Stripe, but users are not required to create a Stripe account.
+            Subscription management is handled inside the simulator.
+          </p>
+        </details>
+
+        <h2 data-faq-key="section_mobile">Mobile &amp; Performance</h2>
+
+        <details>
+          <summary data-faq-key="q16_summary">Does the simulator work on mobile devices?</summary>
+          <p data-faq-key="q16_p1">Yes. The simulator works on modern smartphones and tablets.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q17_summary">Is there a mobile app?</summary>
+          <p data-faq-key="q17_p1">Currently, the simulator is available as a web app. A mobile app may be introduced in the future.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q18_summary">Why does the site feel slow sometimes?</summary>
+          <p data-faq-key="q18_p1">
+            Performance depends on device, browser, saved data size, and network conditions.
+          </p>
+        </details>
+
+        <h2 data-faq-key="section_support">Support &amp; Feedback</h2>
+
+        <details>
+          <summary data-faq-key="q19_summary">How can I report a bug?</summary>
+          <p data-faq-key="q19_p1">
+            You can report bugs by emailing <strong>soccerfootballsim@gmail.com</strong> or using the contact form.
+          </p>
+          <p data-faq-key="q19_p2">
+            Please include what happened, screenshots if possible, and the device and browser you were using.
+            A feedback widget and live chat system will be added.
+          </p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q20_summary">Can I suggest new features?</summary>
+          <p data-faq-key="q20_p1">Yes. User suggestions are welcome and help guide future updates.</p>
+        </details>
+
+        <details>
+          <summary data-faq-key="q21_summary">I lost my data — can it be restored?</summary>
+          <p data-faq-key="q21_p1">If your data was saved only locally, recovery may not be possible.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2025 SoccerFootballSim - Match Simulator. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/navtoggle.js"></script>
+  <script src="js/i18n.js"></script>
+  <script>
+    const FAQ_COPY = {
+      en: {
+        title: "Frequently Asked Questions",
+        section_getting: "Getting Started",
+        section_teams: "Teams, Squads & Data",
+        section_saving: "Saving Progress & Files",
+        section_accounts: "Accounts & Subscriptions",
+        section_mobile: "Mobile & Performance",
+        section_support: "Support & Feedback",
+        q1_summary: "What is this football simulator?",
+        q1_p1: "This simulator allows users to create teams and simulate football matches and competitions in different modes such as quick matches, derbies, leagues, and tournaments. Users can play and simulate major competitions including the World Cup, Champions League, Super League, Premier League, Serie A, La Liga, Bundesliga, Ligue 1, and the Brazilian League (Campeonato Brasileiro), as well as custom leagues and tournaments.",
+        q2_summary: "How many teams and national teams are available?",
+        q2_p1: "Our database includes <strong>2,100+ clubs worldwide</strong> and <strong>150+ national teams</strong>.",
+        q2_p2: "You can also create your own regional or custom clubs and assign them a reputation rating that matches real-world strength:",
+        q2_li1: "<strong>1000 rating</strong> \u2192 amateur / semi-pro level",
+        q2_li2: "<strong>2100 rating</strong> \u2192 world-class / elite clubs",
+        q3_summary: "Do I need an account to play?",
+        q3_p1: "No. You can use the simulator without creating an account. Some advanced features may require registration.",
+        q4_summary: "Is this a live football game?",
+        q4_p1: "No. This is a simulation platform. Matches are calculated instantly and are not played in real time.",
+        q5_summary: "Are teams and players real?",
+        q5_p1: "Team and player names may reference real football entities. The simulator is not officially affiliated with any clubs, leagues, or federations.",
+        q6_summary: "Can I create my own teams?",
+        q6_p1: "Yes. You can create custom clubs.",
+        q7_summary: "Can I import and edit squads?",
+        q7_p1: "You can add, import, and edit squads in multiple ways:",
+        q7_li1: "Add a single player manually",
+        q7_li2: "Batch add multiple players at once",
+        q7_li3: "Copy and paste squad data from Transfermarkt, SofaScore, and Wikipedia",
+        q7_p2: "After a squad or roster is added, you can edit players directly on the team page by clicking the player name to open the player card.",
+        q7_p3: "You may need to remove extra data such as age, height, nationality, or club.",
+        q7_p4: "Example JSON format:",
+        q8_summary: "Can I upload a team logo?",
+        q8_p1: "Yes. On the team page, click directly on the team logo to upload a PNG image with a transparent background.",
+        q8_p2: "You can find logos on Wikipedia or Google and remove the background using tools such as remove.bg.",
+        q9_summary: "How is my progress saved?",
+        q9_p1: "Your progress is saved in your browser using local storage.",
+        q10_summary: "What happens if I clear my browser cache?",
+        q10_p1: "Clearing your browser data will remove locally saved progress.",
+        q11_summary: "Can I download my data?",
+        q11_p1: "No , we planning to add export teams, leagues and simulations as a file and load them again later.",
+        q12_summary: "What do I get with a premium subscription?",
+        q12_li1: "Simulate an entire matchday with one click",
+        q12_li2: "Re-simulate played fixtures",
+        q12_li3: "Unlimited custom cups with no team limits",
+        q12_li4: "Unlimited custom leagues with no team limits",
+        q12_li5: "Unlimited custom clubs",
+        q12_li6: "God Mode in the Super League (swap any club into any tier)",
+        q12_li7: "Ad-free experience",
+        q12_li8: "Support the continued development of the project",
+        q13_summary: "How do I cancel my subscription?",
+        q13_p1: "Subscriptions can be canceled at any time by contacting support.",
+        q14_summary: "Can I request a refund?",
+        q14_p1: "We do not offer refunds. Payments are processed using a secure and independent payment platform. You can request a subscription cancellation at any time and you will not be charged for the next billing cycle.",
+        q15_summary: "Why don\u2019t I see my subscription in Stripe?",
+        q15_p1: "Payments are processed through Stripe, but users are not required to create a Stripe account. Subscription management is handled inside the simulator.",
+        q16_summary: "Does the simulator work on mobile devices?",
+        q16_p1: "Yes. The simulator works on modern smartphones and tablets.",
+        q17_summary: "Is there a mobile app?",
+        q17_p1: "Currently, the simulator is available as a web app. A mobile app may be introduced in the future.",
+        q18_summary: "Why does the site feel slow sometimes?",
+        q18_p1: "Performance depends on device, browser, saved data size, and network conditions.",
+        q19_summary: "How can I report a bug?",
+        q19_p1: "You can report bugs by emailing <strong>soccerfootballsim@gmail.com</strong> or using the contact form.",
+        q19_p2: "Please include what happened, screenshots if possible, and the device and browser you were using. A feedback widget and live chat system will be added.",
+        q20_summary: "Can I suggest new features?",
+        q20_p1: "Yes. User suggestions are welcome and help guide future updates.",
+        q21_summary: "I lost my data \u2014 can it be restored?",
+        q21_p1: "If your data was saved only locally, recovery may not be possible."
+      },
+      pt: {
+        title: "Perguntas Frequentes",
+        section_getting: "Primeiros Passos",
+        section_teams: "Times, Elencos e Dados",
+        section_saving: "Salvar Progresso e Arquivos",
+        section_accounts: "Contas e Assinaturas",
+        section_mobile: "Mobile e Performance",
+        section_support: "Suporte e Feedback",
+        q1_summary: "O que é este simulador de futebol?",
+        q1_p1: "Este simulador permite criar times e simular partidas e competições em modos como partidas rápidas, clássicos, ligas e torneios. Dá para jogar e simular grandes competições como Copa do Mundo, Champions League, Super League, Premier League, Serie A, La Liga, Bundesliga, Ligue 1 e Campeonato Brasileiro, além de ligas e torneios personalizados.",
+        q2_summary: "Quantos clubes e seleções estão disponíveis?",
+        q2_p1: "Temos um banco de dados com <strong>2.100+ clubes do mundo todo</strong> e <strong>150+ seleções nacionais</strong>.",
+        q2_p2: "Você também pode criar clubes regionais ou personalizados e definir uma reputação que reflita a força real:",
+        q2_li1: "<strong>1000 de rating</strong> \u2192 nível amador / semiprofissional",
+        q2_li2: "<strong>2100 de rating</strong> \u2192 clubes de elite / nível mundial",
+        q3_summary: "Preciso de uma conta para jogar?",
+        q3_p1: "Não. Você pode usar o simulador sem criar conta. Alguns recursos avançados podem exigir cadastro.",
+        q4_summary: "É um jogo de futebol em tempo real?",
+        q4_p1: "Não. É uma plataforma de simulação. As partidas são calculadas na hora e não são jogadas em tempo real.",
+        q5_summary: "Os times e jogadores são reais?",
+        q5_p1: "Nomes de times e jogadores podem fazer referência a entidades reais. O simulador não é afiliado oficialmente a clubes, ligas ou federações.",
+        q6_summary: "Posso criar meus próprios times?",
+        q6_p1: "Sim. Você pode criar clubes personalizados.",
+        q7_summary: "Posso importar e editar elencos?",
+        q7_p1: "Você pode adicionar, importar e editar elencos de várias formas:",
+        q7_li1: "Adicionar um jogador manualmente",
+        q7_li2: "Adicionar vários jogadores de uma vez",
+        q7_li3: "Copiar e colar dados de elenco do Transfermarkt, SofaScore ou Wikipedia",
+        q7_p2: "Depois que o elenco é adicionado, você pode editar jogadores direto na página do time clicando no nome do jogador para abrir o card.",
+        q7_p3: "Talvez seja preciso remover dados extras como idade, altura, nacionalidade ou clube.",
+        q7_p4: "Exemplo de JSON:",
+        q8_summary: "Posso enviar o escudo do time?",
+        q8_p1: "Sim. Na página do time, clique direto no escudo para enviar um PNG com fundo transparente.",
+        q8_p2: "Você pode buscar escudos na Wikipedia ou Google e remover o fundo com ferramentas como remove.bg.",
+        q9_summary: "Como meu progresso é salvo?",
+        q9_p1: "Seu progresso é salvo no navegador usando o armazenamento local (local storage).",
+        q10_summary: "O que acontece se eu limpar o cache do navegador?",
+        q10_p1: "Limpar os dados do navegador apaga o progresso salvo localmente.",
+        q11_summary: "Posso baixar meus dados?",
+        q11_p1: "Não, estamos planejando adicionar a exportação de times, ligas e simulações como arquivo e carregá-los novamente depois.",
+        q12_summary: "O que ganho com a assinatura premium?",
+        q12_li1: "Simular uma rodada inteira com um clique",
+        q12_li2: "Re-simular partidas já jogadas",
+        q12_li3: "Copas personalizadas ilimitadas, sem limite de times",
+        q12_li4: "Ligas personalizadas ilimitadas, sem limite de times",
+        q12_li5: "Clubes personalizados ilimitados",
+        q12_li6: "God Mode na Super League (mover qualquer clube para qualquer divisão)",
+        q12_li7: "Experiência sem anúncios",
+        q12_li8: "Apoiar a evolução do projeto",
+        q13_summary: "Como cancelo minha assinatura?",
+        q13_p1: "A assinatura pode ser cancelada a qualquer momento entrando em contato com o suporte.",
+        q14_summary: "Posso pedir reembolso?",
+        q14_p1: "Não oferecemos reembolsos. Os pagamentos são processados por uma plataforma independente e segura. Você pode pedir o cancelamento a qualquer momento para não ser cobrado no próximo ciclo.",
+        q15_summary: "Por que não vejo minha assinatura no Stripe?",
+        q15_p1: "Os pagamentos passam pelo Stripe, mas você não precisa criar conta no Stripe. O gerenciamento da assinatura é feito dentro do simulador.",
+        q16_summary: "O simulador funciona em dispositivos móveis?",
+        q16_p1: "Sim. Funciona em smartphones e tablets modernos.",
+        q17_summary: "Existe aplicativo mobile?",
+        q17_p1: "No momento, o simulador está disponível como web app. Um app pode ser lançado no futuro.",
+        q18_summary: "Por que o site fica lento às vezes?",
+        q18_p1: "A performance depende do dispositivo, navegador, tamanho dos dados salvos e da rede.",
+        q19_summary: "Como posso reportar um bug?",
+        q19_p1: "Envie um e-mail para <strong>soccerfootballsim@gmail.com</strong> ou use o formulário de contato.",
+        q19_p2: "Inclua o que aconteceu, prints se possível e qual dispositivo/navegador você usava. Um widget de feedback e chat serão adicionados.",
+        q20_summary: "Posso sugerir novos recursos?",
+        q20_p1: "Sim. As sugestões ajudam a definir as próximas atualizações.",
+        q21_summary: "Perdi meus dados — dá para recuperar?",
+        q21_p1: "Se os dados estavam só localmente, talvez não seja possível recuperar."
+      },
+      es: {
+        title: "Preguntas Frecuentes",
+        section_getting: "Primeros Pasos",
+        section_teams: "Equipos, Plantillas y Datos",
+        section_saving: "Guardar Progreso y Archivos",
+        section_accounts: "Cuentas y Suscripciones",
+        section_mobile: "Móvil y Rendimiento",
+        section_support: "Soporte y Feedback",
+        q1_summary: "\u00bfQu\u00e9 es este simulador de f\u00fatbol?",
+        q1_p1: "Este simulador permite crear equipos y simular partidos y competiciones en modos como partidos r\u00e1pidos, cl\u00e1sicos, ligas y torneos. Puedes jugar y simular grandes competiciones como Copa del Mundo, Champions League, Super League, Premier League, Serie A, La Liga, Bundesliga, Ligue 1 y Campeonato Brasile\u00f1o, adem\u00e1s de ligas y torneos personalizados.",
+        q2_summary: "\u00bfCu\u00e1ntos clubes y selecciones hay disponibles?",
+        q2_p1: "Nuestra base incluye <strong>m\u00e1s de 2.100 clubes</strong> y <strong>150+ selecciones nacionales</strong>.",
+        q2_p2: "Tambi\u00e9n puedes crear clubes regionales o personalizados y asignarles una reputaci\u00f3n que refleje su fuerza real:",
+        q2_li1: "<strong>1000 de rating</strong> \u2192 nivel amateur / semiprofesional",
+        q2_li2: "<strong>2100 de rating</strong> \u2192 clubes de \u00e9lite / nivel mundial",
+        q3_summary: "\u00bfNecesito una cuenta para jugar?",
+        q3_p1: "No. Puedes usar el simulador sin crear cuenta. Algunas funciones avanzadas pueden requerir registro.",
+        q4_summary: "\u00bfEs un juego en vivo?",
+        q4_p1: "No. Es una plataforma de simulaci\u00f3n. Los partidos se calculan al instante y no se juegan en tiempo real.",
+        q5_summary: "\u00bfLos equipos y jugadores son reales?",
+        q5_p1: "Los nombres de equipos y jugadores pueden hacer referencia a entidades reales. El simulador no est\u00e1 afiliado oficialmente a clubes, ligas o federaciones.",
+        q6_summary: "\u00bfPuedo crear mis propios equipos?",
+        q6_p1: "S\u00ed. Puedes crear clubes personalizados.",
+        q7_summary: "\u00bfPuedo importar y editar plantillas?",
+        q7_p1: "Puedes agregar, importar y editar plantillas de varias formas:",
+        q7_li1: "Agregar un jugador manualmente",
+        q7_li2: "Agregar varios jugadores a la vez",
+        q7_li3: "Copiar y pegar datos de plantilla desde Transfermarkt, SofaScore o Wikipedia",
+        q7_p2: "Despu\u00e9s de agregar la plantilla, puedes editar jugadores en la p\u00e1gina del equipo haciendo clic en el nombre para abrir la ficha.",
+        q7_p3: "Quiz\u00e1 necesites quitar datos extra como edad, altura, nacionalidad o club.",
+        q7_p4: "Ejemplo de JSON:",
+        q8_summary: "\u00bfPuedo subir el escudo del equipo?",
+        q8_p1: "S\u00ed. En la p\u00e1gina del equipo, haz clic en el escudo para subir un PNG con fondo transparente.",
+        q8_p2: "Puedes buscar escudos en Wikipedia o Google y quitar el fondo con herramientas como remove.bg.",
+        q9_summary: "\u00bfC\u00f3mo se guarda mi progreso?",
+        q9_p1: "Tu progreso se guarda en el navegador usando almacenamiento local (local storage).",
+        q10_summary: "\u00bfQu\u00e9 pasa si limpio la cach\u00e9 del navegador?",
+        q10_p1: "Al borrar los datos del navegador se elimina el progreso guardado localmente.",
+        q11_summary: "\u00bfPuedo descargar mis datos?",
+        q11_p1: "No, planeamos agregar la exportaci\u00f3n de equipos, ligas y simulaciones como archivo y cargarlos de nuevo m\u00e1s tarde.",
+        q12_summary: "\u00bfQu\u00e9 incluye la suscripci\u00f3n premium?",
+        q12_li1: "Simular una jornada completa con un clic",
+        q12_li2: "Volver a simular partidos ya jugados",
+        q12_li3: "Copas personalizadas ilimitadas, sin l\u00edmite de equipos",
+        q12_li4: "Ligas personalizadas ilimitadas, sin l\u00edmite de equipos",
+        q12_li5: "Clubes personalizados ilimitados",
+        q12_li6: "God Mode en la Super League (mover cualquier club a cualquier divisi\u00f3n)",
+        q12_li7: "Experiencia sin anuncios",
+        q12_li8: "Apoyar el desarrollo continuo del proyecto",
+        q13_summary: "\u00bfC\u00f3mo cancelo mi suscripci\u00f3n?",
+        q13_p1: "Puedes cancelarla en cualquier momento contactando con soporte.",
+        q14_summary: "\u00bfPuedo pedir reembolso?",
+        q14_p1: "No ofrecemos reembolsos. Los pagos se procesan en una plataforma segura e independiente. Puedes pedir la cancelaci\u00f3n en cualquier momento para no cobrar el siguiente ciclo.",
+        q15_summary: "\u00bfPor qu\u00e9 no veo mi suscripci\u00f3n en Stripe?",
+        q15_p1: "Los pagos se procesan en Stripe, pero no necesitas crear una cuenta all\u00ed. La gesti\u00f3n de la suscripci\u00f3n se hace dentro del simulador.",
+        q16_summary: "\u00bfFunciona el simulador en m\u00f3vil?",
+        q16_p1: "S\u00ed. Funciona en tel\u00e9fonos y tabletas modernos.",
+        q17_summary: "\u00bfHay app m\u00f3vil?",
+        q17_p1: "Por ahora, el simulador est\u00e1 disponible como aplicaci\u00f3n web. Podr\u00eda lanzarse una app en el futuro.",
+        q18_summary: "\u00bfPor qu\u00e9 a veces el sitio est\u00e1 lento?",
+        q18_p1: "El rendimiento depende del dispositivo, navegador, tama\u00f1o de los datos guardados y la conexi\u00f3n.",
+        q19_summary: "\u00bfC\u00f3mo puedo reportar un bug?",
+        q19_p1: "Env\u00eda un correo a <strong>soccerfootballsim@gmail.com</strong> o usa el formulario de contacto.",
+        q19_p2: "Incluye lo que pas\u00f3, capturas si es posible y el dispositivo/navegador que usabas. Se agregar\u00e1 un widget de feedback y chat en vivo.",
+        q20_summary: "\u00bfPuedo sugerir nuevas funciones?",
+        q20_p1: "S\u00ed. Las sugerencias ayudan a definir las pr\u00f3ximas mejoras.",
+        q21_summary: "Perd\u00ed mis datos \u2014 \u00bfse pueden recuperar?",
+        q21_p1: "Si los datos estaban solo localmente, puede que no se puedan recuperar."
+      }
+    };
+
+    function detectFaqLang(){
+      const raw = (window.MSI18N && typeof MSI18N.getLang === "function" && MSI18N.getLang()) || (document.documentElement && document.documentElement.lang) || "en";
+      const lang = String(raw || "en").toLowerCase();
+      if (lang.startsWith("pt")) return "pt";
+      if (lang.startsWith("es")) return "es";
+      return "en";
+    }
+
+    function applyFaqCopy(){
+      const lang = detectFaqLang();
+      const copy = FAQ_COPY[lang] || FAQ_COPY.en;
+      document.querySelectorAll("[data-faq-key]").forEach(el=>{
+        const key = el.getAttribute("data-faq-key");
+        if (!key || !(key in copy)) return;
+        el.innerHTML = copy[key];
+      });
+    }
+
+    (function initFaqI18n(){
+      applyFaqCopy();
+      if (window.MSI18N && typeof MSI18N.subscribe === "function"){
+        MSI18N.subscribe(applyFaqCopy);
+      }
+    })();
+  </script>
+</body>
+</html>

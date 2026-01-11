@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "note": "Runtime CupSystem uses this file as a writable cache. Initial ratings fall back to data/club_elos.json if this map is empty."
+  },
+  "clubs": {}
+}

@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>SoccerFootballSim - Match Simulator — Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/dashboard.html" />
+</head>
+<body class="dashboard-page dashboard-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="dashboard-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+<nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="la_liga.html" data-i18n="La Liga">La Liga</a>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" class="active" data-i18n="Dashboard">Dashboard</a>
+        <a href="faq.html">FAQ</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+        <a href="#" id="logoutBtn" data-i18n="Logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <div class="dashboard-header">
+      <div>
+        <h1>Dashboard</h1>
+        <div id="userBadge" class="badge"></div>
+      </div>
+      <div class="dashboard-header-actions">
+        <button
+          class="btn btn-primary subscribe-btn"
+          type="button"
+          id="dashSubscribeBtn"
+          onclick="subscribeUser()"
+          data-i18n="Subscribe Premium ($4.99/mo)"
+        >
+          Subscribe Premium ($4.99/mo)
+        </button>
+      </div>
+    </div>
+    <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="card accordion-card">
+        <button class="accordion-header" type="button" data-target="limitsPanel" aria-expanded="true">
+          <span>Weekly Limits (Free)</span>
+          <span class="toggle-icon">▾</span>
+        </button>
+        <div id="limitsPanel" class="accordion-panel">
+          <div id="limits"></div>
+          <p class="muted">Resets every 7 days automatically.</p>
+        </div>
+      </div>
+
+      <div class="card accordion-card">
+        <button class="accordion-header" type="button" data-target="quickActionsPanel" aria-expanded="true">
+          <span>Quick Actions</span>
+          <span class="toggle-icon">▾</span>
+        </button>
+        <div id="quickActionsPanel" class="accordion-panel">
+        <div class="stack">
+          <a class="btn btn-primary" href="quick_match.html">Play Quick Match</a>
+          <a class="btn" id="createCupBtn" href="cup.html#cup-create">Create Cup</a>
+          <a class="btn" id="createLeagueBtn" href="league.html#league-create">Create League</a>
+          <a class="btn btn-outline" href="cup.html#cup-fixtures">Cup Fixtures</a>
+          <a class="btn btn-outline" href="league.html#league-fixtures">League Fixtures</a>
+          <a class="btn" href="team.html?mode=create">Team Creator</a>
+        </div>
+        </div>
+      </div>
+
+      <div class="card accordion-card">
+        <button class="accordion-header" type="button" data-target="leaguePanel" aria-expanded="true">
+          <span>My Leagues</span>
+          <span class="toggle-icon">▾</span>
+        </button>
+        <div id="leaguePanel" class="accordion-panel">
+          <div id="leagueList" class="fixture-list small"></div>
+        </div>
+      </div>
+
+      <div class="card accordion-card">
+        <button class="accordion-header" type="button" data-target="cupPanel" aria-expanded="true">
+          <span>My Cups</span>
+          <span class="toggle-icon">▾</span>
+        </button>
+        <div id="cupPanel" class="accordion-panel">
+          <div id="cupList" class="fixture-list small"></div>
+        </div>
+      </div>
+
+      <div class="card accordion-card">
+        <button class="accordion-header" type="button" data-target="customPanel" aria-expanded="true">
+          <span data-i18n="Create a Team">Create a Team</span>
+          <span class="toggle-icon">▾</span>
+        </button>
+        <div id="customPanel" class="accordion-panel">
+          <p id="customTeamsCount">You have 0 teams created.</p>
+          <div id="customTeamsList" class="stack sm"></div>
+          <a class="btn btn-outline" href="team.html?mode=create" data-i18n="Create a Team">Create a Team</a>
+        </div>
+      </div>
+
+    </aside>
+
+    <section class="dashboard-main">
+      <!-- Recent Quick Matches removed per request -->
+    </section>
+    </div>
+  </main>
+  </div>
+
+  <div class="match-stats-overlay" id="matchStatsOverlay" aria-hidden="true">
+    <div class="match-stats-modal" role="dialog" aria-modal="true">
+      <button id="matchStatsClose" class="match-stats-close" aria-label="Close stats">×</button>
+      <div id="matchStatsBody" class="match-stats-body"></div>
+    </div>
+  </div>
+
+  <script src="https://js.stripe.com/v3/"></script>
+  <script src="checkout.js"></script>
+  <script type="module" src="assets/js/firebase.js"></script>
+  <script type="module" src="js/subscribe.js"></script>
+  <script type="module" src="js/premiumLiveListener.js"></script>
+  <script type="module" src="js/premiumSync.js"></script>
+  <script src="js/usertype.js"></script>
+  <script src="js/competitions.js"></script>
+  <script src="js/fixtures.js"></script>
+  <script>
+    (function(){
+      const guestFallback = {
+        userType: 'guest',
+        createdCups: [],
+        createdLeagues: [],
+        matchHistory: [],
+        customTeams: [],
+        cupsUsed: 0,
+        leaguesUsed: 0
+      };
+      let u = (MS.getCurrentUser && MS.getCurrentUser()) || guestFallback;
+      const badge = document.getElementById('userBadge');
+      const limitsEl = document.getElementById('limits');
+      const customTeamsCountEl = document.getElementById('customTeamsCount');
+      const customTeamsListEl = document.getElementById('customTeamsList');
+      const cupList = document.getElementById('cupList');
+      const leagueList = document.getElementById('leagueList');
+      const DEFAULT_LOGO = (window.MS && window.MS.DEFAULT_LOGO) || 'assets/logos/generic/default.svg';
+      const DEFAULT_KIT = (window.MS && window.MS.DEFAULT_KIT) || '';
+      const recentSearch = null;
+      const recentSummary = null;
+      const logoutBtn = document.getElementById('logoutBtn');
+      const createCupBtn = document.getElementById('createCupBtn');
+      const createLeagueBtn = document.getElementById('createLeagueBtn');
+      const varianceInput = document.getElementById('simVarianceInput');
+      const homeAdvInput = document.getElementById('simHomeAdvInput');
+      const varianceValue = document.getElementById('varianceValue');
+      const homeAdvValue = document.getElementById('homeAdvValue');
+      const statsOverlay = document.getElementById('matchStatsOverlay');
+      const statsBody = document.getElementById('matchStatsBody');
+      const statsClose = document.getElementById('matchStatsClose');
+      const devPremiumBtn = document.getElementById('devPremiumActivate');
+      const devPremiumResetBtn = document.getElementById('devPremiumReset');
+      function isGuestUser(){
+        if (typeof MS !== 'undefined' && typeof MS.isGuest === 'function'){
+          if (MS.isGuest()) return true;
+        }
+        return !u || u.userType === 'guest';
+      }
+      function updateLogoutVisibility(){
+        if (!logoutBtn) return;
+        const guest = isGuestUser();
+        logoutBtn.style.display = guest ? 'none' : '';
+        logoutBtn.setAttribute('aria-hidden', guest ? 'true' : 'false');
+      }
+      function updateDevButtons(){
+        if (devPremiumBtn){
+          devPremiumBtn.disabled = u.userType === 'premium';
+        }
+        if (devPremiumResetBtn){
+          devPremiumResetBtn.disabled = u.userType !== 'premium';
+        }
+      }
+
+      function t(key, fallback){
+        if (window.MSI18N && typeof window.MSI18N.translate === 'function'){
+          return window.MSI18N.translate(key, fallback);
+        }
+        return fallback;
+      }
+
+      function renderBadge(){
+        if (!badge){
+          updateDevButtons();
+          return;
+        }
+        const type = u && u.userType ? u.userType : 'guest';
+        if (type === 'premium'){
+          badge.classList.add('badge-premium');
+          badge.innerHTML = `
+            <img src="assets/badges/premium-badge.png" alt="" class="badge-seal">
+            <span class="badge-label">Premium Member</span>
+          `;
+        } else {
+          badge.classList.remove('badge-premium');
+          badge.textContent = type === 'guest' ? 'Guest' : 'Free Registered User';
+        }
+        updateDevButtons();
+      }
+
+      function renderLimits(){
+        if (!limitsEl) return;
+        const { cupsUsed, leaguesUsed, maxCups, maxLeagues } = MS.getWeeklyUsage(u);
+        limitsEl.innerHTML = `
+          <div class="limit-row"><span>Cups used:</span><strong>${cupsUsed}/${maxCups === Infinity ? '∞' : maxCups}</strong></div>
+          <div class="limit-row"><span>Leagues used:</span><strong>${leaguesUsed}/${maxLeagues === Infinity ? '∞' : maxLeagues}</strong></div>
+        `;
+        const type = u && u.userType ? u.userType : 'guest';
+        const isFree = type === 'free';
+        const guest = type === 'guest';
+        if (createCupBtn){
+          const locked = (isFree && cupsUsed >= 1) || guest;
+          createCupBtn.classList.toggle('disabled', locked);
+          createCupBtn.setAttribute('aria-disabled', locked ? 'true' : 'false');
+        }
+        if (createLeagueBtn){
+          const locked = (isFree && leaguesUsed >= 1) || guest;
+          createLeagueBtn.classList.toggle('disabled', locked);
+          createLeagueBtn.setAttribute('aria-disabled', locked ? 'true' : 'false');
+        }
+      }
+
+      function renderCustomTeams(){
+        const teams = Array.isArray(u.customTeams) ? u.customTeams : [];
+        const ct = teams.length;
+        if (customTeamsCountEl){
+          const countTemplate = t('You have {count} teams created.', 'You have {count} teams created.');
+          const countText = (countTemplate || 'You have {count} teams created.').replace('{count}', ct);
+          customTeamsCountEl.textContent = countText;
+        }
+        if (!customTeamsListEl) return;
+        if (!ct){
+          const emptyText = t('No custom clubs yet.', 'No custom clubs yet.');
+          customTeamsListEl.innerHTML = `<p class="muted small">${emptyText}</p>`;
+          return;
+        }
+        customTeamsListEl.innerHTML = teams
+          .sort((a,b)=>a.name.localeCompare(b.name))
+          .map(team=>{
+            return `
+              <div class="card mini">
+                <div>
+                  <strong>${team.name}</strong>
+                </div>
+                <div class="stack sm">
+                  <a class="btn btn-outline small" href="team.html?team=${encodeURIComponent(team.name)}">Edit</a>
+                  <button class="btn danger small" data-del-team="${team.name}">Delete</button>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+        // Bind deletes
+        customTeamsListEl.querySelectorAll('button[data-del-team]').forEach(btn=>{
+          btn.addEventListener('click', ()=>{
+            const name = btn.getAttribute('data-del-team');
+            if (!name) return;
+            const ok = confirm(`Delete ${name}? This cannot be undone.`);
+            if (!ok) return;
+            const user = MS.getCurrentUser ? (MS.getCurrentUser() || { customTeams: [] }) : { customTeams: [] };
+            user.customTeams = Array.isArray(user.customTeams) ? user.customTeams.filter(t=>t && t.name !== name) : [];
+            MS.saveUser(user);
+            renderCustomTeams();
+          });
+        });
+      }
+
+      function renderCompetitions(){
+        if (!cupList || !leagueList) return;
+        const cups = u.createdCups || [];
+        const leagues = u.createdLeagues || [];
+
+        if (cups.length === 0){
+          cupList.innerHTML = '<p class="muted">No cups yet.</p>';
+        } else {
+          cupList.innerHTML = cups.map(cup => `
+            <div class="fixture-round">
+              <h4>${cup.name}</h4>
+              <p class="muted small">${cup.teams.length} teams • ${cup.format === 'groups_knockout' ? 'Groups + Knockout' : 'Knockout'}</p>
+              <div class="stack">
+                <a class="btn btn-outline small" href="cup.html#cup-fixtures" onclick="MS && MS.rememberLastCupSelection && MS.rememberLastCupSelection('${cup.id}')">Fixtures</a>
+                <button class="btn btn-outline small" data-comp-action="reset" data-comp-type="cup" data-comp-id="${cup.id}">Reset Cup</button>
+                <button class="btn btn-outline small danger" data-comp-action="delete" data-comp-type="cup" data-comp-id="${cup.id}">Delete Cup</button>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        if (leagues.length === 0){
+          leagueList.innerHTML = '<p class="muted">No leagues yet.</p>';
+        } else {
+          leagueList.innerHTML = leagues.map(league => `
+            <div class="fixture-round">
+              <h4>${league.name}</h4>
+              <p class="muted small">${league.teams.length} teams • ${league.type === 'double' ? 'Double RR' : 'Single RR'}</p>
+              <div class="stack">
+                <a class="btn btn-outline small" href="league.html#league-fixtures" onclick="MS && MS.rememberLastLeagueSelection && MS.rememberLastLeagueSelection('${league.id}')">Fixtures</a>
+                <button class="btn btn-outline small" data-comp-action="reset" data-comp-type="league" data-comp-id="${league.id}">Reset League</button>
+                <button class="btn btn-outline small danger" data-comp-action="delete" data-comp-type="league" data-comp-id="${league.id}">Delete League</button>
+              </div>
+            </div>
+          `).join('');
+      }
+        attachCompetitionButtons();
+      }
+
+      function stripAccents(value){
+        if (value === null || value === undefined) return '';
+        let str = String(value);
+        if (typeof str.normalize === 'function'){
+          str = str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+        return str;
+      }
+
+      function normalizeSearchValue(value){
+        return stripAccents((value || '').toString().toLowerCase());
+      }
+
+      function displayTeamName(name){
+        if (window.MS && typeof window.MS.displayTeamName === 'function'){
+          return window.MS.displayTeamName(name || '');
+        }
+        return stripAccents(name || '');
+      }
+
+      function setRecentSummary(text){
+        if (!recentSummary) return;
+        if (!text){
+          recentSummary.textContent = '';
+          recentSummary.hidden = true;
+        } else {
+          recentSummary.textContent = text;
+          recentSummary.hidden = false;
+        }
+      }
+
+      function safeScoreSegment(value){
+        return Number.isFinite(value) ? value : '-';
+      }
+
+      function escapeHtml(value){
+        return String(value || '').replace(/[&<>"']/g, ch=>({
+          '&':'&amp;',
+          '<':'&lt;',
+          '>':'&gt;',
+          '"':'&quot;',
+          "'":'&#39;'
+        }[ch] || ch));
+      }
+
+      function getTeamMediaPayload(teamName){
+        const assets = teamName && MS.getClubAssets ? MS.getClubAssets(teamName) : null;
+        const logo = assets && assets.logo ? assets.logo : DEFAULT_LOGO;
+        const kit = assets && assets.kit ? assets.kit : DEFAULT_KIT;
+        return {
+          raw: teamName || '',
+          display: displayTeamName(teamName || ''),
+          logo,
+          kit
+        };
+      }
+
+      function estimateXg(onTarget, offTarget){
+        return (Number(onTarget) || 0) * 0.34 + (Number(offTarget) || 0) * 0.08;
+      }
+
+      function formatStatValue(value, format){
+        if (format === 'percent'){
+          if (!Number.isFinite(value)) return '0%';
+          return `${Math.round(value)}%`;
+        }
+        if (format === 'decimal'){
+          return (Number(value) || 0).toFixed(2);
+        }
+        if (value === null || value === undefined || value === ''){
+          return '0';
+        }
+        return value;
+      }
+
+      function buildMatchStatPairs(stats){
+        if (!stats || typeof stats !== 'object') return [];
+        const safe = key => Number(stats[key]) || 0;
+        const possHome = Number.isFinite(stats.possessionHome) ? stats.possessionHome : 50;
+        const possAway = Number.isFinite(stats.possessionAway) ? stats.possessionAway : (100 - possHome);
+        const shotsHome = safe('shotsOnTargetHome') + safe('shotsOffHome');
+        const shotsAway = safe('shotsOnTargetAway') + safe('shotsOffAway');
+        return [
+          { labelKey: 'Ball Possession', fallback: 'Ball Possession', home: possHome, away: possAway, format: 'percent', total: 100 },
+          { labelKey: 'Expected Goals', fallback: 'Expected Goals', home: estimateXg(safe('shotsOnTargetHome'), safe('shotsOffHome')), away: estimateXg(safe('shotsOnTargetAway'), safe('shotsOffAway')), format: 'decimal' },
+          { labelKey: 'Shots', fallback: 'Shots', home: shotsHome, away: shotsAway },
+          { labelKey: 'Shots on Target', fallback: 'Shots on Target', home: safe('shotsOnTargetHome'), away: safe('shotsOnTargetAway') },
+          { labelKey: 'Corner Kicks', fallback: 'Corner Kicks', home: safe('cornersHome'), away: safe('cornersAway') },
+          { labelKey: 'Fouls', fallback: 'Fouls', home: safe('foulsHome'), away: safe('foulsAway') }
+        ];
+      }
+
+      function renderMatchStatsRows(rows){
+        if (!rows.length){
+          return '<p class="muted small">No stats recorded for this match.</p>';
+        }
+        return `
+          <div class="share-stats">
+            ${rows.map(row=>{
+              const homeVal = Number(row.home) || 0;
+              const awayVal = Number(row.away) || 0;
+              const base = (typeof row.total === 'number' && row.total > 0) ? row.total : (homeVal + awayVal || 1);
+              const homePct = Math.max(0, Math.min(100, Math.round((homeVal / base) * 100)));
+              const awayPct = 100 - homePct;
+              const label = escapeHtml(t(row.labelKey || row.label, row.label || ''));
+              return `
+                <div class="stat-row">
+                  <div class="stat-value">${formatStatValue(homeVal, row.format)}</div>
+                  <div class="stat-label">
+                    <span>${label}</span>
+                    <div class="stat-bar">
+                      <div class="stat-bar-fill home" style="width:${homePct}%;"></div>
+                      <div class="stat-bar-fill away" style="width:${awayPct}%;"></div>
+                    </div>
+                  </div>
+                  <div class="stat-value">${formatStatValue(awayVal, row.format)}</div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }
+
+      function renderStatsTeamBlock(team){
+        const name = escapeHtml((team && (team.display || team.raw)) || '');
+        const classes = ['share-team'];
+        if (team.position === 'away'){
+          classes.push('away');
+        }
+        const logoSrc = team && team.logo ? team.logo : DEFAULT_LOGO;
+        const kitSrc = team && team.kit ? team.kit : DEFAULT_KIT;
+        const logoClasses = ['share-logo'];
+        const kitClasses = ['share-kit'];
+        if (!team || !team.logo || team.logo === DEFAULT_LOGO){
+          logoClasses.push('is-generic');
+        }
+        if (!team || !team.kit || team.kit === DEFAULT_KIT){
+          kitClasses.push('is-generic');
+        }
+        return `
+          <div class="${classes.join(' ')}">
+            <span class="team-name">${name}</span>
+            <div class="share-media">
+              <img src="${logoSrc}" class="${logoClasses.join(' ')}" alt="${name} logo">
+              <img src="${kitSrc}" class="${kitClasses.join(' ')}" alt="${name} kit">
+            </div>
+          </div>
+        `;
+      }
+
+      /* Recent quick matches removed */
+
+      function openMatchStats(match){
+        if (!statsOverlay || !statsBody || !match) return;
+        const teams = Array.isArray(match.teams) ? match.teams : [];
+        const homeRaw = match.homeTeam || teams[0] || 'Home';
+        const awayRaw = match.awayTeam || teams[1] || 'Away';
+        const homeTeam = getTeamMediaPayload(homeRaw);
+        const awayTeam = getTeamMediaPayload(awayRaw);
+        const eyebrow = t('SoccerFootballSim - Match Simulator', 'SoccerFootballSim - Match Simulator');
+        const title = t('Match Result', 'Match Result');
+        const subtitleParts = [];
+        subtitleParts.push(`${escapeHtml(homeTeam.display)} vs ${escapeHtml(awayTeam.display)}`);
+        if (match.date){
+          subtitleParts.push(escapeHtml(match.date));
+        }
+        const subtitle = ''; // hide subtitle/date for cleaner card
+        const statsPairs = buildMatchStatPairs(match.stats);
+        const statsSection = statsPairs.length ? renderMatchStatsRows(statsPairs) : '<p class="muted small">No stats recorded for this match.</p>';
+        statsBody.innerHTML = `
+          <div class="match-stats-card share-card">
+            <p class="eyebrow">${escapeHtml(eyebrow)}</p>
+            <h3>${escapeHtml(title)}</h3>
+            ${subtitle ? `<p class="muted small">${subtitle}</p>` : ''}
+            <div class="share-score">
+              ${renderStatsTeamBlock(homeTeam)}
+              <div class="share-scoreline">
+                <span class="team-score">${safeScoreSegment(match.homeScore)}</span>
+                <span class="dash">-</span>
+                <span class="team-score">${safeScoreSegment(match.awayScore)}</span>
+              </div>
+              ${renderStatsTeamBlock(Object.assign({}, awayTeam, { position:'away' }))}
+            </div>
+            ${statsSection}
+          </div>
+        `;
+        statsOverlay.classList.add('open');
+        statsOverlay.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeMatchStats(){
+        if (statsOverlay){
+          statsOverlay.classList.remove('open');
+          statsOverlay.setAttribute('aria-hidden', 'true');
+        }
+      }
+
+      function initAccordions(){
+        const toggles = Array.from(document.querySelectorAll('.accordion-header'));
+        if (!toggles.length) return;
+
+        function setState(btn, expand){
+          const panel = document.getElementById(btn.dataset.target);
+          btn.setAttribute('aria-expanded', expand ? 'true' : 'false');
+          if (panel){
+            panel.hidden = !expand;
+          }
+        }
+
+        toggles.forEach(btn=>{
+          setState(btn, btn.getAttribute('aria-expanded') !== 'false');
+          btn.addEventListener('click', ()=>{
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            setState(btn, !expanded);
+          });
+        });
+      }
+
+      function attachCompetitionButtons(){
+        const buttons = document.querySelectorAll('[data-comp-action]');
+        buttons.forEach(btn=>{
+          btn.addEventListener('click', ()=>{
+            const action = btn.dataset.compAction;
+            const type = btn.dataset.compType;
+            const id = btn.dataset.compId;
+            if (!action || !type || !id) return;
+            if (action === 'delete'){
+              if (!confirm('Delete this competition? This cannot be undone.')) return;
+              deleteCompetition(type, id);
+            } else if (action === 'reset'){
+              if (!confirm('Reset all results for this competition?')) return;
+              resetCompetition(type, id);
+            }
+          });
+        });
+      }
+
+      function deleteCompetition(type, id){
+        if (MS.competitions && typeof MS.competitions.deleteCompetition === 'function'){
+          MS.competitions.deleteCompetition(type, id);
+          refreshUserFromStorage();
+          return;
+        }
+        const listKey = type === 'cup' ? 'createdCups' : 'createdLeagues';
+        u[listKey] = (u[listKey] || []).filter(entry => entry.id !== id);
+        if (type === 'cup' && MS && typeof MS.clearLastCupSelection === 'function'){
+          MS.clearLastCupSelection(id);
+        } else if (type === 'league' && MS && typeof MS.clearLastLeagueSelection === 'function'){
+          MS.clearLastLeagueSelection(id);
+        } else if (typeof localStorage !== 'undefined'){
+          const storeKey = type === 'cup' ? 'MS_LAST_CUP' : 'MS_LAST_LEAGUE';
+          try{
+            if (localStorage.getItem(storeKey) === id){
+              localStorage.removeItem(storeKey);
+            }
+          }catch(err){}
+          try{
+            if (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(storeKey) === id){
+              sessionStorage.removeItem(storeKey);
+            }
+          }catch(err){}
+        }
+        if (typeof MS.incrementWeekly === 'function'){
+          MS.incrementWeekly(u, type);
+        }
+        MS.saveUser(u);
+        renderCompetitions();
+      }
+
+      function resetCompetition(type, id){
+        if (MS.competitions && typeof MS.competitions.resetCompetition === 'function'){
+          MS.competitions.resetCompetition(type, id);
+          refreshUserFromStorage();
+          return;
+        }
+        if (!window.MS){
+          alert('Reset unavailable.');
+          return;
+        }
+        if (type === 'cup'){
+          const cup = (u.createdCups || []).find(c=>c.id === id);
+          if (!cup || typeof MS.generateCupFixtures !== 'function') return;
+          cup.fixtures = MS.generateCupFixtures(cup.teams || [], {
+            twoLegged: cup.twoLegged,
+            format: cup.format,
+            groupSize: cup.groupSize,
+            groupQualifiers: cup.groupQualifiers
+          });
+          if (MS.competitions && typeof MS.competitions.ensureRunHistoryForEntry === 'function'){
+            MS.competitions.ensureRunHistoryForEntry(cup);
+            MS.competitions.beginRunForEntry(cup);
+          } else {
+            cup.runHistory = Array.isArray(cup.runHistory) ? cup.runHistory : [];
+            cup.runHistory.push({
+              teams: (cup.teams || []).map(team=>team.name),
+              winner: null,
+              startedAt: Date.now()
+            });
+            if (cup.runHistory.length > 50){
+              cup.runHistory = cup.runHistory.slice(-50);
+            }
+          }
+          cup.champion = null;
+        } else {
+          const league = (u.createdLeagues || []).find(l=>l.id === id);
+          if (!league || typeof MS.generateLeagueFixtures !== 'function') return;
+          league.fixtures = MS.generateLeagueFixtures(league.teams || [], league.type || 'single');
+          league.standings = {};
+          if (MS.competitions && typeof MS.competitions.ensureRunHistoryForEntry === 'function'){
+            MS.competitions.ensureRunHistoryForEntry(league);
+            MS.competitions.beginRunForEntry(league);
+          } else {
+            league.runHistory = Array.isArray(league.runHistory) ? league.runHistory : [];
+            league.runHistory.push({
+              teams: (league.teams || []).map(team=>team.name),
+              winner: null,
+              startedAt: Date.now()
+            });
+            if (league.runHistory.length > 50){
+              league.runHistory = league.runHistory.slice(-50);
+            }
+          }
+          league.champion = null;
+        }
+        MS.saveUser(u);
+        renderCompetitions();
+      }
+
+      function refreshUserFromStorage(){
+        const latest = MS.getCurrentUser();
+        if (!latest) return;
+        u = latest;
+        renderBadge();
+        renderLimits();
+        renderCustomTeams();
+        renderCompetitions();
+        updateLogoutVisibility();
+      }
+
+      renderBadge();
+      renderLimits();
+      renderCustomTeams();
+      renderCompetitions();
+      initAccordions();
+      updateLogoutVisibility();
+
+      if (logoutBtn){
+        logoutBtn.addEventListener('click', (e)=>{
+          if (isGuestUser()){
+            return;
+          }
+          e.preventDefault();
+          MS.signOut();
+          window.location.href = 'index.html';
+        });
+      }
+
+      if (statsClose){
+        statsClose.addEventListener('click', closeMatchStats);
+      }
+      if (statsOverlay){
+        statsOverlay.addEventListener('click', (evt)=>{
+          if (evt.target === statsOverlay){
+            closeMatchStats();
+          }
+        });
+      }
+
+      window.addEventListener('ms:user-updated', ()=>{
+        refreshUserFromStorage();
+        updateLogoutVisibility();
+      });
+      window.addEventListener('storage', (evt)=>{
+        if (evt.key === 'MS_USER_VERSION'){
+          refreshUserFromStorage();
+          updateLogoutVisibility();
+        }
+      });
+      document.addEventListener('msi18n:change', ()=>{
+        renderCustomTeams();
+      });
+    })();
+  </script>
+
+  <script>
+    (function(){
+      function bindDevButtons(){
+        const activate = document.getElementById('devPremiumActivate');
+        const reset = document.getElementById('devPremiumReset');
+        function ensureHelper(fnName){
+          if (!window.MS || typeof window.MS[fnName] !== 'function'){
+            alert('Dev helpers are unavailable in this build.');
+            return null;
+          }
+          return window.MS;
+        }
+        if (activate){
+          activate.addEventListener('click', ()=>{
+            const ms = ensureHelper('devActivatePremium');
+            if (ms){
+              ms.devActivatePremium();
+            }
+          });
+        }
+        if (reset){
+          reset.addEventListener('click', ()=>{
+            const ms = ensureHelper('devResetTier');
+            if (ms){
+              ms.devResetTier();
+            }
+          });
+        }
+      }
+      if (document.readyState === 'loading'){
+        document.addEventListener('DOMContentLoaded', bindDevButtons);
+      } else {
+        bindDevButtons();
+      }
+    })();
+  </script>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

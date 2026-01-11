@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Score | SoccerFootballSim</title>
+  <link rel="icon" href="../websitelogo/soccer-football-sim-icon.svg" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous" />
+  <script type="module" crossorigin src="https://widgets.api-sports.io/3.1.0/widgets.js"></script>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+  <nav class="header navbar navbar-expand-lg bg-body-tertiary sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim logo" class="brand-logo" id="main-logo">
+        <span>SoccerFootballSim · LiveScore</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0"></ul>
+        <div class="ms-lg-auto">
+          <div class="premium-badge">
+            <img src="../assets/badges/premium-badge.png" alt="Premium crown" class="account-chip-crown">
+            <span class="label">Premium Member</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="live-header">
+    <div class="live-header__label">LIVE MATCH HUB</div>
+    <h1 class="live-header__title">Track real-time scores, fixtures, and league standings.</h1>
+    <p class="live-header__body">
+      Bookmark matchups worth following, explore trending fixtures, and inspect tables
+      without leaving <span>SoccerFootballSim</span>.
+    </p>
+  </section>
+
+  <div class="content p-3">
+    <div class="row">
+
+      <div class="col-3">
+        <div id="leagues-list" class="card text-bg-light border-light">
+          <div class="card-body p-0">
+            <api-sports-widget data-type="leagues"></api-sports-widget>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5">
+        <div id="games-list" class="card text-bg-light border-light">
+          <div class="card-body p-0">
+            <div id="games-list">
+              <api-sports-widget data-type="games"></api-sports-widget>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4">
+
+        <div id="game-content" class="card text-bg-light border-light">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span class="fw-semibold">Details</span>
+            <button type="button" id="close-detail" class="btn-close detail-close" aria-label="Close"></button>
+          </div>
+          <div id="detail-content" class="card-body p-0">
+            <div class="text-center text-muted py-3">Select a game, standings, or player to view details.</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Config widget -->
+  <api-sports-widget data-type="config" data-sport="football" data-key="b8fe98774b2cd8aadaf18d23a0d39739"
+    data-lang="en" data-theme="white" data-show-error="false" data-show-logos="true" data-refresh="20"
+    data-favorite="true" data-player-trophies="true" data-standings="true" data-player-injuries="true"
+    data-team-squad="true" data-team-statistics="true" data-player-statistics="true" data-tab="games"
+    data-game-tab="statistics" data-target-player="#detail-content" data-target-league="#games-list"
+    data-target-team="#detail-content" data-target-game="#detail-content" data-target-standings="#detail-content">
+  </api-sports-widget>
+
+  <section class="content p-3 live-scores">
+    <div class="card text-bg-light border-light">
+      <div class="card-body">
+        <form id="live-form" class="row g-2 align-items-end">
+          <div class="col-sm-4">
+            <label class="form-label" for="live-date">Match Date</label>
+            <input type="date" class="form-control" id="live-date" name="date" required />
+          </div>
+          <div class="col-sm-3">
+            <button type="submit" class="btn btn-primary w-100">Load Matches</button>
+          </div>
+        </form>
+        <p id="live-status" class="text-muted small mt-3">Select a date to view fixtures.</p>
+        <p id="timezone-indicator" class="text-muted small mb-1"></p>
+
+        <div class="live-filters d-flex flex-wrap gap-2 mt-3">
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="filter-live">Live Now</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="filter-top10">Top 10 Leagues</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="filter-reset">Reset Filters</button>
+        </div>
+
+        <div class="row mt-4 gy-4">
+          <div class="col-lg-6">
+            <h5 class="text-uppercase text-muted small">Match of the Day</h5>
+            <div id="motd" class="motd-card">Waiting for fixtures...</div>
+          </div>
+          <div class="col-lg-6">
+            <h5 class="text-uppercase text-muted small">Trending Fixtures</h5>
+            <div id="trending-list" class="trending-list text-muted">No trending fixtures yet.</div>
+          </div>
+        </div>
+
+        <h5 class="text-uppercase text-muted small mt-4">Full Fixture List</h5>
+        <div id="live-matches" class="live-matches mt-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content p-3 standings-section">
+    <div class="card text-bg-light border-light">
+      <div class="card-body">
+        <form id="standings-form" class="row g-2 align-items-end">
+          <div class="col-sm-4">
+            <label class="form-label" for="standings-league">League ID</label>
+            <input type="number" class="form-control" id="standings-league" name="league" min="1" required />
+          </div>
+          <div class="col-sm-3">
+            <label class="form-label" for="standings-season">Season</label>
+            <input type="number" class="form-control" id="standings-season" name="season" min="2000" required />
+          </div>
+          <div class="col-sm-3">
+            <button type="submit" class="btn btn-secondary w-100">Load Standings</button>
+          </div>
+        </form>
+        <p id="standings-status" class="text-muted small mt-3">Select a league and season to view standings.</p>
+        <div id="standings-table" class="mt-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const API_KEY = 'b8fe98774b2cd8aadaf18d23a0d39739';
+    const TOP10_LEAGUES = [39, 140, 135, 78, 61, 2, 3, 94, 99, 88];
+    const LIVE_STATUS_CODES = ['1H', '2H', 'ET', 'P'];
+    const USER_TIMEZONE = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    let originalMatches = [];
+    const matchCache = new Map();
+
+    document.addEventListener('click', function (event) {
+
+      if (!event.target.matches('.nav-link')) return
+      event.preventDefault()
+
+      let sport = event.target.getAttribute('data-sport')
+
+      let widget = document.querySelector('api-sports-widget[data-type="config"]');
+      widget.setAttribute('data-sport', sport);
+
+      let leagues = document.querySelector('api-sports-widget[data-type="leagues"]');
+      leagues.innerHTML = ''
+      leagues.setAttribute('data-sport', sport)
+      leagues.connectedCallback()
+
+      let games = document.querySelector('api-sports-widget[data-type="games"]');
+      games.innerHTML = ''
+      games.setAttribute('data-sport', sport)
+      games.connectedCallback()
+
+      let game = document.querySelector('api-sports-widget[data-type="game"]');
+      game.innerHTML = ''
+      game.setAttribute('data-sport', sport)
+      game.connectedCallback()
+
+      window.document.dispatchEvent(new Event('DOMContentLoaded', {
+        bubbles: true,
+        cancelable: true
+      }));
+    })
+
+    document.addEventListener('click', function (event) {
+      const button = event.target.closest('.simulate-match');
+      if (!button) return;
+      event.preventDefault();
+
+      const fixtureId = button.getAttribute('data-fixture');
+      if (!fixtureId) return;
+
+      const match = matchCache.get(fixtureId) || originalMatches.find((m) => String(m.fixture?.id) === fixtureId);
+      if (!match) {
+        alert('Match data unavailable for simulation.');
+        return;
+      }
+
+      simulateMatch(match);
+    });
+
+    const liveForm = document.getElementById('live-form');
+    const liveDateInput = document.getElementById('live-date');
+    const liveStatus = document.getElementById('live-status');
+    const liveMatches = document.getElementById('live-matches');
+    const filterLiveBtn = document.getElementById('filter-live');
+    const filterTop10Btn = document.getElementById('filter-top10');
+    const filterResetBtn = document.getElementById('filter-reset');
+    const closeDetailBtn = document.getElementById('close-detail');
+    const timezoneIndicator = document.getElementById('timezone-indicator');
+    const gameContent = document.getElementById('game-content');
+    const detailContent = document.getElementById('detail-content');
+    const configWidget = document.querySelector('api-sports-widget[data-type="config"]');
+    const gamesWidget = document.querySelector('api-sports-widget[data-type="games"]');
+
+    if (closeDetailBtn) {
+      closeDetailBtn.addEventListener('click', () => {
+        if (detailContent) {
+          detailContent.innerHTML = '';
+        }
+        if (gameContent) {
+          gameContent.classList.add('d-none');
+        }
+      });
+    }
+
+    if (detailContent && gameContent) {
+      const detailObserver = new MutationObserver(() => {
+        if (detailContent.innerHTML.trim().length === 0) {
+          return;
+        }
+        gameContent.classList.remove('d-none');
+      });
+      detailObserver.observe(detailContent, { childList: true, subtree: true });
+    }
+
+    function refreshWidgetDates() {
+      const today = getLocalISODate();
+
+      if (configWidget) {
+        configWidget.setAttribute('data-timezone', USER_TIMEZONE);
+        configWidget.setAttribute('data-date', today);
+        if (typeof configWidget.connectedCallback === 'function') {
+          configWidget.connectedCallback();
+        }
+      }
+
+      if (gamesWidget) {
+        gamesWidget.setAttribute('data-date', today);
+        if (typeof gamesWidget.connectedCallback === 'function') {
+          gamesWidget.connectedCallback();
+        }
+      }
+    }
+
+    refreshWidgetDates();
+
+    if (timezoneIndicator) {
+      timezoneIndicator.textContent = `Kickoff times shown in ${USER_TIMEZONE.replace(/_/g, ' ')}`;
+    }
+
+    function getLocalISODate(date = new Date()) {
+      const tzOffset = date.getTimezoneOffset() * 60000;
+      return new Date(date.getTime() - tzOffset).toISOString().split('T')[0];
+    }
+
+    if (liveForm && liveDateInput) {
+      const today = getLocalISODate();
+      liveDateInput.value = today;
+
+      liveForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        loadLiveScores(liveDateInput.value);
+      });
+    }
+
+    const standingsForm = document.getElementById('standings-form');
+    const standingsLeague = document.getElementById('standings-league');
+    const standingsSeason = document.getElementById('standings-season');
+    const standingsStatus = document.getElementById('standings-status');
+    const standingsTable = document.getElementById('standings-table');
+
+    if (standingsForm && standingsLeague && standingsSeason && standingsStatus && standingsTable) {
+      standingsLeague.value = 39;
+      standingsSeason.value = new Date().getFullYear();
+      loadStandings(standingsLeague.value, standingsSeason.value);
+
+      standingsForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        loadStandings(standingsLeague.value, standingsSeason.value);
+      });
+    }
+
+    function cacheMatches(matches) {
+      matchCache.clear();
+      matches.forEach((match) => {
+        const id = match.fixture?.id;
+        if (id !== undefined && id !== null) {
+          matchCache.set(String(id), match);
+        }
+      });
+    }
+
+    async function loadLiveScores(date) {
+      if (!date) return;
+      if (liveStatus) {
+        liveStatus.textContent = 'Loading matches...';
+      }
+      if (liveMatches) {
+        liveMatches.innerHTML = '';
+      }
+
+      const url = `https://api-football-v1.p.rapidapi.com/v3/fixtures?date=${date}`;
+
+      try {
+        const res = await fetch(url, {
+          headers: {
+            'X-RapidAPI-Key': API_KEY,
+            'X-RapidAPI-Host': 'api-football-v1.p.rapidapi.com'
+          }
+        });
+
+        if (!res.ok) {
+          if (liveStatus) {
+            liveStatus.textContent = `API Error: ${res.status}`;
+          }
+          return;
+        }
+
+        const data = await res.json();
+        const fixtures = data.response || [];
+
+        originalMatches = fixtures;
+        cacheMatches(fixtures);
+        renderLiveMatches(fixtures);
+        renderTrending(fixtures);
+        renderMOTD(fixtures);
+
+        if (liveStatus) {
+          liveStatus.textContent = fixtures.length
+            ? `Showing ${fixtures.length} matches on ${date}`
+            : 'No games available for this date.';
+        }
+      } catch (e) {
+        if (liveStatus) {
+          liveStatus.textContent = 'Network error loading matches.';
+        }
+      }
+    }
+
+    async function loadTodayMatches() {
+      const today = getLocalISODate();
+      const url = `https://api-football-v1.p.rapidapi.com/v3/fixtures?date=${today}`;
+
+      try {
+        const res = await fetch(url, {
+          headers: {
+            'X-RapidAPI-Key': API_KEY,
+            'X-RapidAPI-Host': 'api-football-v1.p.rapidapi.com'
+          }
+        });
+
+        if (!res.ok) {
+          if (liveStatus) {
+            liveStatus.textContent = `API Error: ${res.status}`;
+          }
+          return;
+        }
+
+        const data = await res.json();
+        const matches = data.response || [];
+
+        originalMatches = matches;
+        cacheMatches(matches);
+        renderLiveMatches(matches);
+        renderTrending(matches);
+        renderMOTD(matches);
+
+        if (liveStatus) {
+          liveStatus.textContent = matches.length
+            ? `Showing ${matches.length} matches on ${today}`
+            : 'No games available for today.';
+        }
+
+        if (liveDateInput) {
+          liveDateInput.value = today;
+        }
+      } catch (err) {
+        console.error(err);
+        if (liveStatus) {
+          liveStatus.textContent = 'Could not load matches.';
+        }
+      }
+    }
+
+    function renderLiveMatches(fixtures) {
+      if (!liveMatches) return;
+      liveMatches.innerHTML = '';
+
+      if (!fixtures || fixtures.length === 0) {
+        liveMatches.innerHTML = '<p class="text-muted small mb-0">No matches to display.</p>';
+        return;
+      }
+
+      fixtures.forEach((fixture) => {
+        const match = document.createElement('div');
+        match.className = 'match-card';
+
+        const kickoff = new Date(fixture.fixture.date);
+        const home = fixture.teams.home?.name || 'Home';
+        const away = fixture.teams.away?.name || 'Away';
+        const homeScore = fixture.goals.home ?? '-';
+        const awayScore = fixture.goals.away ?? '-';
+        const status = fixture.fixture.status?.long || 'Scheduled';
+        const fixtureId = fixture.fixture?.id;
+        const simulateButton = fixtureId ? `
+            <div class="match-actions">
+              <button type="button" class="btn btn-sm btn-warning simulate-match" data-fixture="${fixtureId}">
+                Simulate This Match
+              </button>
+            </div>
+          ` : '';
+
+        match.innerHTML = `
+          <div class="teams">
+            <span>${home}</span>
+            <span>${homeScore} - ${awayScore}</span>
+            <span>${away}</span>
+          </div>
+          <div class="meta">
+            ${kickoff.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short', timeZone: USER_TIMEZONE })} · ${status}
+          </div>
+          ${simulateButton}
+        `;
+
+        liveMatches.appendChild(match);
+      });
+    }
+
+    function rateMatch(match) {
+      const homeGoals = match.goals?.home ?? 0;
+      const awayGoals = match.goals?.away ?? 0;
+      let score = 0;
+
+      score += (homeGoals + awayGoals) * 10;
+      score += (5 - Math.abs(homeGoals - awayGoals)) * 5;
+
+      if (LIVE_STATUS_CODES.includes(match.fixture?.status?.short)) {
+        score += 40;
+      }
+
+      if (match.league?.id && TOP10_LEAGUES.includes(match.league.id)) {
+        score += 20;
+      }
+
+      return score;
+    }
+
+    function matchCard(match) {
+      const homeTeam = match.teams?.home?.name || 'Home';
+      const awayTeam = match.teams?.away?.name || 'Away';
+      const homeScore = match.goals?.home ?? '-';
+      const awayScore = match.goals?.away ?? '-';
+      const status = match.fixture?.status?.long || 'Scheduled';
+      const elapsed = match.fixture?.status?.elapsed ?? 0;
+      const leagueName = match.league?.name || 'League';
+      const kickoff = match.fixture?.date
+        ? new Date(match.fixture.date).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short', timeZone: USER_TIMEZONE })
+        : 'TBD';
+      const fixtureId = match.fixture?.id;
+      const simulateButton = fixtureId ? `
+          <div class="match-actions">
+            <button type="button" class="btn btn-sm btn-outline-warning simulate-match" data-fixture="${fixtureId}">
+              Simulate This Match
+            </button>
+          </div>
+        ` : '';
+
+      return `
+        <div class="match-card">
+          <div class="match-league">${leagueName}</div>
+          <div class="match-teams">${homeTeam} ${homeScore} - ${awayScore} ${awayTeam}</div>
+          <div class="match-time">${status} · ${elapsed}' · ${kickoff}</div>
+          ${simulateButton}
+        </div>
+      `;
+    }
+
+    function renderMOTD(matches) {
+      const motdContainer = document.getElementById('motd');
+      if (!motdContainer) return;
+
+      if (!matches || !matches.length) {
+        motdContainer.innerHTML = '<p class="text-muted small mb-0">No matches today.</p>';
+        return;
+      }
+
+      const best = matches
+        .map((m) => ({ ...m, rating: rateMatch(m) }))
+        .sort((a, b) => b.rating - a.rating)[0];
+
+      const kickoffTime = best.fixture?.date
+        ? new Date(best.fixture.date).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short', timeZone: USER_TIMEZONE })
+        : 'TBD';
+
+      const fixtureId = best.fixture?.id;
+      const simulateButton = fixtureId ? `
+          <div class="text-end mt-3">
+            <button type="button" class="btn btn-warning simulate-match" data-fixture="${fixtureId}">Simulate This Match</button>
+          </div>
+        ` : '';
+
+      motdContainer.innerHTML = `
+        <div class="motd-card">
+          <h3>${best.league?.name || 'League'}</h3>
+          <h2>${best.teams?.home?.name || 'Home'} ${best.goals?.home ?? '-'} - ${best.goals?.away ?? '-'} ${best.teams?.away?.name || 'Away'}</h2>
+          <p>Status: ${best.fixture?.status?.long || 'Scheduled'}</p>
+          <p>Kick-off: ${kickoffTime} (${USER_TIMEZONE})</p>
+          ${simulateButton}
+        </div>
+      `;
+    }
+
+    function renderTrending(matches) {
+      const trendingContainer = document.getElementById('trending-list');
+      if (!trendingContainer) return;
+
+      if (!matches || !matches.length) {
+        trendingContainer.innerHTML = '<p class="text-muted small mb-0">No trending fixtures.</p>';
+        return;
+      }
+
+      const sorted = matches
+        .map((m) => ({ ...m, rating: rateMatch(m) }))
+        .sort((a, b) => b.rating - a.rating)
+        .slice(0, 5);
+
+      trendingContainer.innerHTML = sorted.map(matchCard).join('');
+    }
+
+    if (filterLiveBtn) {
+      filterLiveBtn.addEventListener('click', () => {
+        const liveOnly = originalMatches.filter((m) => LIVE_STATUS_CODES.includes(m.fixture?.status?.short));
+        renderLiveMatches(liveOnly);
+        renderTrending(liveOnly);
+        renderMOTD(liveOnly);
+        if (liveStatus) {
+          liveStatus.textContent = `Showing ${liveOnly.length} live matches.`;
+        }
+      });
+    }
+
+    if (filterTop10Btn) {
+      filterTop10Btn.addEventListener('click', () => {
+        const top10Only = originalMatches.filter((m) => m.league?.id && TOP10_LEAGUES.includes(m.league.id));
+        renderLiveMatches(top10Only);
+        renderTrending(top10Only);
+        renderMOTD(top10Only);
+        if (liveStatus) {
+          liveStatus.textContent = `Top leagues: ${top10Only.length} matches.`;
+        }
+      });
+    }
+
+    if (filterResetBtn) {
+      filterResetBtn.addEventListener('click', () => {
+        renderLiveMatches(originalMatches);
+        renderTrending(originalMatches);
+        renderMOTD(originalMatches);
+        if (liveStatus) {
+          liveStatus.textContent = originalMatches.length
+            ? `Showing ${originalMatches.length} matches.`
+            : 'No matches loaded yet.';
+        }
+      });
+    }
+
+    async function loadStandings(leagueId, season) {
+      if (!leagueId || !season) return;
+      standingsStatus.textContent = 'Loading standings...';
+      standingsTable.innerHTML = '';
+
+      const url = `https://api-football-v1.p.rapidapi.com/v3/standings?league=${leagueId}&season=${season}`;
+
+      try {
+        const res = await fetch(url, {
+          headers: {
+            'X-RapidAPI-Key': API_KEY,
+            'X-RapidAPI-Host': 'api-football-v1.p.rapidapi.com'
+          }
+        });
+
+        if (!res.ok) {
+          standingsStatus.textContent = `API Error: ${res.status}`;
+          return;
+        }
+
+        const data = await res.json();
+
+        if (!data.response.length) {
+          standingsStatus.textContent = 'No standings data.';
+          return;
+        }
+
+        const table = data.response[0].league.standings[0];
+        renderStandings(table);
+        standingsStatus.textContent = `Standings for league ${leagueId} - ${season}`;
+      } catch (e) {
+        standingsStatus.textContent = 'Error loading standings.';
+      }
+    }
+
+    function renderStandings(rows) {
+      if (!rows || !rows.length) return;
+
+      const table = document.createElement('table');
+      table.className = 'standings-table table table-sm';
+      table.innerHTML = `
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Team</th>
+            <th>MP</th>
+            <th>W</th>
+            <th>D</th>
+            <th>L</th>
+            <th>GD</th>
+            <th>Pts</th>
+          </tr>
+        </thead>
+      `;
+
+      const body = document.createElement('tbody');
+
+      rows.forEach((row) => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${row.rank}</td>
+          <td>${row.team?.name || 'Team'}</td>
+          <td>${row.all?.played ?? '-'}</td>
+          <td>${row.all?.win ?? '-'}</td>
+          <td>${row.all?.draw ?? '-'}</td>
+          <td>${row.all?.lose ?? '-'}</td>
+          <td>${row.goalsDiff ?? '-'}</td>
+          <td>${row.points ?? '-'}</td>
+        `;
+        body.appendChild(tr);
+      });
+
+      table.appendChild(body);
+      standingsTable.innerHTML = '';
+      standingsTable.appendChild(table);
+    }
+
+    function simulateMatch(match) {
+      const home = match.teams?.home?.name || 'Home';
+      const away = match.teams?.away?.name || 'Away';
+      if (window.SoccerFootballSimEngine?.simulate) {
+        window.SoccerFootballSimEngine.simulate(match);
+      } else if (window.SoccerFootballSim?.simulate) {
+        window.SoccerFootballSim.simulate(match);
+      } else {
+        console.log('SoccerFootballSim payload', match);
+        alert(`Simulation triggered for ${home} vs ${away}. Connect SoccerFootballSim engine to process this match.`);
+        return;
+      }
+
+      if (liveStatus) {
+        liveStatus.textContent = `Simulating ${home} vs ${away}...`;
+      }
+    }
+
+    loadTodayMatches();
+  </script>
+
+</body>
+
+</html>

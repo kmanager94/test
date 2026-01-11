@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<!-- Google tag (gtag.js) -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Cup Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme-ios.css" />
+<link rel="stylesheet" href="css/search.css" />
+  <link rel="stylesheet" href="css/i18n.css">
+  <link rel="canonical" href="https://soccerfootballsim.com/create_cup.html" />
+</head>
+<body class="cup-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="cup-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+<nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+        <a href="champions-league-simulator.html" data-i18n="Champions League">Champions League</a>
+
+        <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+        <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+        <a href="cup.html" class="active" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" id="loginLink" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+    <div class="card">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="cup-create">Create Cup</button>
+        <button class="tab-btn" data-tab="cup-fixtures">Cup Fixtures</button>
+        <button class="tab-btn" data-tab="cup-standings">Standings</button>
+      </div>
+
+      <section class="tab-pane active" data-pane="cup-create">
+        <div class="builder-layout">
+          <aside class="card builder-sidebar">
+            <h2>Create Cup</h2>
+
+            <label for="cupName">Cup Name</label>
+            <input id="cupName" placeholder="My Cup 2025">
+
+            <label for="cupFormat">Format</label>
+            <select id="cupFormat">
+              <option value="knockout">Knockout</option>
+              <option value="groups_knockout">Groups + Knockout</option>
+            </select>
+
+            <div id="groupSettings" class="group-settings hidden">
+              <label for="groupSizeSelect">Teams per Group</label>
+              <select id="groupSizeSelect">
+                <option value="3">3 teams</option>
+                <option value="4" selected>4 teams</option>
+                <option value="8">8 teams</option>
+                <option value="10">10 teams</option>
+              </select>
+
+              <label for="groupQualifiersSelect">Qualifiers per Group</label>
+              <select id="groupQualifiersSelect">
+                <option value="1">Top 1 advances</option>
+                <option value="2" selected>Top 2 advance</option>
+                <option value="3">Top 3 advance</option>
+                <option value="4">Top 4 advance</option>
+              </select>
+              <p class="muted small">Knockout bracket auto-fills once group matches finish.</p>
+            </div>
+
+            <label for="twoLegged">Two-Legged Ties</label>
+            <select id="twoLegged">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+
+            <div class="god-mode-toggle">
+              <label>
+                <input type="checkbox" id="cupGodModeToggle" disabled>
+                <span data-i18n="Enable God Mode">Enable God Mode</span>
+              </label>
+              <p class="muted small" id="godModeToggleHint" data-i18n="Drag picked teams into custom groups to mirror real tournaments.">Drag picked teams into custom groups to mirror real tournaments.</p>
+              <div class="god-mode-mode-select">
+                <label>
+                  <input type="radio" name="godModeType" value="groups" id="godModeTypeGroups" checked>
+                  <span data-i18n="Groups">Groups</span>
+                </label>
+                <label>
+                  <input type="radio" name="godModeType" value="knockout" id="godModeTypeKnockout">
+                  <span data-i18n="Knockouts">Knockouts</span>
+                </label>
+              </div>
+            </div>
+
+            <p class="selected-label">Picked Teams</p>
+            <div id="selectedCupTeams" class="chips stacked"></div>
+
+            <button class="btn btn-primary full" id="createCupBtn" type="button">Create Cup</button>
+          </aside>
+
+          <section class="card builder-picker">
+            <div class="picker-head">
+              <div>
+                <h3>Add Teams</h3>
+                <p class="muted small">Browse the full database and click “Add Team” to send clubs to the list on the left.</p>
+              </div>
+              <div class="picker-tools">
+                <input id="teamSearchCup" class="picker-search" placeholder="Search team..." autocomplete="off" data-clear-after-select="true">
+                <span class="badge muted">Tap teams → Add Team</span>
+              </div>
+            </div>
+            <div id="teamResultsCup" class="results results-stretch"></div>
+
+            <div id="godModeBoard" class="god-mode-board hidden">
+              <div class="god-mode-header">
+                <div>
+                  <h4 data-i18n="God Mode Workspace">God Mode Workspace</h4>
+                  <p class="muted small" id="godModeStatus" data-i18n="Enable God Mode to start assigning teams.">Enable God Mode to start assigning teams.</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-reset" id="godModeResetBtn" data-i18n="Reset Board">Reset Board</button>
+              </div>
+              <div class="god-mode-pool">
+                <div class="god-mode-column-head" data-i18n="Unassigned Teams">Unassigned Teams</div>
+                <div class="god-mode-list" id="godModePool" data-drop-target="pool"></div>
+              </div>
+              <div class="god-mode-groups" id="godModeGroups"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="tab-pane" data-pane="cup-fixtures">
+        <div class="fixture-card">
+          <h2>Cup Fixtures</h2>
+          <p class="muted small">Select a cup to view its knockout path.</p>
+          <label for="cupSelect">Cup</label>
+          <select id="cupSelect"></select>
+          <p id="cupMeta" class="muted small"></p>
+          <div class="bracket-card">
+            <h3>Bracket View</h3>
+            <div id="cupBracket" class="bracket-wrapper"></div>
+          </div>
+          <div class="god-mode-toggle" id="bracketGodWrap">
+            <label>
+              <input type="checkbox" id="cupBracketGodMode" disabled>
+              <span>God Mode (custom knockout matchups)</span>
+            </label>
+            <p class="muted small">Reorder knockouts, lock in real matchups, and define quarter/semi paths before playing.</p>
+          </div>
+          <div id="cupBracketEditor" class="god-mode-board hidden"></div>
+          <div id="cupFixtureList" class="fixture-list"></div>
+        </div>
+      </section>
+
+      <section class="tab-pane" data-pane="cup-standings">
+        <div class="fixture-card">
+          <h2>Group Standings</h2>
+          <p class="muted small">Group tables will appear here for cups that include a group stage.</p>
+          <label for="cupStandingsSelect">Cup</label>
+          <select id="cupStandingsSelect"></select>
+          <div id="cupStandings" class="fixture-list"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/usertype.js"></script>
+  <script src="js/competitions.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/live_sim.js"></script>
+  <script src="js/cup_system.js"></script>
+  <script src="js/fixtures.js"></script>
+  <script src="js/search_teams.js"></script>
+  <script src="js/tournaments.js"></script>
+  <script src="js/team_modal.js"></script>
+  <script>
+    (function(){
+      const hasMs = typeof MS !== 'undefined';
+      const isGuest = hasMs && typeof MS.isGuest === 'function'
+        ? MS.isGuest()
+        : !(hasMs && typeof MS.getCurrentUser === 'function' && MS.getCurrentUser());
+      const u = (!isGuest && MS.getCurrentUser) ? MS.getCurrentUser() : { userType: 'guest' };
+      const loginLink = document.getElementById('loginLink');
+      function setLoginText(key, fallback){
+        if (!loginLink) return;
+        const translator = window.MSI18N && typeof window.MSI18N.translate === 'function'
+          ? window.MSI18N.translate
+          : null;
+        const text = translator ? translator(key, fallback || key) : (fallback || key);
+        loginLink.textContent = text;
+        loginLink.setAttribute('data-i18n', key);
+      }
+
+      if (!isGuest && u && u.userType !== 'guest'){
+        setLoginText('Logout', 'Logout');
+        loginLink.href = '#';
+        loginLink.addEventListener('click', (e)=>{
+          e.preventDefault();
+          MS.signOut();
+          window.location.reload();
+        });
+      } else if (loginLink){
+        setLoginText('Login', 'Login');
+        loginLink.href = 'auth.html';
+      }
+      const tabButtons = document.querySelectorAll('[data-tab]');
+      const panes = document.querySelectorAll('[data-pane]');
+      let createInit = false;
+      let fixturesInit = false;
+      let standingsInit = false;
+
+      function show(tab){
+        tabButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
+        panes.forEach(pane => pane.classList.toggle('active', pane.dataset.pane === tab));
+
+        if (tab === 'cup-create' && !createInit){
+          MS.initCupCreator(u);
+          createInit = true;
+        }
+        if (tab === 'cup-fixtures' && !fixturesInit){
+          MS.initCupFixturesPage();
+          fixturesInit = true;
+        }
+        if (tab === 'cup-standings' && !standingsInit){
+          initStandingsTab();
+          standingsInit = true;
+        }
+      }
+
+      function initStandingsTab(){
+        const wrap = document.getElementById('cupStandings');
+        const select = document.getElementById('cupStandingsSelect');
+        const cups = (MS.getCurrentUser() || {}).createdCups || [];
+        const storageKey = 'MS_LAST_CUP_STANDINGS';
+
+        if (!cups.length){
+          if (select){
+            select.innerHTML = '<option>No cups yet</option>';
+            select.disabled = true;
+          }
+          wrap.innerHTML = '<p class="muted">Create a cup to see standings.</p>';
+          return;
+        }
+
+        function populateSelect(){
+          if (!select) return;
+          select.disabled = false;
+          select.innerHTML = cups.map(cup=>`<option value="${cup.id}">${cup.name}</option>`).join('');
+          const saved = typeof localStorage !== 'undefined' ? localStorage.getItem(storageKey) : null;
+          if (saved && cups.find(c=>c.id === saved)){
+            select.value = saved;
+          }
+        }
+
+        function renderSelected(){
+          const cupId = select ? select.value : cups[0].id;
+          const cup = cups.find(c=>c.id === cupId) || cups[0];
+          if (!cup){
+            wrap.innerHTML = '<p class="muted">Select a cup to view standings.</p>';
+            return;
+          }
+          if (typeof localStorage !== 'undefined'){
+            localStorage.setItem(storageKey, cup.id);
+          }
+          if (!cup.teams || cup.teams.length === 0){
+            wrap.innerHTML = `<div class="fixture-round"><h4>${cup.name}</h4><p class="muted small">No teams added yet.</p></div>`;
+            return;
+          }
+          if (cup.format !== 'groups_knockout'){
+            wrap.innerHTML = `<div class="fixture-round"><h4>${cup.name}</h4><p class="muted small">Knockout-only cup: standings not applicable.</p></div>`;
+            return;
+          }
+          const tables = (MS.computeGroupTables && cup.fixtures)
+            ? MS.computeGroupTables(cup.fixtures)
+            : [];
+          const standingsHtml = (tables && tables.length && typeof MS.renderGroupTables === 'function')
+            ? MS.renderGroupTables(tables, { qualifiers: cup.groupQualifiers || 2 })
+            : '<p class="muted small">Play group matches to generate standings.</p>';
+          wrap.innerHTML = `<div class="fixture-round"><h4>${cup.name}</h4>${standingsHtml}</div>`;
+        }
+
+        if (select && !select.dataset.bound){
+          select.addEventListener('change', renderSelected);
+          select.dataset.bound = 'true';
+        }
+
+        populateSelect();
+        renderSelected();
+      }
+
+      const valid = ['cup-create','cup-fixtures','cup-standings'];
+
+      function consumeAutoTab(){
+        if (typeof URLSearchParams === 'undefined') return null;
+        const params = new URLSearchParams(window.location.search);
+        const tab = params.get('auto');
+        if (tab && history.replaceState){
+          const newUrl = `${window.location.pathname}#${tab}`;
+          history.replaceState(null, '', newUrl);
+        }
+        return tab;
+      }
+
+      tabButtons.forEach(btn => btn.addEventListener('click', ()=>{
+        show(btn.dataset.tab);
+        if (history.replaceState){
+          history.replaceState(null, '', `#${btn.dataset.tab}`);
+        }
+      }));
+
+      window.addEventListener('hashchange', ()=>{
+        const target = window.location.hash.replace('#', '');
+        if (valid.includes(target)){
+          show(target);
+        }
+      });
+
+      const autoTab = consumeAutoTab();
+      const hash = window.location.hash.replace('#', '');
+      const initial = valid.includes(autoTab) ? autoTab : hash;
+      show(valid.includes(initial) ? initial : 'cup-create');
+    })();
+  </script>
+  <div class="match-stats-overlay" id="matchStatsOverlay" aria-hidden="true">
+    <div class="match-stats-modal" role="dialog" aria-modal="true">
+      <button id="matchStatsClose" class="match-stats-close" aria-label="Close stats">×</button>
+      <div id="matchStatsBody" class="match-stats-body"></div>
+    </div>
+  </div>
+  <div class="team-modal-overlay" id="teamModalOverlay">
+    <div class="team-modal" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+      <header>
+        <div>
+          <h3 id="teamModalTitle">Club Insights</h3>
+          <p class="muted small" id="teamModalSubtitle"></p>
+        </div>
+        <button class="team-modal-close" id="teamModalClose" aria-label="Close">×</button>
+      </header>
+      <div class="team-modal-body">
+        <div class="team-modal-media">
+          <img id="teamModalLogo" class="team-modal-logo" alt="Club logo">
+            <button class="btn btn-outline" id="teamModalLogoBtn" type="button">Update Logo</button>
+            <div class="team-modal-kits">
+              <img id="teamModalKitPreview" class="team-modal-jersey" alt="Kit preview">
+              <button class="btn btn-outline" id="teamModalKitBtn" type="button">Upload Jersey</button>
+              <input type="file" id="teamModalKitInput" accept="image/png,image/jpeg,image/svg+xml" hidden>
+            </div>
+        </div>
+        <div>
+          <div class="team-modal-section">
+            <h4>Recent Matches</h4>
+            <ul class="team-modal-list" id="teamModalRecent"></ul>
+          </div>
+          <div class="team-modal-section">
+            <h4>Competitions</h4>
+            <div class="team-modal-stats" id="teamModalStats"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/i18n.js"></script>
+  </div>
+  <script src="js/navtoggle.js"></script>
+</body>
+</html>

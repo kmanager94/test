@@ -1,0 +1,122 @@
+{
+  "Australia": [
+    "Melbourne City",
+    "Sydney FC",
+    "Melbourne Victory",
+    "Brisbane Roar",
+    "Adelaide United",
+    "Western Sydney Wanderers",
+    "Perth Glory",
+    "Central Coast Mariners",
+    "Newcastle Jets",
+    "Wellington Phoenix",
+    "Western United",
+    "Macarthur FC"
+  ],
+  "New Zealand": [
+    "Auckland City FC",
+    "Wellington Olympic",
+    "Auckland United",
+    "Christchurch United",
+    "Cashmere Technical",
+    "Napier City Rovers",
+    "Eastern Suburbs",
+    "Melville United",
+    "Petone FC",
+    "Southern United"
+  ],
+  "Fiji": [
+    "Suva FC",
+    "Ba FC",
+    "Rewa FC",
+    "Labasa FC",
+    "Nadi FC",
+    "Lautoka FC",
+    "Navua FC",
+    "Nasinu FC",
+    "Tavua FC",
+    "Tailevu Naitasiri FC"
+  ],
+  "Solomon Islands": [
+    "Laugu United",
+    "Solomon Warriors",
+    "Kossa FC",
+    "Marist FC",
+    "Real Kakamora",
+    "Southern United FC",
+    "Henderson Eels",
+    "Isabel United",
+    "Waneagu United",
+    "Honiara City"
+  ],
+  "Papua New Guinea": [
+    "Hekari United",
+    "Lae City FC",
+    "Gulf Komara FC",
+    "Port Moresby United",
+    "Tusbab Stallions",
+    "Kimbe Eagles",
+    "Morobe Wawens",
+    "Kutubu FC",
+    "Kagua Erave FC",
+    "Northern Sunam FC"
+  ],
+  "New Caledonia": [
+    "Hienghène Sport",
+    "AS Magenta",
+    "AS Lossi",
+    "SC Ne Drehu",
+    "AS Kunié",
+    "AS Wetr",
+    "AS Qanono",
+    "Tiga Sport",
+    "AS Mouli",
+    "Horizon Patho"
+  ],
+  "Tahiti": [
+    "AS Pirae",
+    "AS Dragon",
+    "AS Tefana",
+    "AS Vénus",
+    "AS Central Sport",
+    "AS Tamarii Punaruu",
+    "AS Tiare Tahiti",
+    "AS Excelsior",
+    "AS Manu Ura",
+    "AS Pueu"
+  ],
+  "Vanuatu": [
+    "Galaxy FC",
+    "Ifira Black Bird",
+    "Erakor Golden Star",
+    "Sia Raga FC",
+    "Shepherds United",
+    "Tafea FC",
+    "West Ambae FC",
+    "Malampa Revivors",
+    "Siwi FC",
+    "East Ambrym FC"
+  ],
+  "Samoa": [
+    "Lupe o le Soaga",
+    "Kiwi FC",
+    "Vaipuna SC",
+    "Vaimoso SC",
+    "Moataa SC",
+    "Togafuafua SC",
+    "Moata’a FC",
+    "Lotopa United",
+    "Sogi United",
+    "Faatoia United"
+  ],
+  "Tonga": [
+    "Veitongo FC",
+    "Ha’amoko United Youth",
+    "Lotoha’apai United",
+    "Navutoka FC",
+    "Marist FC Tonga",
+    "Kolofo’ou Noa FC",
+    "Popua FC",
+    "Lapaha FC"
+  ]
+}

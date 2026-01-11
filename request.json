@@ -1,0 +1,7 @@
+{
+  "event": {
+    "token": "TOKEN_FROM_GRECAPTCHA",
+    "expectedAction": "submit",
+    "siteKey": "6LdyyQwsAAAAAPB-aCrt6125Y4r-dPAx2D73gNIK"
+  }
+}

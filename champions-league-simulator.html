@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id=GT-5TW3RB77'+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GT-5TW3RB77');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8ET71TPR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  gtag('config', 'G-TV8ET71TPR');
+</script>
+
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    /* Page-level zoom for Champions League view (40% zoom out -> 60% scale) */
+    body.ucl-zoom {
+      zoom: 0.6;
+    }
+    @supports not (zoom: 1) {
+      body.ucl-zoom {
+        transform: scale(0.6);
+        transform-origin: top center;
+        width: calc(100% / 0.6);
+      }
+    }
+    .ucl-intro{font-size:14px;line-height:1.5;color:#374151;margin:10px 0 18px;}
+    .ucl-note{font-size:13px;color:#4b5563;margin:4px 0 12px;}
+    .team-link{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;}
+    .team-link:hover{text-decoration:underline;}
+    .cl-table th,.cl-table td{font-size:14px;}
+    .cl-team-name{font-size:15px;font-weight:700;}
+    .ucl-team-chip{font-size:15px;font-weight:700;}
+    .cl-result-line .score,.ucl-score-chip{font-size:16px;font-weight:800;}
+  </style>
+
+  <title>UEFA Champions League 2024/25 | Table, Places & Simulator</title>
+  <meta name="description" content="View the Champions League 2024/25 league-phase table with Round of 16, play-off and elimination lines, and simulate every matchday or single fixture instantly." />
+  <meta name="description:pt" content="Veja a tabela da Champions League 2024/25 com linhas de oitavas, playoffs e eliminação, e simule cada rodada ou partida individual imediatamente." />
+  <meta name="description:es" content="Consulta la tabla de la Champions League 2024/25 con líneas de octavos, play-offs y eliminación, y simula cada jornada o partido al instante." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://soccerfootballsim.com/champions-league-simulator.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="UEFA Champions League 2024/25 | Table, Places & Simulator" />
+  <meta property="og:description" content="View the Champions League 2024/25 league-phase table with Round of 16, play-off and elimination lines, and simulate every matchday or single fixture instantly." />
+  <meta property="og:image" content="https://soccerfootballsim.com/assets/seo/og-ucl.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebPage",
+    "name":"UEFA Champions League 2024/25 | Table, Places & Simulator",
+    "description":"View the Champions League 2024/25 league-phase table with Round of 16, play-off and elimination lines, and simulate every matchday or single fixture instantly.",
+    "url":"https://soccerfootballsim.com/champions-league-simulator.html",
+    "inLanguage":"en",
+    "image":"https://soccerfootballsim.com/assets/seo/og-ucl.jpg",
+    "publisher":{
+      "@type":"Organization",
+      "name":"SoccerFootballSim",
+      "url":"https://soccerfootballsim.com"
+    }
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/theme-ios.css" />
+  <script src="js/club_elo_index.js"></script>
+</head>
+<body class="ucl-zoom">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GT-5TW3RB77"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="websitelogo/soccer-football-sim-icon.svg" alt="SoccerFootballSim - Match Simulator logo" class="brand-logo">
+        <span class="brand-name">SoccerFootballSim - Match Simulator</span>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html" data-i18n="Home">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger">Play ▾</button>
+          <div class="nav-dropdown-menu">
+            <a href="quick_match.html" data-i18n="Quick Match">Quick Match</a>
+            <a href="champions-league-simulator.html" class="active" data-i18n="Champions League">Champions League</a>
+            <a href="super-league-simulator.html" data-i18n="Super League">Super League</a>
+            <a href="premier_league.html" data-i18n="Premier League">Premier League</a>
+            <a href="bundesliga.html" data-i18n="Bundesliga">Bundesliga</a>
+            <a href="ligue_1.html" data-i18n="Ligue 1">Ligue 1</a>
+            <a href="la_liga.html" data-i18n="La Liga">La Liga</a>
+            <a href="serie_a.html" data-i18n="Serie A">Serie A</a>
+            <a href="campeonato-brasileiro-2026.html" data-i18n="Campeonato Brasileiro 2026">Campeonato Brasileiro 2026</a>
+            <a href="world-cup-2026.html" data-i18n="World Cup 2026">World Cup 2026</a>
+          </div>
+        </div>
+        <a href="cup.html" data-i18n="Cup">Cup</a>
+        <a href="league.html" data-i18n="League">League</a>
+        <a href="dashboard.html" data-i18n="Dashboard">Dashboard</a>
+        <a href="auth.html" data-i18n="Login">Login</a>
+        <a href="signup.html" data-i18n="Sign Up">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+<main class="container ucl-page">
+    <a href="javascript:window.history.back()" class="back-link" data-i18n="Go Back">← Go Back</a>
+
+  <div class="ucl-top-row">
+    <div class="ucl-left-stack">
+      <section class="card ucl-hero">
+        <div class="ucl-hero-copy">
+          <p class="eyebrow" data-i18n="Real fixtures">Real fixtures</p>
+          <h1 id="ucl-h1">UEFA Champions League 2024/25</h1>
+          <div class="sub-title" id="ucl-sub">36 clubs • League Phase + Knockouts • Sim matchday or single tie</div>
+          <h2 id="ucl-format-title">League Phase Format</h2>
+          <p class="ucl-intro" id="ucl-intro">
+            Simulate every Champions League 2024/25 fixture with live standings that track the new 36-team league phase. Each club plays 8 opponents (4 home, 4 away), the top 8 advance directly to the Round of 16, 9–24 go to two-legged play-offs, and 25–36 are eliminated. Re-run matchdays, test bracket scenarios, and see how each goal shifts the table, the knockout paths, and the race for seeding.
+          </p>
+          <h3 id="ucl-top8-title">Top 8 → Round of 16</h3>
+          <p class="ucl-note" id="ucl-top8-note">Finish in the top eight to skip the play-offs and book a direct Round of 16 spot.</p>
+          <h3 id="ucl-playoff-title">Places 9–24 → Play-offs</h3>
+          <p class="ucl-note" id="ucl-playoff-note">Clubs ranked 9–24 play two-legged ties; winners join the Round of 16, losers are eliminated.</p>
+          <h3 id="ucl-elim-title">Places 25–36 → Eliminated</h3>
+          <p class="ucl-note" id="ucl-elim-note">Bottom 12 exit Europe with no fallback competition.</p>
+          <button class="btn btn-primary btn-compact" id="uclHeroPremiumBtn" style="display:none;" type="button" onclick="subscribeUser()" data-i18n="Subscribe Premium ($4.99/mo)">Subscribe Premium ($4.99/mo)</button>
+    </div>
+  </section>
+      <section class="card ucl-module" id="uclModule">
+        <div class="ucl-main-row">
+          <div class="ucl-module-col">
+            <div class="ucl-module-head">
+              <div>
+                <p class="eyebrow" data-i18n="Live 2024/25 schedule">Live 2024/25 schedule</p>
+                <h2 id="ucl-sim-title" data-i18n="Simulate any Champions League matchday">Simulate any Champions League matchday</h2>
+                <p class="muted" id="ucl-matchday-desc" data-i18n="Champions League matchday description">Pick a matchday to view every fixture, then launch a live sim for a single match or queue the whole slate.</p>
+              </div>
+              <div class="ucl-controls">
+                <label class="ucl-select">
+                  <span id="ucl-round-label" data-i18n="Matchday">Matchday</span>
+                  <select id="uclMatchdaySelect"></select>
+                </label>
+                <label class="ucl-filter">
+                  <span data-i18n="Filter clubs">Filter clubs</span>
+                  <input id="uclFilterInput" type="search" placeholder="Search by club" autocomplete="off" data-i18n="Search by club" data-i18n-attr="placeholder">
+                </label>
+                <button type="button" class="btn btn-primary ucl-day-btn" id="uclSimDayBtn" data-i18n="Simulate matchday">Simulate matchday</button>
+                <button type="button" class="btn btn-outline btn-reset" id="uclResetBtn" data-i18n="Reset Champions League">Reset Champions League</button>
+              </div>
+            </div>
+            <div id="uclMatchdayMeta" class="ucl-meta-row"></div>
+            <div id="uclFixtures" class="ucl-fixture-list"></div>
+            <p class="muted small" id="uclBatchNote"></p>
+          </div>
+        </div>
+        <div class="ucl-knockouts" id="uclKnockouts" hidden>
+          <div class="ucl-ko-head">
+            <div>
+              <p class="eyebrow" data-i18n="Knockout bracket">Knockout bracket</p>
+              <h3 data-i18n="UEFA Champions League knockout">UEFA Champions League knockout</h3>
+              <p class="muted small" data-i18n="Champions League knockout note">Top 8 jump to the Round of 16; 9–24 play a two-legged knockout play-off.</p>
+            </div>
+            <p class="muted small" id="uclKoHint" data-i18n="Finish every league match to unlock the knockout ties.">Finish every league match to unlock the knockout ties.</p>
+          </div>
+          <div id="uclKnockoutsContent"></div>
+        </div>
+      </section>
+    </div>
+    <aside class="card ucl-standings-card">
+      <h3 data-i18n="League Phase Standings">League Phase Standings</h3>
+      <div id="cl-standings"></div>
+        <div class="ucl-leader-wrap" id="uclLeaderCard">
+          <div class="ucl-module-head" style="margin-top:12px;">
+            <div>
+              <p class="eyebrow" data-i18n="League Statistics">League Statistics</p>
+              <h3 data-i18n="Top scorers & assisters">Top scorers &amp; assisters</h3>
+              <p class="muted small" data-i18n="Live sim goals and assists across league & knockouts.">Live sim goals and assists across league &amp; knockouts.</p>
+            </div>
+          </div>
+          <div class="leaderboard-grid">
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top scorers">Top scorers</h4>
+              <div id="uclTopScorers"></div>
+            </div>
+            <div class="leaderboard-card">
+              <h4 data-i18n="Top assisters">Top assisters</h4>
+              <div id="uclTopAssisters"></div>
+            </div>
+          </div>
+          <p class="muted small" id="uclStatsHint" data-i18n="Run live simulations to populate these leaderboards.">Run live simulations to populate these leaderboards.</p>
+        </div>
+      </aside>
+  </div>
+
+</main>
+
+<div class="share-overlay" id="uclStatsOverlay" aria-hidden="true">
+  <div class="share-modal" role="dialog" aria-modal="true" aria-labelledby="uclStatsTitle">
+    <button class="share-close" id="uclStatsClose" aria-label="Close stats popup">×</button>
+    <div class="share-card" id="uclShareCard">
+      <p class="eyebrow" id="uclStatsEyebrow">UEFA Champions League</p>
+      <h3 id="uclStatsTitle">Match Result</h3>
+      <p id="uclStatsMeta" class="muted small"></p>
+      <div class="share-score">
+        <div class="share-team">
+          <span class="team-name" id="uclStatsHomeName">Home</span>
+          <div class="share-media">
+            <img id="uclStatsHomeLogo" class="share-logo" alt="Home logo">
+            <img id="uclStatsHomeKit" class="share-kit" alt="Home kit">
+          </div>
+        </div>
+        <div class="share-scoreline">
+          <div class="scoreline-core">
+            <span class="team-score" id="uclStatsHomeScore">0</span>
+            <span class="dash">-</span>
+            <span class="team-score" id="uclStatsAwayScore">0</span>
+          </div>
+          <p id="uclStatsPenaltyNote" class="share-penalty-note" hidden></p>
+        </div>
+        <div class="share-team">
+          <span class="team-name" id="uclStatsAwayName">Away</span>
+          <div class="share-media">
+            <img id="uclStatsAwayLogo" class="share-logo" alt="Away logo">
+            <img id="uclStatsAwayKit" class="share-kit" alt="Away kit">
+          </div>
+        </div>
+      </div>
+      <div class="share-stats" id="uclStatsRows"></div>
+      <p id="uclStatsSummary" class="muted"></p>
+    </div>
+  </div>
+</div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-seo-links">
+        <p class="footer-seo-links-title">Football simulator guides</p>
+        <ul>
+          <li><a href="simulate-football-matches.html">Simulate Football Matches</a></li>
+          <li><a href="champions-league-simulator.html">Champions League Simulator</a></li>
+
+          <li><a href="premier_league.html">Premier League Simulator</a></li>
+          <li><a href="libertadores-simulator.html">Libertadores Simulator</a></li>
+          <li><a href="world-club-cup-simulator.html">Club World Cup Simulator</a></li>
+          <li><a href="best-football-simulators-2025.html">Best Football Simulators 2025</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/usertype.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/live_sim.js"></script>
+  <script src="js/search_teams.js"></script>
+  <script src="champions_league.js"></script>
+  <script>
+    const COPY={
+      metaDesc:{
+        en:"View the Champions League 2024/25 league-phase table with Round of 16, play-off and elimination lines, and simulate every matchday or single fixture instantly.",
+        pt:"Veja a tabela da Champions League 2024/25 com linhas de oitavas, playoffs e eliminação, e simule cada rodada ou partida individual imediatamente.",
+        es:"Consulta la tabla de la Champions League 2024/25 con líneas de octavos, play-offs y eliminación, y simula cada jornada o partido al instante."
+      },
+      h1:{en:"UEFA Champions League 2024/25",pt:"UEFA Champions League 2024/25",es:"UEFA Champions League 2024/25"},
+      subTitle:{
+        en:"36 clubs • League Phase + Knockouts • Sim matchday or single tie",
+        pt:"36 clubes • Fase de Liga + Mata-mata • Simule rodada ou jogo único",
+        es:"36 clubes • Fase de Liga + Eliminatorias • Simula jornada o partido único"
+      },
+      formatTitle:{en:"League Phase Format",pt:"Formato da Fase de Liga",es:"Formato de la Fase de Liga"},
+      intro:{
+        en:"Simulate every Champions League 2024/25 fixture with live standings that track the new 36-team league phase. Each club plays 8 opponents (4 home, 4 away), the top 8 advance directly to the Round of 16, 9–24 go to two-legged play-offs, and 25–36 are eliminated. Re-run matchdays, test bracket scenarios, and see how each goal shifts the table, the knockout paths, and the race for seeding.",
+        pt:"Simule todos os jogos da Champions League 2024/25 com uma tabela ao vivo da nova fase de liga com 36 equipes. Cada clube enfrenta 8 adversários (4 em casa, 4 fora), os 8 melhores vão direto às oitavas, 9–24 disputam playoffs em ida e volta, e 25–36 são eliminados. Refaça rodadas, teste chaves e veja como cada gol muda a tabela, o caminho do mata-mata e a briga pelas seeds.",
+        es:"Simula todos los partidos de la Champions League 2024/25 con una tabla en vivo de la nueva fase de liga de 36 equipos. Cada club juega 8 rivales (4 en casa, 4 fuera), los 8 primeros pasan directo a octavos, 9–24 van a play-offs a doble partido y 25–36 quedan eliminados. Repite jornadas, prueba cuadros y observa cómo cada gol mueve la tabla, los cruces y la pelea por los puestos de cabeza de serie."
+      },
+      top8Title:{en:"Top 8 → Round of 16",pt:"Top 8 → Oitavas de Final",es:"Top 8 → Octavos de Final"},
+      top8Note:{en:"Finish in the top eight to skip the play-offs and book a direct Round of 16 spot.",pt:"Fique entre os oito primeiros para pular os playoffs e garantir vaga direta nas oitavas.",es:"Termina en el Top 8 para saltarte los play-offs y asegurar plaza directa en octavos."},
+      playoffTitle:{en:"Places 9–24 → Play-offs",pt:"Colocações 9–24 → Playoffs",es:"Puestos 9–24 → Play-offs"},
+      playoffNote:{en:"Clubs ranked 9–24 play two-legged ties; winners join the Round of 16, losers are eliminated.",pt:"Clubes entre 9º e 24º fazem duelos de ida e volta; vencedores avançam às oitavas, perdedores são eliminados.",es:"Los clubes del 9º al 24º juegan eliminatorias a doble partido; los ganadores van a octavos, los perdedores quedan fuera."},
+      elimTitle:{en:"Places 25–36 → Eliminated",pt:"Posições 25–36 → Eliminados",es:"Puestos 25–36 → Eliminados"},
+      elimNote:{en:"Bottom 12 exit Europe with no fallback competition.",pt:"Os 12 últimos deixam a Europa sem competição alternativa.",es:"Los 12 últimos quedan fuera de Europa sin competición alternativa."},
+      simTitle:{en:"Simulate any Champions League matchday",pt:"Simule qualquer rodada da Champions League",es:"Simula cualquier jornada de la Champions League"},
+      matchdayDesc:{en:"Pick a matchday to view every fixture, then launch a live sim for a single match or queue the whole slate.",pt:"Escolha uma rodada para ver todos os confrontos, então simule um jogo ou toda a rodada de uma vez.",es:"Elige una jornada para ver todos los cruces y simula un partido o toda la jornada de una vez."},
+      roundLabel:{en:"Matchday",pt:"Rodada",es:"Jornada"},
+      simBtn:{en:"Simulate matchday",pt:"Simular rodada",es:"Simular jornada"},
+      resetBtn:{en:"Reset Champions League",pt:"Resetar Champions League",es:"Reiniciar Champions League"}
+    };
+    function detectLang(){
+      if(window.MSI18N&&typeof MSI18N.getLang==="function"){
+        const lang=(MSI18N.getLang()||"").toLowerCase();
+        if(lang.startsWith("es"))return "es";
+        if(lang.startsWith("pt"))return "pt";
+        if(lang.startsWith("en"))return "en";
+      }
+      const stored=(typeof localStorage!=="undefined"&&localStorage.getItem("ms_lang"))||(typeof sessionStorage!=="undefined"&&sessionStorage.getItem("ms_lang"))||"";
+      const htmlLang=(typeof document!=="undefined"&&document.documentElement&&document.documentElement.lang)||"";
+      const nav=(typeof navigator!=="undefined"&&navigator.language)||"";
+      return (stored||htmlLang||nav||"en").toLowerCase();
+    }
+    function currentLang(){
+      const pick=detectLang();
+      if(pick.startsWith("es"))return "es";
+      if(pick.startsWith("pt"))return "pt";
+      return "en";
+    }
+    function t(key){
+      const lang=currentLang();
+      const entry=COPY[key]||{};
+      return entry[lang]||entry.en||"";
+    }
+    function applyPageCopy(){
+      const lang=currentLang();
+      if(document.documentElement)document.documentElement.lang=lang==="pt"?"pt-BR":lang==="es"?"es":"en";
+      const meta=document.querySelector('meta[name="description"]');if(meta)meta.setAttribute("content",t("metaDesc"));
+      const og=document.querySelector('meta[property="og:description"]');if(og)og.setAttribute("content",t("metaDesc"));
+      const h1=document.getElementById("ucl-h1");if(h1)h1.textContent=t("h1");
+      const sub=document.getElementById("ucl-sub");if(sub)sub.textContent=t("subTitle");
+      const fmt=document.getElementById("ucl-format-title");if(fmt)fmt.textContent=t("formatTitle");
+      const intro=document.getElementById("ucl-intro");if(intro)intro.textContent=t("intro");
+      const top8=document.getElementById("ucl-top8-title");if(top8)top8.textContent=t("top8Title");
+      const top8Note=document.getElementById("ucl-top8-note");if(top8Note)top8Note.textContent=t("top8Note");
+      const plTitle=document.getElementById("ucl-playoff-title");if(plTitle)plTitle.textContent=t("playoffTitle");
+      const plNote=document.getElementById("ucl-playoff-note");if(plNote)plNote.textContent=t("playoffNote");
+      const elimTitle=document.getElementById("ucl-elim-title");if(elimTitle)elimTitle.textContent=t("elimTitle");
+      const elimNote=document.getElementById("ucl-elim-note");if(elimNote)elimNote.textContent=t("elimNote");
+      const simTitle=document.getElementById("ucl-sim-title");if(simTitle)simTitle.textContent=t("simTitle");
+      const mdDesc=document.getElementById("ucl-matchday-desc");if(mdDesc)mdDesc.textContent=t("matchdayDesc");
+      const mdLabel=document.getElementById("ucl-round-label");if(mdLabel)mdLabel.textContent=t("roundLabel");
+      const simBtn=document.getElementById("uclSimDayBtn");if(simBtn)simBtn.textContent=t("simBtn");
+      const resetBtn=document.getElementById("uclResetBtn");if(resetBtn)resetBtn.textContent=t("resetBtn");
+    }
+    if(window.MSI18N&&typeof MSI18N.subscribe==="function"){
+      MSI18N.subscribe(()=>applyPageCopy());
+    }
+    (function(){
+      // 36-team league table for Champions League
+      applyPageCopy();
+      let clStandings = {};
+      let schedule = (window && window.championsLeagueSchedule) ? window.championsLeagueSchedule : {};
+      const matchdaySelect = document.getElementById('uclMatchdaySelect');
+      const fixturesEl = document.getElementById('uclFixtures');
+      const filterInput = document.getElementById('uclFilterInput');
+      const simDayBtn = document.getElementById('uclSimDayBtn');
+      const resetBtn = document.getElementById('uclResetBtn');
+      const metaEl = document.getElementById('uclMatchdayMeta');
+      const batchNote = document.getElementById('uclBatchNote');
+      const knockoutEl = document.getElementById('uclKnockouts');
+      const knockoutContent = document.getElementById('uclKnockoutsContent');
+      const statsOverlay = document.getElementById('uclStatsOverlay');
+      const statsClose = document.getElementById('uclStatsClose');
+      const statsEyebrow = document.getElementById('uclStatsEyebrow');
+      const statsTitle = document.getElementById('uclStatsTitle');
+      const statsMeta = document.getElementById('uclStatsMeta');
+      const statsHomeName = document.getElementById('uclStatsHomeName');
+      const statsAwayName = document.getElementById('uclStatsAwayName');
+      const statsHomeScore = document.getElementById('uclStatsHomeScore');
+      const statsAwayScore = document.getElementById('uclStatsAwayScore');
+      const statsHomeLogo = document.getElementById('uclStatsHomeLogo');
+      const statsAwayLogo = document.getElementById('uclStatsAwayLogo');
+      const statsHomeKit = document.getElementById('uclStatsHomeKit');
+      const statsAwayKit = document.getElementById('uclStatsAwayKit');
+      const statsRows = document.getElementById('uclStatsRows');
+      const statsSummary = document.getElementById('uclStatsSummary');
+      const ROUND_SIM_QUEUE_KEY = 'MS_ROUND_SIM_QUEUE';
+      const DEFAULT_LOGO = (window.MS && window.MS.DEFAULT_LOGO)
+        ? window.MS.DEFAULT_LOGO
+        : 'assets/logos/generic/default.svg';
+      const DEFAULT_KIT = (window.MS && window.MS.DEFAULT_KIT)
+        ? window.MS.DEFAULT_KIT
+        : 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGMAAQAABQABDQottAAAAABJRU5ErkJggg==';
+      const ELO_READY = (window.MS && typeof MS.loadClubEloIndex === 'function')
+        ? MS.loadClubEloIndex().catch(()=>null)
+        : Promise.resolve();
+      const TEAM_LINK_TITLE = "Mickey Glove";
+      const translate = (key, fallback)=> (window.MSI18N && typeof MSI18N.translate === 'function')
+        ? window.MSI18N.translate(key, fallback || key)
+        : (fallback || key);
+      const RESULT_KEY = 'MS_UCL_LAST_RESULT';
+      const RESULT_MAP_KEY = 'MS_UCL_RESULTS';
+      const KO_LAST_RESULT_KEY = 'MS_UCL_LAST_KO_RESULT';
+      const KO_RESULT_MAP_KEY = 'MS_UCL_KO_RESULTS';
+      const PREMIUM_MD_MESSAGE = translate('Simulating an entire matchday is Premium only.', 'Simulating an entire matchday is Premium only.');
+      let matchdayKeys = [];
+      let allTeamsFromSchedule = [];
+      if (!matchdaySelect || !fixturesEl){
+        if (fixturesEl){
+          fixturesEl.innerHTML = `<p class="muted small">${translate('Champions League fixtures are unavailable right now.', 'Champions League fixtures are unavailable right now.')}</p>`;
+        }
+        return;
+      }
+
+      const params = new URLSearchParams(window.location.search || '');
+      const initialMd = parseInt(params.get('md') || '', 10);
+      let teamsIndex = new Map();
+      const user = (window.MS && typeof MS.getCurrentUser === 'function') ? MS.getCurrentUser() : null;
+      const planCaps = (window.MS && typeof MS.getPlanCapabilities === 'function') ? MS.getPlanCapabilities(user) : null;
+      const canSimMatchday = !!(planCaps && planCaps.allowRoundSim);
+      const isGuest = (window.MS && typeof MS.isGuest === 'function')
+        ? MS.isGuest()
+        : !(user && user.userType && user.userType !== 'guest');
+      const isPremium = canSimMatchday;
+      const heroPremiumBtn = document.getElementById('uclHeroPremiumBtn');
+      let resultMap = {};
+      let koResultMap = {};
+
+      function refreshSchedule(newSchedule, preferred){
+        schedule = newSchedule || {};
+        matchdayKeys = Object.keys(schedule || {}).map(n=>parseInt(n, 10)).filter(n=>!isNaN(n)).sort((a,b)=>a-b);
+        allTeamsFromSchedule = collectTeamsFromSchedule(schedule);
+        if (!matchdaySelect) return;
+        matchdaySelect.innerHTML = '';
+        matchdayKeys.forEach(day=>{
+          const opt = document.createElement('option');
+          opt.value = day;
+          opt.textContent = `${translate('Matchday', 'Matchday')} ${day}`;
+          matchdaySelect.appendChild(opt);
+        });
+        if (matchdayKeys.length){
+          const desired = matchdayKeys.includes(preferred) ? preferred : (matchdayKeys.includes(initialMd) ? initialMd : matchdayKeys[0]);
+          matchdaySelect.value = desired;
+          if (simDayBtn){
+            const selected = Number(matchdaySelect.value || matchdayKeys[0]);
+            const earliest = getEarliestIncompleteMatchday();
+            const lockFuture = earliest !== null && Number.isFinite(selected) && selected > earliest;
+            const locked = isMatchdayComplete(selected) || lockFuture;
+            simDayBtn.disabled = locked;
+            simDayBtn.title = locked
+              ? translate('Finish previous matchdays before simulating this round.', 'Finish previous matchdays before simulating this round.')
+              : translate('Launch the matchday sim.', 'Launch the matchday sim.');
+          }
+        }
+      }
+
+      refreshSchedule(schedule, initialMd);
+      if (!matchdayKeys.length){
+        fixturesEl.innerHTML = `<p class="muted small">${translate('Champions League fixtures are unavailable right now.', 'Champions League fixtures are unavailable right now.')}</p>`;
+        return;
+      }
+
+      function normalize(value){
+        if (!value && value !== 0) return '';
+        let str = String(value);
+        if (MS && typeof MS.stripAccents === 'function'){
+          str = MS.stripAccents(str);
+        } else if (typeof str.normalize === 'function'){
+          str = str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+        return str.toLowerCase().trim();
+      }
+
+      function buildReturnUrl(matchday){
+        try{
+          const base = new URL(window.location.href);
+          const mdValue = matchday || (matchdaySelect ? matchdaySelect.value : '');
+          if (mdValue){
+            base.searchParams.set('md', mdValue);
+          } else {
+            base.searchParams.delete('md');
+          }
+          return base.toString();
+        }catch(err){
+          return 'champions-league-simulator.html';
+        }
+      }
+
+      function clearPendingRematch(){
+        try{
+          localStorage.removeItem('ms_pending_rematch');
+        }catch(err){}
+        try{
+          sessionStorage.removeItem('ms_pending_rematch');
+        }catch(err){}
+        if (window.MS && typeof MS.setPendingRematch === 'function'){
+          try{
+            MS.setPendingRematch(null);
+          }catch(err){}
+        }
+      }
+
+      function buildTeamIndex(list){
+        const map = new Map();
+        (list || []).forEach(team=>{
+          if (!team || !team.name) return;
+          const key = normalize(team.name);
+          if (!key || map.has(key)) return;
+          map.set(key, team);
+        });
+        return map;
+      }
+
+      function buildStatPairs(stats){
+        if (!stats || typeof stats !== 'object') return [];
+        const safe = key => Number(stats[key]) || 0;
+        const possHome = Number.isFinite(stats.possessionHome) ? stats.possessionHome : 50;
+        const possAway = Number.isFinite(stats.possessionAway) ? stats.possessionAway : (100 - possHome);
+        const shotsHome = safe('shotsOnTargetHome') + safe('shotsOffHome');
+        const shotsAway = safe('shotsOnTargetAway') + safe('shotsOffAway');
+        const estXg = (on, off)=> (Number(on)||0)*0.34 + (Number(off)||0)*0.08;
+        return [
+          { label: 'Ball Possession', home: possHome, away: possAway, format: 'percent', total: 100 },
+          { label: 'Expected Goals', home: estXg(safe('shotsOnTargetHome'), safe('shotsOffHome')), away: estXg(safe('shotsOnTargetAway'), safe('shotsOffAway')), format: 'decimal' },
+          { label: 'Shots', home: shotsHome, away: shotsAway },
+          { label: 'Shots on Target', home: safe('shotsOnTargetHome'), away: safe('shotsOnTargetAway') },
+          { label: 'Corner Kicks', home: safe('cornersHome'), away: safe('cornersAway') },
+          { label: 'Fouls', home: safe('foulsHome'), away: safe('foulsAway') }
+        ];
+      }
+
+      function renderShareStats(pairs){
+        if (!statsRows) return;
+        if (!pairs || !pairs.length){
+          statsRows.innerHTML = `<p class="muted small">${translate('No stats recorded.', 'No stats recorded.')}</p>`;
+          return;
+        }
+        statsRows.innerHTML = pairs.map(row=>{
+          const homeVal = Number(row.home) || 0;
+          const awayVal = Number(row.away) || 0;
+          const base = (typeof row.total === 'number' && row.total > 0) ? row.total : (homeVal + awayVal || 1);
+          const homePct = Math.max(0, Math.min(100, Math.round((homeVal / base) * 100)));
+          const awayPct = 100 - homePct;
+          const label = escapeHtml(row.label || '');
+          const formatVal = (val)=>{
+            if (row.format === 'percent'){
+              return `${Math.round(val)}%`;
+            }
+            if (row.format === 'decimal'){
+              return (Number(val) || 0).toFixed(2);
+            }
+            if (val === null || val === undefined || val === ''){
+              return '0';
+            }
+            return val;
+          };
+          return `
+            <div class="stat-row">
+              <div class="stat-value">${formatVal(homeVal)}</div>
+              <div class="stat-label">
+                <span>${label}</span>
+                <div class="stat-bar">
+                  <div class="stat-bar-fill home" style="width:${homePct}%;"></div>
+                  <div class="stat-bar-fill away" style="width:${awayPct}%;"></div>
+                </div>
+              </div>
+              <div class="stat-value">${formatVal(awayVal)}</div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function collectTeamsFromSchedule(scheduleObj){
+        const seen = new Set();
+        Object.values(scheduleObj || {}).forEach(list=>{
+          (list || []).forEach(fix=>{
+            if (!fix) return;
+            if (fix.home) seen.add(fix.home);
+            if (fix.away) seen.add(fix.away);
+          });
+        });
+        return Array.from(seen);
+      }
+
+      function computeTeamColor(name, assets){
+        const as = assets || {};
+        const preferred = as.primaryColor || as.color || as.teamColor || (as.colors && as.colors.primary);
+        if (preferred && typeof preferred === 'string') return preferred;
+        const base = normalize(name || 'team');
+        let hash = 0;
+        for (let i = 0; i < base.length; i++){
+          hash = ((hash << 5) - hash) + base.charCodeAt(i);
+          hash |= 0;
+        }
+        const hue = Math.abs(hash) % 360;
+        return `hsl(${hue}, 65%, 55%)`;
+      }
+
+      function getTeamMeta(name, fallback){
+        const key = normalize(name);
+        const base = teamsIndex.get(key);
+        const elo = clubEloEntry(name);
+        const assets = (MS && typeof MS.getClubAssets === 'function') ? MS.getClubAssets(name) : null;
+        const isHome = fallback && fallback.homeTeam && normalize(fallback.homeTeam) === key;
+        const isAway = fallback && fallback.awayTeam && normalize(fallback.awayTeam) === key;
+        const fallbackLogo = (fallback && ((isHome && fallback.homeLogo) || (isAway && fallback.awayLogo))) ? (isHome ? fallback.homeLogo : fallback.awayLogo) : null;
+        const fallbackKit = (fallback && ((isHome && fallback.homeKit) || (isAway && fallback.awayKit))) ? (isHome ? fallback.homeKit : fallback.awayKit) : null;
+        const color = computeTeamColor(name, assets || base || {});
+        const rawLogo = (assets && assets.logo) ? assets.logo
+          : (fallbackLogo ? fallbackLogo : ((base && base.logo) ? base.logo : DEFAULT_LOGO));
+        const rawKit = (assets && assets.kit) ? assets.kit
+          : (fallbackKit ? fallbackKit : ((base && base.kitImage) ? base.kitImage : DEFAULT_KIT));
+        const isCustomLogo = rawLogo && rawLogo !== DEFAULT_LOGO;
+        const isCustomKit = rawKit && rawKit !== DEFAULT_KIT;
+        const rating = (elo && Number.isFinite(elo.elo))
+          ? Math.round(elo.elo)
+          : ((base && base.rating) ? base.rating : 1600);
+        const country = (elo && elo.country) || (base && base.country) || '';
+        const region = (elo && elo.region) || (base && (base.region || base.continent)) || '';
+        return {
+          name,
+          rating,
+          country,
+          region,
+          logo: isCustomLogo ? rawLogo : '',
+          kit: isCustomKit ? rawKit : '',
+          color
+        };
+      }
+
+      function applyColoredMedia(imgEl, src, label, color, fallbackSrc){
+        if (!imgEl) return;
+        const safeSrc = src || fallbackSrc || '';
+        const isGeneric = !src || src === DEFAULT_LOGO || src === DEFAULT_KIT || src === fallbackSrc;
+        if (isGeneric && fallbackSrc){
+          imgEl.src = fallbackSrc;
+          imgEl.style.backgroundColor = color || 'transparent';
+          imgEl.classList.add('ucl-mask-media');
+          imgEl.style.webkitMaskImage = `url(${fallbackSrc})`;
+          imgEl.style.maskImage = `url(${fallbackSrc})`;
+        } else {
+          imgEl.src = safeSrc;
+          imgEl.style.backgroundColor = '';
+          imgEl.classList.remove('ucl-mask-media');
+          imgEl.style.webkitMaskImage = '';
+          imgEl.style.maskImage = '';
+        }
+        if (label){
+          imgEl.alt = `${label} media`;
+        }
+      }
+
+      function renderSimulatedResult(row, fixture, played, keyPrimary){
+        const homeMeta = getTeamMeta(fixture.home, played);
+        const awayMeta = getTeamMeta(fixture.away, played);
+        const scoreLine = `${fixture.home} ${played.homeScore} × ${played.awayScore} ${fixture.away}`;
+        const homeLink = renderTeamLink(fixture.home,{
+          logo: homeMeta.logo,
+          kit: homeMeta.kit,
+          logoAttrs:'class="ucl-team-chip-logo"',
+          kitAttrs:'class="ucl-team-chip-kit"',
+          linkClass:'home ucl-team-chip',
+          logoLast:true
+        });
+        const awayLink = renderTeamLink(fixture.away,{
+          logo: awayMeta.logo,
+          kit: awayMeta.kit,
+          logoAttrs:'class="ucl-team-chip-logo"',
+          kitAttrs:'class="ucl-team-chip-kit"',
+          linkClass:'away ucl-team-chip'
+        });
+        row.classList.add('played');
+        row.innerHTML = `
+          <div class="cl-result-row">
+            <div class="cl-result-line">
+              ${homeLink}
+              <span class="score">${escapeHtml(played.homeScore)} × ${escapeHtml(played.awayScore)}</span>
+              ${awayLink}
+            </div>
+            <div class="ucl-actions">
+              <button type="button" class="btn btn-outline view-stats ucl-view-stats" data-key="${escapeHtml(keyPrimary)}" aria-label="${escapeHtml(scoreLine)}">View stats</button>
+              <button type="button" class="btn btn-primary ucl-resim-btn">Re-sim</button>
+            </div>
+          </div>
+        `;
+      }
+
+      function initCLStandings(teams){
+        clStandings = {};
+        teams.forEach(team=>{
+          clStandings[team] = {
+            team,
+            played: 0,
+            wins: 0,
+            draws: 0,
+            losses: 0,
+            goalsFor: 0,
+            goalsAgainst: 0,
+            goalDiff: 0,
+            points: 0
+          };
+        });
+      }
+
+      function updateStandings(home, away, hg, ag){
+        const H = clStandings[home];
+        const A = clStandings[away];
+        if (!H || !A) return;
+        H.played++; A.played++;
+        H.goalsFor += hg;  H.goalsAgainst += ag;
+        A.goalsFor += ag;  A.goalsAgainst += hg;
+        H.goalDiff = H.goalsFor - H.goalsAgainst;
+        A.goalDiff = A.goalsFor - A.goalsAgainst;
+        if (hg > ag){
+          H.wins++; H.points += 3;
+          A.losses++;
+        } else if (ag > hg){
+          A.wins++; A.points += 3;
+          H.losses++;
+        } else {
+          H.draws++; A.draws++;
+          H.points++; A.points++;
+        }
+      }
+
+      function getSortedStandings(){
+        return Object.values(clStandings).sort((a,b)=>{
+          if (b.points !== a.points) return b.points - a.points;
+          if (b.goalDiff !== a.goalDiff) return b.goalDiff - a.goalDiff;
+          if (b.goalsFor !== a.goalsFor) return b.goalsFor - a.goalsFor;
+          return a.team.localeCompare(b.team);
+        });
+      }
+
+      function getPositionClass(pos){
+        if (pos <= 8) return 'pos-r16';
+        if (pos <= 16) return 'pos-po-seeded';
+        if (pos <= 24) return 'pos-po-unseeded';
+        return 'pos-out';
+      }
+
+      function generatePenaltyScore(homeTeam, awayTeam, winner){
+        const base = 3 + Math.floor(Math.random() * 3);
+        const margin = 1 + Math.floor(Math.random() * 2);
+        let home = base;
+        let away = base;
+        if (winner === homeTeam){
+          away = Math.max(0, home - margin);
+        } else {
+          home = Math.max(0, away - margin);
+        }
+        return { home, away };
+      }
+
+      function poisson(mean){
+        const L = Math.exp(-mean);
+        let k = 0;
+        let p = 1;
+        do { k++; p *= Math.random(); } while (p > L);
+        return k - 1;
+      }
+
+      function localSimScore(homeRating, awayRating){
+        const h = Number.isFinite(homeRating) ? homeRating : 1600;
+        const a = Number.isFinite(awayRating) ? awayRating : 1600;
+        const diff = Math.max(-400, Math.min(400, h - a));
+        const expHome = 1.15 + diff * 0.0025;
+        const expAway = 1.05 - diff * 0.0020;
+        const clamp = v => Math.max(0.2, Math.min(4, v));
+        return {
+          home: poisson(clamp(expHome)),
+          away: poisson(clamp(expAway))
+        };
+      }
+
+      function renderStandings(){
+        const el = document.getElementById('cl-standings');
+        if (!el) return;
+        const table = getSortedStandings();
+        let html = `
+          <table class="cl-table">
+            <tr>
+              <th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th>
+              <th>GF</th><th>GA</th><th>GD</th><th>Pts</th>
+            </tr>
+        `;
+        table.forEach((t,i)=>{
+          const pos = i + 1;
+          const meta = getTeamMeta(t.team);
+        const logo = meta.logo || '';
+        const kit = meta.kit || '';
+          const teamLink = renderTeamLink(t.team,{
+            logo,
+            kit,
+            logoAttrs:'class="cl-logo"',
+            kitAttrs:'class="cl-kit-thumb"',
+            linkClass:'cl-team-cell',
+            nameClass:'cl-team-name'
+          });
+          html += `
+            <tr class="${getPositionClass(pos)}">
+              <td>${pos}</td>
+              <td>${teamLink}</td>
+              <td>${t.played}</td>
+              <td>${t.wins}</td>
+              <td>${t.draws}</td>
+              <td>${t.losses}</td>
+              <td>${t.goalsFor}</td>
+              <td>${t.goalsAgainst}</td>
+              <td>${t.goalDiff}</td>
+              <td>${t.points}</td>
+            </tr>
+          `;
+        });
+        html += '</table>';
+        el.innerHTML = html;
+      }
+
+      function isLeaguePhaseComplete(){
+        return matchdayKeys.every(isMatchdayComplete);
+      }
+
+      function getKoResultKey(roundLabel, fixture){
+        const round = roundLabel || 'Knockout';
+        return `KO::${round}::${fixture.home}::${fixture.away}`;
+      }
+
+      function getLegResult(roundLabel, fixture){
+        const key = getKoResultKey(roundLabel, fixture);
+        return koResultMap[key];
+      }
+
+      function pickPenaltyWinner(teamA, teamB, penalties){
+        if (!penalties || !Number.isFinite(penalties.home) || !Number.isFinite(penalties.away)) return null;
+        if (penalties.home === penalties.away) return null;
+        return penalties.home > penalties.away ? teamA : teamB;
+      }
+
+      function getTieWinner(tieLabel, tie){
+        const legs = tie.legs || [];
+        if (!legs.length) return null;
+        const totals = {};
+        let complete = true;
+        let lastPenalties = null;
+        let teamA = tie.seededTeam || legs[0]?.home || null;
+        let teamB = tie.unseededTeam || legs[0]?.away || null;
+        let finalLegLabel = '';
+        legs.forEach(leg=>{
+          const data = getLegResult(`${tieLabel} • Leg ${leg.leg}`, leg);
+          if (!data){
+            complete = false;
+            return;
+          }
+          if (!teamA) teamA = leg.home;
+          if (!teamB) teamB = leg.away;
+          totals[leg.home] = (totals[leg.home] || 0) + Number(data.homeScore || 0);
+          totals[leg.away] = (totals[leg.away] || 0) + Number(data.awayScore || 0);
+          if (data.penalties){
+            lastPenalties = data.penalties;
+          }
+          if (!finalLegLabel || Number(leg.leg) > Number(finalLegLabel.split(' ').pop())){
+            finalLegLabel = `${tieLabel} • Leg ${leg.leg}`;
+          }
+        });
+        if (!complete || !teamA || !teamB) return null;
+        const aGoals = totals[teamA] || 0;
+        const bGoals = totals[teamB] || 0;
+        if (aGoals === bGoals){
+          // Backfill missing penalties for completed ties so the bracket can advance
+          if (!lastPenalties && typeof generatePenaltyScore === 'function' && finalLegLabel){
+            const winnerGuess = Math.random() < 0.5 ? teamA : teamB;
+            const pen = generatePenaltyScore(teamA, teamB, winnerGuess);
+            const leg = legs.find(l=>`${tieLabel} • Leg ${l.leg}` === finalLegLabel) || legs[legs.length - 1];
+            if (leg){
+              const key = getKoResultKey(finalLegLabel, leg);
+              const existing = koResultMap[key] || {};
+              koResultMap[key] = Object.assign({}, existing, { penalties: pen });
+              saveKoResultMap(koResultMap);
+              lastPenalties = pen;
+            }
+          }
+          const pkWinner = pickPenaltyWinner(teamA, teamB, lastPenalties);
+          return pkWinner || null;
+        }
+        return aGoals > bGoals ? teamA : teamB;
+      }
+
+      function computeTieAggregate(tieLabel, tie){
+        const totals = {};
+        let maxLeg = 0;
+        (tie.legs || []).forEach(leg=>{
+          maxLeg = Math.max(maxLeg, Number(leg.leg) || 0);
+          const roundLabel = `${tieLabel} • Leg ${leg.leg}`;
+          const data = getLegResult(roundLabel, leg);
+          if (!data) return;
+          totals[leg.home] = (totals[leg.home] || 0) + Number(data.homeScore || 0);
+          totals[leg.away] = (totals[leg.away] || 0) + Number(data.awayScore || 0);
+        });
+        return { totals, maxLeg };
+      }
+
+      function shouldShowPenaltyNote(tieLabel, tie, leg, played){
+        if (!played || !played.penalties) return false;
+        const legs = tie && tie.legs ? tie.legs : [];
+        if (!legs.length){
+          return true;
+        }
+        if (legs.length === 1){
+          return Number(played.homeScore) === Number(played.awayScore);
+        }
+        const aggregate = computeTieAggregate(tieLabel, tie);
+        const teamNames = legs[0] ? [legs[0].home, legs[0].away] : Object.keys(aggregate.totals);
+        const teamA = teamNames[0];
+        const teamB = teamNames[1];
+        const aGoals = aggregate.totals[teamA] || 0;
+        const bGoals = aggregate.totals[teamB] || 0;
+        const isFinalLeg = Number(leg.leg) === aggregate.maxLeg;
+        return isFinalLeg && aGoals === bGoals;
+      }
+
+      function renderKnockoutLeg(tieLabel, leg, tie, options){
+        const roundLabel = `${tieLabel} • Leg ${leg.leg}`;
+        const played = getLegResult(roundLabel, leg);
+        const locked = options && options.disabled;
+        const lockReason = options && options.reason ? options.reason : 'Complete the previous round first.';
+        const pkNote = shouldShowPenaltyNote(tieLabel, tie, leg, played)
+          ? `<span class="ucl-ko-pk">PK ${escapeHtml(played.penalties.home)}-${escapeHtml(played.penalties.away)}</span>`
+          : '';
+        const homeMeta = getTeamMeta(leg.home, played);
+        const awayMeta = getTeamMeta(leg.away, played);
+        const scoreBlock = played
+          ? `<div class="ucl-score-chip">${escapeHtml(played.homeScore)} × ${escapeHtml(played.awayScore)}</div>${pkNote}`
+          : `<div class="ucl-score-chip pending">×</div>`;
+        const action = played
+          ? `<button type="button" class="btn btn-outline ucl-ko-view-stats" data-round="${escapeHtml(roundLabel)}" data-home="${escapeHtml(leg.home)}" data-away="${escapeHtml(leg.away)}">View stats</button>`
+          : locked
+            ? `<button type="button" class="btn btn-primary ucl-ko-sim" disabled data-locked="true" title="${escapeHtml(lockReason)}">${escapeHtml('Locked')}</button>`
+            : `<button type="button" class="btn btn-primary ucl-ko-sim" data-round="${escapeHtml(roundLabel)}" data-home="${escapeHtml(leg.home)}" data-away="${escapeHtml(leg.away)}" data-home-adv="${leg.homeAdvantage === false ? 'false' : 'true'}">Simulate</button>`;
+        const homeLink = renderTeamLink(leg.home,{
+          logo: homeMeta.logo,
+          kit: homeMeta.kit,
+          logoAttrs:'class="ucl-team-chip-logo"',
+          kitAttrs:'class="ucl-team-chip-kit"',
+          linkClass:'team ucl-team-chip',
+          logoLast:true
+        });
+        const awayLink = renderTeamLink(leg.away,{
+          logo: awayMeta.logo,
+          kit: awayMeta.kit,
+          logoAttrs:'class="ucl-team-chip-logo"',
+          kitAttrs:'class="ucl-team-chip-kit"',
+          linkClass:'team ucl-team-chip'
+        });
+        return `
+          <div class="ucl-ko-leg ucl-ko-card">
+            <div class="ucl-ko-line">
+              ${homeLink}
+              <span class="ucl-ko-sep">${scoreBlock}</span>
+              ${awayLink}
+            </div>
+            <div class="ucl-ko-actions center">
+              ${action}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderKnockoutTie(label, tie, index){
+        const tieLabel = `${label} • Tie ${index}`;
+        const legs = (tie && tie.legs) ? tie.legs : [];
+        const legsHtml = legs.map(leg=>renderKnockoutLeg(tieLabel, leg, tie, tie.renderOptions || null)).join('');
+        return `
+          <div class="ucl-ko-tie">
+            <p class="ucl-ko-title">${escapeHtml(tieLabel)}</p>
+            ${legsHtml}
+          </div>
+        `;
+      }
+
+      function getPendingKoLegs(roundName, ties){
+        const pending = [];
+        (ties || []).forEach((tie, idx)=>{
+          const tieLabel = `${roundName} • Tie ${idx + 1}`;
+          (tie.legs || []).forEach(leg=>{
+            const roundLabel = `${tieLabel} • Leg ${leg.leg}`;
+            if (!getLegResult(roundLabel, leg)){
+              pending.push({ roundLabel, leg });
+            }
+          });
+        });
+        return pending;
+      }
+
+      const koState = {
+        playoffTies: [],
+        round16Ties: [],
+        quarterTies: [],
+        semiTies: [],
+        finalTie: null
+      };
+
+      function renderKnockouts(){
+        if (!knockoutEl || !knockoutContent) return;
+        koResultMap = loadKoResultMap();
+        if (!isLeaguePhaseComplete()){
+          knockoutEl.hidden = true;
+          knockoutContent.innerHTML = '';
+          const hint = document.getElementById('uclKoHint');
+          if (hint){
+            hint.textContent = translate('Finish every league match to unlock the knockout ties.', 'Finish every league match to unlock the knockout ties.');
+          }
+          placeKnockouts(false);
+          return;
+        }
+        const sorted = getSortedStandings();
+        if (!sorted.length || typeof applyChampionsLeagueAdvancement !== 'function'){
+          knockoutEl.hidden = false;
+          knockoutContent.innerHTML = '<p class="muted small">Knockout bracket unavailable.</p>';
+          return;
+        }
+        const advanced = applyChampionsLeagueAdvancement(sorted);
+        const playoffTies = (typeof buildKnockoutPlayoffTies === 'function') ? buildKnockoutPlayoffTies(advanced) : [];
+        koState.playoffTies = playoffTies;
+        const playoffSection = playoffTies.length
+          ? playoffTies.map((tie, idx)=>renderKnockoutTie('Knockout play-offs', tie, idx + 1)).join('')
+          : '<p class="muted small">No play-off ties available.</p>';
+        const playoffWinners = playoffTies.map((tie, idx)=>getTieWinner(`Knockout play-offs • Tie ${idx + 1}`, tie) || `Winner Playoff ${idx + 1}`);
+        const playoffsComplete = playoffTies.length ? playoffTies.every((tie, idx)=>Boolean(getTieWinner(`Knockout play-offs • Tie ${idx + 1}`, tie))) : false;
+        const round16Ties = (typeof buildRoundOf16Ties === 'function')
+          ? buildRoundOf16Ties(advanced, playoffWinners)
+          : [];
+        koState.round16Ties = round16Ties;
+        const round16Opts = playoffsComplete ? null : { disabled: true, reason: 'Simulate all play-off ties first.' };
+        const r16Section = round16Ties.length
+          ? round16Ties.map((tie, idx)=>renderKnockoutTie('Round of 16', Object.assign({}, tie, { renderOptions: round16Opts }), idx + 1)).join('')
+          : '<p class="muted small">Round of 16 awaits playoff winners.</p>';
+        const pendingPlayoffLegs = getPendingKoLegs('Knockout play-offs', playoffTies);
+        const pendingR16Legs = getPendingKoLegs('Round of 16', round16Ties);
+        const r16Winners = round16Ties.map((tie, idx)=>getTieWinner(`Round of 16 • Tie ${idx + 1}`, tie) || `Winner Round of 16 ${idx + 1}`);
+        const r16Complete = round16Ties.length ? round16Ties.every((tie, idx)=>Boolean(getTieWinner(`Round of 16 • Tie ${idx + 1}`, tie))) : false;
+        const qfTies = r16Winners.length >= 8 && typeof buildTwoLeggedRound === 'function'
+          ? buildTwoLeggedRound('Quarterfinals', r16Winners)
+          : [];
+        koState.quarterTies = qfTies;
+        const qfOpts = r16Complete ? null : { disabled: true, reason: 'Simulate all Round of 16 ties first.' };
+        const qfSection = qfTies.length
+          ? qfTies.map((tie, idx)=>renderKnockoutTie('Quarterfinals', Object.assign({}, tie, { renderOptions: qfOpts }), idx + 1)).join('')
+          : '<p class="muted small">Quarterfinals await Round of 16 winners.</p>';
+        const pendingQfLegs = getPendingKoLegs('Quarterfinals', qfTies);
+        const qfWinners = qfTies.map((tie, idx)=>getTieWinner(`Quarterfinals • Tie ${idx + 1}`, tie) || `Winner Quarterfinal ${idx + 1}`);
+        const qfComplete = qfTies.length ? qfTies.every((tie, idx)=>Boolean(getTieWinner(`Quarterfinals • Tie ${idx + 1}`, tie))) : false;
+        const sfTies = qfWinners.length >= 4 && typeof buildTwoLeggedRound === 'function'
+          ? buildTwoLeggedRound('Semifinals', qfWinners)
+          : [];
+        koState.semiTies = sfTies;
+        const sfOpts = qfComplete ? null : { disabled: true, reason: 'Simulate all quarterfinal ties first.' };
+        const sfSection = sfTies.length
+          ? sfTies.map((tie, idx)=>renderKnockoutTie('Semifinals', Object.assign({}, tie, { renderOptions: sfOpts }), idx + 1)).join('')
+          : '<p class="muted small">Semifinals await quarterfinal winners.</p>';
+        const pendingSfLegs = getPendingKoLegs('Semifinals', sfTies);
+        const sfWinners = sfTies.map((tie, idx)=>getTieWinner(`Semifinals • Tie ${idx + 1}`, tie) || `Winner Semifinal ${idx + 1}`);
+        const sfComplete = sfTies.length ? sfTies.every((tie, idx)=>Boolean(getTieWinner(`Semifinals • Tie ${idx + 1}`, tie))) : false;
+        const finalTie = (sfWinners.length >= 2 && typeof buildFinalTie === 'function') ? buildFinalTie(sfWinners[0], sfWinners[1]) : null;
+        koState.finalTie = finalTie;
+        const pendingFinalLegs = finalTie ? getPendingKoLegs('Final', [finalTie]) : [];
+        const finalSection = finalTie
+          ? renderKnockoutTie('Final', Object.assign({}, finalTie, { renderOptions: sfComplete ? { disabled: false } : { disabled: true, reason: 'Simulate all semifinal ties first.' } }), 1)
+          : '<p class="muted small">Final awaits semifinal winners.</p>';
+        const knockoutGroups = [
+          {
+            key: 'playoffs',
+            pending: pendingPlayoffLegs.length,
+            complete: playoffsComplete,
+            locked: false,
+            html: `
+              <div class="ucl-ko-group">
+                <div class="ucl-ko-group-head">
+                  <h4>Knockout play-offs</h4>
+                  <div class="ucl-ko-round-actions">
+                    <button type="button" class="btn btn-primary ucl-ko-round-sim" data-round="Knockout play-offs" data-round-type="playoffs" ${pendingPlayoffLegs.length ? '' : 'disabled'}>Simulate play-off round</button>
+                  </div>
+                </div>
+                ${playoffSection}
+              </div>
+            `
+          },
+          {
+            key: 'round16',
+            pending: pendingR16Legs.length,
+            complete: r16Complete,
+            locked: !playoffsComplete,
+            html: `
+              <div class="ucl-ko-group">
+                <div class="ucl-ko-group-head">
+                  <h4>Round of 16</h4>
+                  <div class="ucl-ko-round-actions">
+                    <button type="button" class="btn btn-primary ucl-ko-round-sim" data-round="Round of 16" data-round-type="round16" ${(!playoffsComplete || !pendingR16Legs.length) ? 'disabled' : ''} ${playoffsComplete ? '' : 'title="Simulate all play-off ties first."'}>Simulate Round of 16</button>
+                  </div>
+                </div>
+                ${r16Section}
+              </div>
+            `
+          },
+          {
+            key: 'quarterfinals',
+            pending: pendingQfLegs.length,
+            complete: qfComplete,
+            locked: !r16Complete,
+            html: `
+              <div class="ucl-ko-group">
+                <div class="ucl-ko-group-head">
+                  <h4>Quarterfinals</h4>
+                  <div class="ucl-ko-round-actions">
+                    <button type="button" class="btn btn-primary ucl-ko-round-sim" data-round="Quarterfinals" data-round-type="quarterfinals" ${(r16Complete && pendingQfLegs.length) ? '' : 'disabled'} ${r16Complete ? '' : 'title="Simulate all Round of 16 ties first."'}>Simulate Quarterfinals</button>
+                  </div>
+                </div>
+                ${qfSection}
+              </div>
+            `
+          },
+          {
+            key: 'semifinals',
+            pending: pendingSfLegs.length,
+            complete: sfComplete,
+            locked: !qfComplete,
+            html: `
+              <div class="ucl-ko-group">
+                <div class="ucl-ko-group-head">
+                  <h4>Semifinals</h4>
+                  <div class="ucl-ko-round-actions">
+                    <button type="button" class="btn btn-primary ucl-ko-round-sim" data-round="Semifinals" data-round-type="semifinals" ${(qfComplete && pendingSfLegs.length) ? '' : 'disabled'} ${qfComplete ? '' : 'title="Simulate all quarterfinal ties first."'}>Simulate Semifinals</button>
+                  </div>
+                </div>
+                ${sfSection}
+              </div>
+            `
+          },
+          {
+            key: 'final',
+            pending: pendingFinalLegs.length,
+            complete: finalTie && !pendingFinalLegs.length && sfComplete,
+            locked: !sfComplete || !finalTie,
+            html: `
+              <div class="ucl-ko-group">
+                <div class="ucl-ko-group-head">
+                  <h4>Final</h4>
+                  <div class="ucl-ko-round-actions">
+                    <button type="button" class="btn btn-primary ucl-ko-round-sim" data-round="Final" data-round-type="final" ${(sfComplete && pendingFinalLegs.length) ? '' : 'disabled'} ${sfComplete ? '' : 'title="Simulate all semifinal ties first."'}>Simulate Final</button>
+                  </div>
+                </div>
+                ${finalSection}
+              </div>
+            `
+          }
+        ];
+        const groupRank = g=>{
+          if (g.pending > 0) return 0;
+          if (g.complete) return 3;
+          if (g.locked) return 2;
+          return 1;
+        };
+        knockoutGroups.sort((a,b)=>{
+          const diff = groupRank(a) - groupRank(b);
+          if (diff !== 0) return diff;
+          const order = ['playoffs','round16','quarterfinals','semifinals','final'];
+          return order.indexOf(a.key) - order.indexOf(b.key);
+        });
+        knockoutContent.innerHTML = knockoutGroups.map(g=>g.html).join('');
+        knockoutEl.hidden = false;
+        placeKnockouts(true);
+        const hint = document.getElementById('uclKoHint');
+        if (hint){
+          hint.textContent = playoffsComplete
+            ? (sfComplete ? 'Final ready — simulate to crown the champion.' : 'Knockout ties are ready. Simulate each leg to progress.')
+            : 'Play off the knockout play-offs to unlock the Round of 16.';
+        }
+        renderUclLeaders();
+      }
+
+      function placeKnockouts(leagueComplete){
+        const moduleSection = document.getElementById('uclModule');
+        const mainRow = moduleSection ? moduleSection.querySelector('.ucl-main-row') : null;
+        if (!moduleSection || !knockoutEl || !mainRow) return;
+        if (leagueComplete){
+          if (moduleSection.firstElementChild !== knockoutEl){
+            moduleSection.insertBefore(knockoutEl, mainRow);
+          }
+        } else {
+          if (knockoutEl.nextElementSibling){
+            moduleSection.appendChild(knockoutEl);
+          }
+        }
+      }
+
+      function buildPayload(fixture, matchday, options){
+        clearPendingRematch();
+        const home = getTeamMeta(fixture.home);
+        const away = getTeamMeta(fixture.away);
+        const roundLabel = options && options.roundLabel ? options.roundLabel
+          : (Number.isFinite(matchday) ? `Matchday ${matchday}` : 'Champions League');
+        const mode = (options && options.mode) ? options.mode : 'champions_league';
+        return {
+          mode,
+          competitionId: 'ucl-2024-25',
+          competitionName: 'UEFA Champions League',
+          round: roundLabel,
+          returnUrl: buildReturnUrl(matchday),
+          homeTeam: home.name,
+          awayTeam: away.name,
+          homeRating: home.rating,
+          awayRating: away.rating,
+          homeAdvantage: fixture.homeAdvantage !== false,
+          stadium: 'UEFA Champions League Stadium',
+          homeLogo: home.logo,
+          awayLogo: away.logo,
+          homeKit: home.kit,
+          awayKit: away.kit,
+          simSettings: MS && typeof MS.getSimSettings === 'function' ? MS.getSimSettings() : null
+        };
+      }
+
+      function launchBatch(batch){
+        if (!batch || !batch.items || !batch.items.length) return;
+        if (!Number.isFinite(batch.nextIndex)) batch.nextIndex = 0;
+        try{
+          localStorage.setItem(ROUND_SIM_QUEUE_KEY, JSON.stringify(batch));
+          sessionStorage.setItem(ROUND_SIM_QUEUE_KEY, JSON.stringify(batch));
+        }catch(err){
+          console.warn('Unable to persist round sim queue', err);
+        }
+        const current = batch.items[batch.nextIndex] || batch.items[0];
+        if (!current) return;
+        const payload = Object.assign({}, current, {
+          batchId: batch.id,
+          autoQuickSim: true,
+          roundBatch: batch
+        });
+        if (window.MS && typeof MS.goToLiveMatch === 'function'){
+          MS.goToLiveMatch(payload);
+        } else {
+          console.warn('Live match navigation unavailable');
+        }
+      }
+
+      function recordGroupResult(fixture, matchday, homeScore, awayScore, stats){
+        const keyPrimary = `${matchday}::${fixture.home}::${fixture.away}`;
+        const entry = {
+          matchday,
+          home: fixture.home,
+          away: fixture.away,
+          homeTeam: fixture.home,
+          awayTeam: fixture.away,
+          homeScore,
+          awayScore,
+          stats: stats || null,
+          ts: Date.now()
+        };
+        resultMap[keyPrimary] = entry;
+        persistResultMap();
+        updateStandings(fixture.home, fixture.away, homeScore, awayScore);
+      }
+
+      function startMatchdaySim(){
+        const matchday = parseInt(matchdaySelect.value || '1', 10);
+        const fixtures = schedule[matchday] || [];
+        if (!fixtures.length){
+          alert('No fixtures found for this matchday.');
+          return;
+        }
+        if (isMatchdayComplete(matchday)){
+          alert('This matchday is already completed.');
+          return;
+        }
+        const earliest = getEarliestIncompleteMatchday();
+        if (earliest !== null && matchday > earliest){
+          alert(translate('Finish previous matchdays before simulating this round.', 'Finish previous matchdays before simulating this round.'));
+          matchdaySelect.value = earliest;
+          renderFixtures();
+          return;
+        }
+        clearPendingRematch();
+        if (isGuest){
+          alert('Create a free account to simulate matches.');
+          return;
+        }
+        if (!isPremium){
+          alert(PREMIUM_MD_MESSAGE);
+          return;
+        }
+        const remaining = fixtures.filter(f=>!isFixturePlayed(f, matchday));
+        if (!remaining.length){
+          alert('Every fixture in this matchday is already simulated.');
+          return;
+        }
+        const payloads = remaining.map(f=>buildPayload(f, matchday, { roundLabel: `Matchday ${matchday}` })).filter(Boolean);
+        if (window.MS && typeof MS.goToLiveMatch === 'function' && payloads.length){
+          const batch = {
+            id: `ucl_md_${matchday}_${Date.now().toString(36)}`,
+            items: payloads,
+            nextIndex: 0,
+            returnUrl: buildReturnUrl(matchday),
+            mode: 'champions_league',
+            competitionId: 'ucl-2024-25',
+            roundLabel: `Matchday ${matchday}`
+          };
+          try{
+            const serialized = JSON.stringify(batch);
+            localStorage.setItem(ROUND_SIM_QUEUE_KEY, serialized);
+            sessionStorage.setItem(ROUND_SIM_QUEUE_KEY, serialized);
+          }catch(err){
+            console.warn('Unable to persist matchday queue', err);
+          }
+          launchBatch(batch);
+          return;
+        }
+        // Fallback: quick-sim the entire matchday locally so all fixtures complete at once
+        let simulated = 0;
+        remaining.forEach(f=>{
+          const homeMeta = getTeamMeta(f.home);
+          const awayMeta = getTeamMeta(f.away);
+          const score = localSimScore(homeMeta.rating, awayMeta.rating);
+          recordGroupResult(f, matchday, score.home, score.away, null);
+          simulated += 1;
+        });
+        persistResultMap();
+        rebuildStandingsFromResults();
+        renderFixtures();
+        renderUclLeaders();
+        const nextMd = getEarliestIncompleteMatchday();
+        if (nextMd !== null && matchdaySelect){
+          matchdaySelect.value = nextMd;
+        }
+        if (!simulated){
+          alert('No fixtures found for this matchday.');
+        }
+      }
+
+      function simulateFixture(fixture, matchday){
+        if (isGuest){
+          alert(translate('Create a free account to simulate matches.', 'Create a free account to simulate matches.'));
+          return;
+        }
+        const payload = buildPayload(fixture, matchday);
+        if (window.MS && typeof MS.goToLiveMatch === 'function'){
+          MS.goToLiveMatch(payload);
+        } else {
+          const params = new URLSearchParams({ home: fixture.home, away: fixture.away });
+          window.location.href = `quick_match.html?${params.toString()}`;
+        }
+      }
+
+      function simulateKnockoutLeg(fixture, roundLabel){
+        if (isGuest){
+          alert(translate('Create a free account to simulate matches.', 'Create a free account to simulate matches.'));
+          return;
+        }
+        if (!isPremium){
+          alert(PREMIUM_MD_MESSAGE);
+          return;
+        }
+        const payload = buildPayload(fixture, null, {
+          roundLabel,
+          mode: 'champions_league_knockout'
+        });
+        if (window.MS && typeof MS.goToLiveMatch === 'function'){
+          MS.goToLiveMatch(payload);
+        } else {
+          const params = new URLSearchParams({ home: fixture.home, away: fixture.away });
+          window.location.href = `quick_match.html?${params.toString()}`;
+        }
+      }
+
+      function startKnockoutRoundSim(roundName, ties){
+        if (isGuest){
+          alert('Create a free account to simulate matches.');
+          return;
+        }
+        if (!isPremium){
+          alert(PREMIUM_MD_MESSAGE);
+          return;
+        }
+        const pendingLegs = getPendingKoLegs(roundName, ties);
+        if (!pendingLegs.length){
+          alert('All ties in this round are already completed.');
+          return;
+        }
+        const payloads = pendingLegs.map(item=>buildPayload(item.leg, null, {
+          roundLabel: item.roundLabel,
+          mode: 'champions_league_knockout'
+        }));
+        const batch = {
+          id: `ucl_ko_${roundName.replace(/\\s+/g,'_').toLowerCase()}_${Date.now().toString(36)}`,
+          items: payloads,
+          nextIndex: 0,
+          returnUrl: buildReturnUrl(null),
+          mode: 'champions_league_knockout',
+          competitionId: 'ucl-2024-25',
+          roundLabel: roundName,
+          competitionName: 'UEFA Champions League'
+        };
+        try{
+          const serialized = JSON.stringify(batch);
+          localStorage.setItem(ROUND_SIM_QUEUE_KEY, serialized);
+          sessionStorage.setItem(ROUND_SIM_QUEUE_KEY, serialized);
+        }catch(err){
+          console.warn('Unable to persist knockout round queue', err);
+        }
+        launchBatch(batch);
+      }
+
+      function updateMeta(activeMatchday){
+        if (!metaEl) return;
+        const totalFixtures = matchdayKeys.reduce((sum, md)=>sum + (schedule[md] ? schedule[md].length : 0), 0);
+        if (Number.isFinite(activeMatchday) && schedule[activeMatchday]){
+          const dayFixtures = schedule[activeMatchday] ? schedule[activeMatchday].length : 0;
+          metaEl.textContent = `Matchday ${activeMatchday} • ${dayFixtures} fixtures • ${allTeamsFromSchedule.length} clubs`;
+        } else {
+          metaEl.textContent = `${matchdayKeys.length} matchdays • ${totalFixtures} fixtures • ${allTeamsFromSchedule.length} clubs`;
+        }
+        if (batchNote){
+          if (isGuest){
+            batchNote.textContent = 'Create a free account to simulate Champions League matches.';
+          } else if (canSimMatchday){
+            batchNote.textContent = 'Simulate the full slate to auto-play every match back-to-back.';
+          } else {
+            batchNote.textContent = 'Simulate single matches freely. ' + PREMIUM_MD_MESSAGE;
+          }
+        }
+      }
+
+      function escapeHtml(str){
+        const safe = (str === null || str === undefined) ? '' : String(str);
+        return safe.replace(/[&<>"']/g, ch=>({
+          '&':'&amp;',
+          '<':'&lt;',
+          '>':'&gt;',
+          '"':'&quot;',
+          "'":'&#39;'
+        }[ch] || ch));
+      }
+      function clubEloEntry(name){
+        if (window.MS && typeof MS.getClubEloEntry === 'function'){
+          return MS.getClubEloEntry(name);
+        }
+        return null;
+      }
+      function teamPageHref(name){
+        const clean = (name || '').toString().trim();
+        if (window.MS && typeof MS.buildTeamPageUrl === 'function'){
+          return MS.buildTeamPageUrl(clean);
+        }
+        return clean ? `team.html?team=${encodeURIComponent(clean)}` : 'team.html';
+      }
+      function renderTeamLink(name, opts = {}){
+        const safeName = escapeHtml(name);
+        const href = teamPageHref(name);
+        const logoAttrs = opts.logoAttrs ? `${opts.logoAttrs} ` : '';
+        const kitAttrs = opts.kitAttrs ? `${opts.kitAttrs} ` : '';
+        const nameClass = opts.nameClass ? ` class="${opts.nameClass}"` : '';
+        const logoSrc = opts.logo ? escapeHtml(opts.logo) : '';
+        const kitSrc = opts.kit ? escapeHtml(opts.kit) : '';
+        const logo = logoSrc ? `<img ${logoAttrs}src="${logoSrc}" alt="${safeName} logo">` : '';
+        const kit = kitSrc ? `<img ${kitAttrs}src="${kitSrc}" alt="${safeName} kit">` : '';
+        const extraClass = opts.linkClass ? ` ${opts.linkClass}` : '';
+        const nameSpan = safeName ? `<span${nameClass}>${safeName}</span>` : '';
+        const parts = [];
+        if (!opts.logoLast && logo) parts.push(logo);
+        parts.push(nameSpan);
+        if (opts.logoLast && logo) parts.push(logo);
+        if (kit) parts.push(kit);
+        return `<a class="team-link${extraClass}" href="${href}" title="${TEAM_LINK_TITLE}">${parts.join('')}</a>`;
+      }
+
+      function getNextIncompleteMatchday(currentMd){
+        const current = Number(currentMd);
+        const idx = matchdayKeys.indexOf(current);
+        const searchOrder = [];
+        if (idx >= 0){
+          for (let i = idx + 1; i < matchdayKeys.length; i++) searchOrder.push(matchdayKeys[i]);
+          for (let i = 0; i < idx; i++) searchOrder.push(matchdayKeys[i]);
+        } else {
+          searchOrder.push(...matchdayKeys);
+        }
+        const pending = searchOrder.find(md=>!isMatchdayComplete(md));
+        return pending === undefined ? null : pending;
+      }
+      function getEarliestIncompleteMatchday(){
+        const pending = matchdayKeys.find(md=>!isMatchdayComplete(md));
+        return pending === undefined ? null : pending;
+      }
+
+      function renderLeaderList(rows){
+        if (!rows || !rows.length){
+          return '<div class="muted small">No goal data yet.</div>';
+        }
+        return rows.map(row=>{
+          const name = escapeHtml(row.name || 'Player');
+          const team = row.team ? `<span class="leaderboard-team">${escapeHtml(row.team)}</span>` : '';
+          const val = escapeHtml(String(row.value || 0));
+          return `<div class="leaderboard-row"><div><span class="leaderboard-name">${name}</span>${team}</div><span>${val}</span></div>`;
+        }).join('');
+      }
+
+      function mergeLeaderboards(listA, listB){
+        const map = new Map();
+        [listA || [], listB || []].forEach(list=>{
+          list.forEach(row=>{
+            if (!row) return;
+            const key = `${normalize(row.name || '')}::${normalize(row.team || '')}`;
+            const existing = map.get(key) || { name: row.name || 'Player', team: row.team || '', value: 0 };
+            existing.name = row.name || existing.name;
+            existing.team = row.team || existing.team;
+            existing.value += Number(row.value || 0);
+            map.set(key, existing);
+          });
+        });
+        const merged = Array.from(map.values());
+        merged.sort((a,b)=>{
+          if (b.value !== a.value) return b.value - a.value;
+          return (a.name || '').localeCompare(b.name || '');
+        });
+        return merged.slice(0, 8);
+      }
+
+      function renderUclLeaders(){
+        if (!window.MS || typeof MS.getCompetitionLeaderboards !== 'function') return;
+        const baseOpts = { competitionName: 'UEFA Champions League', limit: 50 };
+        const league = MS.getCompetitionLeaderboards(Object.assign({ mode:'champions_league' }, baseOpts)) || { goals:[], assists:[] };
+        const knockout = MS.getCompetitionLeaderboards(Object.assign({ mode:'champions_league_knockout' }, baseOpts)) || { goals:[], assists:[] };
+        const scorers = mergeLeaderboards(league.goals, knockout.goals);
+        const assisters = mergeLeaderboards(league.assists, knockout.assists);
+        const scorersEl = document.getElementById('uclTopScorers');
+        const assistersEl = document.getElementById('uclTopAssisters');
+        const hintEl = document.getElementById('uclStatsHint');
+        if (scorersEl) scorersEl.innerHTML = renderLeaderList(scorers);
+        if (assistersEl) assistersEl.innerHTML = renderLeaderList(assisters);
+        if (hintEl){
+          const hasData = (scorers && scorers.length) || (assisters && assisters.length);
+          hintEl.textContent = hasData
+            ? 'Updated from your saved live simulations.'
+            : 'Run live simulations to populate scorers and assisters.';
+        }
+      }
+
+      function renderFixtures(){
+        const filter = normalize(filterInput.value || '');
+        let selectedMd = matchdayKeys[0];
+        if (matchdaySelect){
+          const parsedMd = parseInt(matchdaySelect.value || matchdayKeys[0] || '1', 10);
+          selectedMd = Number.isFinite(parsedMd) ? parsedMd : matchdayKeys[0];
+          if (!matchdayKeys.includes(selectedMd)){
+            selectedMd = matchdayKeys[0];
+          }
+          matchdaySelect.value = selectedMd;
+        }
+        fixturesEl.innerHTML = '';
+        fixturesEl.classList.add('ucl-fixture-columns');
+        let visibleColumns = 0;
+        const sortedKeys = Number.isFinite(selectedMd)
+          ? [selectedMd]
+          : [...matchdayKeys].sort((a, b)=>{
+              const aComplete = isMatchdayComplete(a);
+              const bComplete = isMatchdayComplete(b);
+              if (aComplete !== bComplete){
+                return aComplete ? 1 : -1; // unfinished days first
+              }
+              return a - b;
+            });
+        sortedKeys.forEach(md=>{
+          const fixtures = schedule[md] || [];
+          const filtered = filter
+            ? fixtures.filter(f=>normalize(f.home).includes(filter) || normalize(f.away).includes(filter))
+            : fixtures;
+          if (!filtered.length) return;
+          visibleColumns++;
+          const col = document.createElement('div');
+          col.className = 'ucl-fixture-column';
+          col.innerHTML = `
+            <div class="ucl-md-head">
+              <p class="eyebrow">Matchday ${md}</p>
+              <p class="muted small">${fixtures.length} fixtures</p>
+            </div>
+          `;
+          const list = document.createElement('div');
+          list.className = 'ucl-fixture-list';
+          filtered.forEach(fixture=>{
+            const row = document.createElement('div');
+            row.className = 'ucl-fixture';
+            row.dataset.home = fixture.home;
+            row.dataset.away = fixture.away;
+            row.dataset.matchday = md;
+            const keyPrimary = `${md}::${fixture.home}::${fixture.away}`;
+            const keyAlt = `Matchday ${md}::${fixture.home}::${fixture.away}`;
+            const played = resultMap[keyPrimary] || resultMap[keyAlt];
+            if (played){
+              renderSimulatedResult(row, fixture, played, keyPrimary);
+            } else {
+              const homeMeta = getTeamMeta(fixture.home);
+              const awayMeta = getTeamMeta(fixture.away);
+              const homeLink = renderTeamLink(fixture.home,{
+                logo: homeMeta.logo,
+                kit: homeMeta.kit,
+                logoAttrs:'class="ucl-team-chip-logo"',
+                kitAttrs:'class="ucl-team-chip-kit"',
+                linkClass:'team ucl-team-chip',
+                logoLast:true
+              });
+              const awayLink = renderTeamLink(fixture.away,{
+                logo: awayMeta.logo,
+                kit: awayMeta.kit,
+                logoAttrs:'class="ucl-team-chip-logo"',
+                kitAttrs:'class="ucl-team-chip-kit"',
+                linkClass:'team ucl-team-chip'
+              });
+              row.innerHTML = `
+                <div class="ucl-fixture-names">
+                  ${homeLink}
+                  <span class="vs">vs</span>
+                  ${awayLink}
+                </div>
+                <div class="ucl-actions">
+                  <div class="ucl-right">
+                    <button type="button" class="btn btn-primary ucl-sim-btn" title="${escapeHtml(translate('Create a free account to simulate matches.', 'Create a free account to simulate matches.'))}">Simulate</button>
+                  </div>
+                </div>
+              `;
+            }
+            list.appendChild(row);
+          });
+          col.appendChild(list);
+          fixturesEl.appendChild(col);
+        });
+        if (!visibleColumns){
+          fixturesEl.innerHTML = `<p class="muted small ucl-empty">${translate('No fixtures match that filter.', 'No fixtures match that filter.')}</p>`;
+        }
+        updateMeta(selectedMd);
+        renderKnockouts();
+        renderUclLeaders();
+        if (simDayBtn){
+          const md = Number.isFinite(selectedMd) ? selectedMd : parseInt(matchdaySelect.value || matchdayKeys[0] || '1', 10);
+          const earliest = getEarliestIncompleteMatchday();
+          const lockFuture = earliest !== null && Number.isFinite(md) && md > earliest;
+          simDayBtn.disabled = isMatchdayComplete(md) || lockFuture;
+          simDayBtn.title = simDayBtn.disabled
+            ? translate('Finish previous matchdays before simulating this round.', 'Finish previous matchdays before simulating this round.')
+            : translate('Launch the matchday sim.', 'Launch the matchday sim.');
+        }
+      }
+
+      function isFixturePlayed(fixture, matchday){
+        const keyPrimary = `${matchday}::${fixture.home}::${fixture.away}`;
+        const keyAlt = `Matchday ${matchday}::${fixture.home}::${fixture.away}`;
+        return Boolean(resultMap[keyPrimary] || resultMap[keyAlt]);
+      }
+
+      fixturesEl.addEventListener('click', evt=>{
+        const row = evt.target.closest('.ucl-fixture');
+        if (!row) return;
+        const matchday = parseInt(row.dataset.matchday || '1', 10);
+        const earliest = getEarliestIncompleteMatchday();
+        if (earliest !== null && matchday > earliest){
+          alert(translate('Finish previous matchdays before simulating this round.', 'Finish previous matchdays before simulating this round.'));
+          if (matchdaySelect) matchdaySelect.value = earliest;
+          renderFixtures();
+          return;
+        }
+        const fixture = { home: row.dataset.home, away: row.dataset.away, homeAdvantage: true };
+        if (evt.target.closest('.ucl-view-stats')){
+          const keyPrimary = `${matchday}::${fixture.home}::${fixture.away}`;
+          const keyAlt = `Matchday ${matchday}::${fixture.home}::${fixture.away}`;
+          const data = resultMap[keyPrimary] || resultMap[keyAlt] || null;
+          if (data){
+            openStatsOverlay(Object.assign({}, data, { homeTeam: fixture.home, awayTeam: fixture.away }));
+          } else {
+            alert(translate('Stats unavailable for this match.', 'Stats unavailable for this match.'));
+          }
+        } else if (evt.target.closest('.ucl-sim-btn')){
+          simulateFixture(fixture, matchday);
+        } else if (evt.target.closest('.ucl-resim-btn')){
+          if (!isPremium){
+            alert(translate('Premium users only.', 'Premium users only.'));
+            return;
+          }
+          simulateFixture(fixture, matchday);
+        }
+      });
+
+      if (knockoutContent){
+        knockoutContent.addEventListener('click', evt=>{
+          const simBtn = evt.target.closest('.ucl-ko-sim');
+          const roundBtn = evt.target.closest('.ucl-ko-round-sim');
+          const statsBtn = evt.target.closest('.ucl-ko-view-stats');
+          if (simBtn){
+            if (simBtn.disabled || simBtn.dataset.locked === 'true'){
+              if (simBtn.title){
+                alert(simBtn.title);
+              }
+              return;
+            }
+            const fixture = { home: simBtn.dataset.home, away: simBtn.dataset.away, homeAdvantage: simBtn.dataset.homeAdv === 'false' ? false : true };
+            simulateKnockoutLeg(fixture, simBtn.dataset.round);
+            return;
+          }
+          if (roundBtn){
+            if (roundBtn.disabled){
+              if (roundBtn.title){
+                alert(roundBtn.title);
+              }
+              return;
+            }
+            const roundName = roundBtn.dataset.round;
+            const type = roundBtn.dataset.roundType;
+            const ties = type === 'round16'
+              ? koState.round16Ties
+              : type === 'quarterfinals'
+                ? koState.quarterTies
+                : type === 'semifinals'
+                  ? koState.semiTies
+                : type === 'final'
+                  ? (koState.finalTie ? [koState.finalTie] : [])
+                  : koState.playoffTies;
+            startKnockoutRoundSim(roundName, ties);
+            return;
+          }
+          if (statsBtn){
+            const roundLabel = statsBtn.dataset.round;
+            const home = statsBtn.dataset.home;
+            const away = statsBtn.dataset.away;
+            const leg = { home, away };
+            const data = getLegResult(roundLabel, leg);
+            if (data){
+              openStatsOverlay(Object.assign({}, data, { homeTeam: home, awayTeam: away }));
+            } else {
+              alert('Stats unavailable for this tie.');
+            }
+          }
+        });
+      }
+
+      function loadResultMap(){
+        if (typeof localStorage === 'undefined') return {};
+        try{
+          let raw = localStorage.getItem(RESULT_MAP_KEY);
+          if (!raw && typeof sessionStorage !== 'undefined'){
+            raw = sessionStorage.getItem(RESULT_MAP_KEY);
+          }
+          return raw ? JSON.parse(raw) : {};
+        }catch(err){
+          return {};
+        }
+      }
+
+      function persistResultMap(){
+        const serialized = JSON.stringify(resultMap || {});
+        try{
+          if (typeof localStorage !== 'undefined'){
+            localStorage.setItem(RESULT_MAP_KEY, serialized);
+          }
+        }catch(err){}
+        try{
+          if (typeof sessionStorage !== 'undefined'){
+            sessionStorage.setItem(RESULT_MAP_KEY, serialized);
+          }
+        }catch(err){}
+      }
+
+      function loadKoResultMap(){
+        if (typeof localStorage === 'undefined') return {};
+        try{
+          let raw = localStorage.getItem(KO_RESULT_MAP_KEY);
+          if (!raw && typeof sessionStorage !== 'undefined'){
+            raw = sessionStorage.getItem(KO_RESULT_MAP_KEY);
+          }
+          return raw ? JSON.parse(raw) : {};
+        }catch(err){
+          return {};
+        }
+      }
+
+      function saveKoResultMap(map){
+        const serialized = JSON.stringify(map || {});
+        try{
+          if (typeof localStorage !== 'undefined'){
+            localStorage.setItem(KO_RESULT_MAP_KEY, serialized);
+          }
+        }catch(err){}
+        try{
+          if (typeof sessionStorage !== 'undefined'){
+            sessionStorage.setItem(KO_RESULT_MAP_KEY, serialized);
+          }
+        }catch(err){}
+      }
+
+      resultMap = loadResultMap();
+      koResultMap = loadKoResultMap();
+
+      function rebuildStandingsFromResults(){
+        initCLStandings(allTeamsFromSchedule);
+        Object.values(resultMap || {}).forEach(entry=>{
+          if (!entry) return;
+          const home = entry.homeTeam || entry.home;
+          const away = entry.awayTeam || entry.away;
+          const hg = Number(entry.homeScore);
+          const ag = Number(entry.awayScore);
+          if (!home || !away || !Number.isFinite(hg) || !Number.isFinite(ag)) return;
+          updateStandings(home, away, hg, ag);
+        });
+        renderStandings();
+        renderKnockouts();
+      }
+
+      rebuildStandingsFromResults();
+
+      function clearUclStorage(){
+        const keys = [RESULT_KEY, RESULT_MAP_KEY, KO_LAST_RESULT_KEY, KO_RESULT_MAP_KEY, ROUND_SIM_QUEUE_KEY];
+        keys.forEach(key=>{
+          try{
+            if (typeof localStorage !== 'undefined'){
+              localStorage.removeItem(key);
+            }
+          }catch(err){}
+          try{
+            if (typeof sessionStorage !== 'undefined'){
+              sessionStorage.removeItem(key);
+            }
+          }catch(err){}
+        });
+      }
+
+      function resetChampionsLeague(){
+        const confirmReset = typeof window.confirm === 'function'
+          ? window.confirm('Reset all saved Champions League results? This clears scores for every matchday.')
+          : true;
+        if (!confirmReset) return;
+        clearUclStorage();
+        clearPendingRematch();
+        const regenerated = (typeof window.resetChampionsLeagueSchedule === 'function')
+          ? window.resetChampionsLeagueSchedule()
+          : schedule;
+        refreshSchedule(regenerated, 1);
+        resultMap = {};
+        koResultMap = {};
+        rebuildStandingsFromResults();
+        renderFixtures();
+        if (typeof window.alert === 'function'){
+          window.alert('Champions League results were reset. You can simulate matchdays again.');
+        }
+      }
+
+      function isMatchdayComplete(matchday){
+        const fixtures = schedule[matchday] || [];
+        if (!fixtures.length) return false;
+        return fixtures.every(f=>{
+          const keyPrimary = `${matchday}::${f.home}::${f.away}`;
+          const keyAlt = `Matchday ${matchday}::${f.home}::${f.away}`;
+          return Boolean(resultMap[keyPrimary] || resultMap[keyAlt]);
+        });
+      }
+
+      function openStatsOverlay(data){
+        if (!statsOverlay) return;
+        const homeMeta = getTeamMeta(data.homeTeam, data);
+        const awayMeta = getTeamMeta(data.awayTeam, data);
+        const statPairs = buildStatPairs(data.stats);
+        if (statsEyebrow){
+          statsEyebrow.textContent = 'UEFA Champions League';
+        }
+        if (statsTitle){
+          statsTitle.textContent = 'Match Result';
+        }
+        if (statsMeta){
+          statsMeta.textContent = data.matchday ? `Matchday ${data.matchday}` : '';
+          statsMeta.hidden = !data.matchday;
+        }
+        if (statsHomeName) statsHomeName.textContent = homeMeta.name || 'Home';
+        if (statsAwayName) statsAwayName.textContent = awayMeta.name || 'Away';
+        if (statsHomeScore) statsHomeScore.textContent = data.homeScore ?? '-';
+        if (statsAwayScore) statsAwayScore.textContent = data.awayScore ?? '-';
+        if (statsHomeLogo) statsHomeLogo.src = homeMeta.logo || DEFAULT_LOGO;
+        if (statsAwayLogo) statsAwayLogo.src = awayMeta.logo || DEFAULT_LOGO;
+        applyColoredMedia(statsHomeLogo, homeMeta.logo, homeMeta.name, homeMeta.color, DEFAULT_LOGO);
+        applyColoredMedia(statsAwayLogo, awayMeta.logo, awayMeta.name, awayMeta.color, DEFAULT_LOGO);
+        applyColoredMedia(statsHomeKit, homeMeta.kit, homeMeta.name, homeMeta.color, DEFAULT_KIT);
+        applyColoredMedia(statsAwayKit, awayMeta.kit, awayMeta.name, awayMeta.color, DEFAULT_KIT);
+        if (statsSummary){
+          statsSummary.textContent = '';
+        }
+        renderShareStats(statPairs);
+        statsOverlay.classList.add('open');
+        statsOverlay.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeStatsOverlay(){
+        if (!statsOverlay) return;
+        statsOverlay.classList.remove('open');
+        statsOverlay.setAttribute('aria-hidden', 'true');
+      }
+
+      matchdaySelect.addEventListener('change', renderFixtures);
+      filterInput.addEventListener('input', renderFixtures);
+      simDayBtn.addEventListener('click', startMatchdaySim);
+      if (resetBtn){
+        resetBtn.addEventListener('click', resetChampionsLeague);
+      }
+      if (statsClose){
+        statsClose.addEventListener('click', closeStatsOverlay);
+      }
+      if (statsOverlay){
+        statsOverlay.addEventListener('click', evt=>{
+          if (evt.target === statsOverlay){
+            closeStatsOverlay();
+          }
+        });
+        document.addEventListener('keydown', evt=>{
+          if (evt.key === 'Escape'){
+            closeStatsOverlay();
+          }
+        });
+      }
+
+      Promise.resolve(ELO_READY).finally(()=>renderFixtures());
+
+      if (heroPremiumBtn){
+        const updateHeroPremiumCta = ()=>{
+          const currentUser = (window.MS && typeof MS.getCurrentUser === 'function') ? MS.getCurrentUser() : null;
+          const caps = (window.MS && typeof MS.getPlanCapabilities === 'function') ? MS.getPlanCapabilities(currentUser) : null;
+          const premium = !!(caps && caps.allowRoundSim);
+          const guest = !currentUser;
+          heroPremiumBtn.style.display = (!guest && !premium) ? 'inline-flex' : 'none';
+        };
+        updateHeroPremiumCta();
+        setTimeout(updateHeroPremiumCta, 500);
+        heroPremiumBtn.addEventListener('click', ()=>{
+          const currentUser = (window.MS && typeof MS.getCurrentUser === 'function') ? MS.getCurrentUser() : null;
+          const caps = (window.MS && typeof MS.getPlanCapabilities === 'function') ? MS.getPlanCapabilities(currentUser) : null;
+          const premium = !!(caps && caps.allowRoundSim);
+          if (premium){
+            alert('You are already a Premium member.');
+            return;
+          }
+          if (typeof window.subscribeUser === 'function'){
+            window.subscribeUser();
+            return;
+          }
+          alert('Please login first');
+        });
+      }
+
+      MS.loadAllTeams().then(list=>{
+        teamsIndex = buildTeamIndex(list || []);
+        renderFixtures();
+      }).catch(()=>{
+        renderFixtures();
+      });
+
+      if (window.MS && typeof MS.whenStaticAssetsReady === 'function'){
+        MS.whenStaticAssetsReady().then(()=>{
+          // Re-render once static team assets (metallic defaults or user uploads) are available.
+          renderStandings();
+          renderFixtures();
+          if (typeof MS.refreshTeamMediaDisplays === 'function'){
+            MS.refreshTeamMediaDisplays();
+          }
+        }).catch(()=>{});
+      }
+    })();
+  </script>
+  <script src="js/i18n.js"></script>
+  <script src="js/navtoggle.js"></script>
+  <script type="module" src="assets/js/firebase.js"></script>
+  <script type="module" src="js/subscribe.js"></script>
+  <script type="module" src="assets/js/analytics.js"></script>
+</body>
+</html>

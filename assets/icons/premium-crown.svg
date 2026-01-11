@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title>Premium Crown Badge</title>
+  <desc>Gold badge with a crown to represent the premium tier.</desc>
+  <defs>
+    <linearGradient id="badgeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e07f"/>
+      <stop offset="100%" stop-color="#d19b23"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="url(#badgeGradient)" stroke="#b2770c" stroke-width="6"/>
+  <path d="M30 80h60v8H30z" fill="#b2770c"/>
+  <path d="M35 78l7-26 13 18 10-28 12 28 13-18 7 26H35z" fill="#fff" stroke="#b2770c" stroke-width="3" stroke-linejoin="round"/>
+</svg>
